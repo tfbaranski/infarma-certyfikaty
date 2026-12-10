@@ -1,0 +1,21 @@
+#src: /assets/components/ocenawydarzen/uploads/23500-20260908081136-agenda%20infarma.docx
+
+ Course Programme
+09:00-09:35 Registration
+09:35-09:45 Welcome
+09:45-11:15 Session 1 
+• mpMRI – how to do it and read it 
+• mpMRI MR-directed biopsies: what to do with positive & negative cases
+11:15-11:30 Break
+11:30-13:00 Session 2 
+• mpMRI MR-directed biopsies: what to do with positive & negative cases 
+• mpMRI – how to do it and read it
+13:00-14:00 Lunch
+14:00-15:30 Session 3 
+• Risk-based staging management of prostate cancer 
+• Recurrence and advanced disease
+15:30-15:45 Break
+15:45-17:15 Session 4 
+• Recurrence and advanced disease 
+• Risk-based staging management of prostate cancer
+17:15 Close

@@ -1,0 +1,112 @@
+{
+ "_list": {
+  "approved": 1,
+  "certificate_no": 10458,
+  "certification_status": "compliant",
+  "city": "Poznań",
+  "closed": true,
+  "compliant": true,
+  "created_on": "2025-12-19 10:43:24",
+  "date": "30 maja 2026",
+  "date_end": "2026-05-30",
+  "date_start": "2026-05-30",
+  "delete": false,
+  "edit": false,
+  "event_name": "Nowa Ginekologia 2026",
+  "event_type": "cykliczne",
+  "file_hospitality": "",
+  "file_programme": "21209-20251219104259-NG 2026  Wstępny program.pdf",
+  "id": 21209,
+  "is_webinar": 0,
+  "location": "Andersia Hotel & SPA Poznań",
+  "organization": false,
+  "owner": false,
+  "parent": 21138,
+  "preview": true,
+  "target_audience": "lekarze",
+  "tile_color": null,
+  "url": "https://www.alltus.pl/nowa-ginekologia-2026/",
+  "webinar_hotel": null,
+  "webinar_hybrid": null
+ },
+ "accompany_criteria": 1,
+ "approved": 1,
+ "approved_on": "2025-12-19 12:59:26",
+ "certificate_no": 10458,
+ "certification_result": null,
+ "certification_status": "compliant",
+ "clarity_criteria": 1,
+ "created_on": "2025-12-19 10:43:24",
+ "editions": "wiecej_niz_3",
+ "event_name": "Nowa Ginekologia 2026",
+ "event_type": "cykliczne",
+ "file_final_hospitality": "",
+ "file_final_programme": "",
+ "file_programme": "21209-20251219104259-NG 2026  Wstępny program.pdf",
+ "file_programme_url": "/assets/components/ocenawydarzen/uploads/21209-20251219104259-NG%202026%20%20Wst%C4%99pny%20program.pdf",
+ "form_version": 231110,
+ "hospitality_criteria": 1,
+ "id": 21209,
+ "is_webinar": 0,
+ "locations": [
+  {
+   "city": "Gdynia",
+   "date": "7 marca 2026",
+   "date_end": "2026-03-07",
+   "date_start": "2026-03-07",
+   "location": "Mercure Gdynia Centrum"
+  },
+  {
+   "city": "Warszawa",
+   "date": "14 marca 2026",
+   "date_end": "2026-03-14",
+   "date_start": "2026-03-14",
+   "location": "Sound Garden Hotel Airport"
+  },
+  {
+   "city": "Lublin",
+   "date": "11 kwietnia 2026",
+   "date_end": "2026-04-11",
+   "date_start": "2026-04-11",
+   "location": "Hotel Ibis Styles Lublin Stare Miasto"
+  },
+  {
+   "city": "Katowice",
+   "date": "9 maja 2026",
+   "date_end": "2026-05-09",
+   "date_start": "2026-05-09",
+   "location": "Vienna House Easy BY WYNDHAM"
+  },
+  {
+   "city": "Wrocław",
+   "date": "16 maja 2026",
+   "date_end": "2026-05-16",
+   "date_start": "2026-05-16",
+   "location": "Ibis Styles Wrocław Centrum"
+  },
+  {
+   "city": "Poznań",
+   "date": "30 maja 2026",
+   "date_end": "2026-05-30",
+   "date_start": "2026-05-30",
+   "location": "Andersia Hotel & SPA Poznań"
+  }
+ ],
+ "meta_criteria": 1,
+ "organiser_1": "ALLTUS",
+ "organiser_2": "",
+ "organiser_3": "ALLTUS",
+ "organiser_4": "",
+ "organiser_5": "",
+ "parent": 21138,
+ "participants": "400_999_uczestnikow",
+ "programme_criteria": 1,
+ "public_comments": null,
+ "range": "krajowy",
+ "rx_accessibility_criteria": 1,
+ "status": "closed",
+ "target_audience": [
+  "lekarze"
+ ],
+ "url": "https://www.alltus.pl/nowa-ginekologia-2026/"
+}

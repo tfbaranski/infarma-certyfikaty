@@ -1,0 +1,29 @@
+#src: /assets/components/ocenawydarzen/uploads/21873-20260225125916-agenda_2026_03_6-7.pdf
+Warsztaty dla elektroradiologów CT – możliwości
+akwizycji i rekonstrukcji w codziennej praktyce klinicznej.
+Data i miejsce: Wykłady oraz warsaztaty poprowadzą:
+6–7 marca 2026 y Dominika Borowik – Starsza Specjalistka ds. Aplikacji
+Akademia Siemens Healthineers, y Joanna Dobrołęcka-Ciskowska – Starsza Specjalistka ds. Aplikacji
+Warszawa, ul. Polna 11, piętro IX y Karolina Kołsut – Starsza Specjalistka ds. Aplikacji
+Piątek 6 marca 2026 Sobota 7 marca 2026
+12:30 – 13:00 Kawa 09:00 – 11:30 CT VIEW&GO/VIEWING i 3D
+13:00 – 13:15 Powitanie, wprowadzenie oraz agenda Narzędzia i funkcjonalności.
+ spotkania. 11:30 – 11:45 Przerwa kawowa.
+ Omówienie zasad korzystania ze stacji 11:45 – 13:00 CONTRAST PROTOCOL/SCAN&GO
+ (symulator). Bolus tracking, Test Bolus.
+13:15 – 14:00 FIZYCZNE ASPEKTY TK Wykorzystanie tabletów w codziennej pracy.
+ Powstawanie obrazów, dawki. Ćwiczenia na symulatorach.
+ Ćwiczenia na symulatorach. 13:00 – 13:15 QUIZ
+14:00 – 15:15 PARAMETRY AKWIZYCJI 13:15 – 13:30 Dyskusja
+ Parametry skanowania.
+ Ćwiczenia na symulatorach.
+15:15 – 15:30 Przerwa kawowa
+15:30 – 17:30 PARAMETRY REKONSTRUKCJI
+ Parametry rekonstrukcji i ich wpływ na obraz.
+ Ćwiczenia na symulatorach.
+17:30 – 17:45 Przerwa kawowa
+17:45 – 18:45 TWORZENIE I ZAPISYWANIE PROTOKOŁOW
+ Łączenie protokołów, My exam designer.
+ Ćwiczenia na symulatorach.
+18:45 – 19:00 Podsumowanie pierwszego dnia.
+

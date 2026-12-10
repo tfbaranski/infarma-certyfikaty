@@ -1,0 +1,22 @@
+#src: /assets/components/ocenawydarzen/uploads/23752-20261013101942-Program%20kursu%20IPE%20NEUROLOGIA.docx
+Program kursu obejmuje 7 bloków tematycznych i 10 wykładów (15–20 min + 3-5 pytań testowych)
+BLOK I. Stany nagłe – rozpoznaj i działaj cz. I
+Bóle głowy – diagnostyka różnicowa i postępowanie w bólach głowy, dr hab. Marta Waliszewska-Prosół (30 min)
+TIA i udar niedokrwienny – postępowanie w fazie ostrej, dr hab. Michał Karliński, prof. IPiN (30 min)
+BLOK II. Stany nagłe – rozpoznaj i działaj cz. II
+Stan padaczkowy, prof. dr hab. n. med. Halina Sienkiewicz-Jarosz (30 min)
+Czerwone flagi w neurologii – kiedy objaw oznacza stan nagły?, dr n. med. Natasza Blek (30 min)
+BLOK III. Objawy napadowe i epizodyczne – diagnostyka różnicowa
+Padaczka i czynnościowe napady niepadaczkowe (FND), dr hab. n. med. Magdalena Bosak, prof. UJ (30 min)
+Napadowe zaburzenia ruchowe, prof. dr hab. n. med. Dariusz Koziorowski (30 min)
+BLOK IV. Zaburzenia ruchowe
+W jakim momencie rozpoznać zaawansowaną chorobę Parkinsona i gdzie skierować pacjenta, prof. dr hab. n. med. Joanna Siuda (Wykład pod Patronatem Ever Pharma) (40 min)
+Optymalizacja leczenia w chorobie Parkinsona – kiedy i jak rozszerzać terapię?, prof. dr hab. n. med. Halina Sienkiewicz-Jarosz, (Wykład pod Patronatem Gedeon Richter) (40 min)
+BLOK V. Zaburzenia poznawcze – od objawu do rozpoznania
+Zaburzenia poznawcze – od MCI do otępienia – diagnostyka na różnych etapach choroby - wykorzystanie biomarkerów, dr hab. n. med.  Agnieszka Gorzkowska, prof. ŚUM (30 min)
+Szybko postępujące otępienia, prof. dr hab. n. med. Halina Sienkiewicz-Jarosz (30 min)
+BLOK VI. Choroby demielinizacyjne 
+SM, NMO, MOGAD, ADEM, PML – jako stan nagły, prof. dr hab. n. med. Mariusz Stasiołek (30 min)
+Cicha progresja w SM, prof. dr hab. n. med. Monika Adamczyk-Sowa (40 min)
+BLOK VII. Zdrowie mózgu jako inwestycja – prewencja w neurologii
+Zdrowie mózgu, prewencja i profilaktyka wtórna w neurologii, prof. dr hab. n. med. Alina Kułakowska (30 min)

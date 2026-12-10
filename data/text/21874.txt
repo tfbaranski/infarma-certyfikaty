@@ -1,0 +1,20 @@
+#src: /assets/components/ocenawydarzen/uploads/21874-20260225130510-agenda_2026_03_9.pdf
+Radiologia zabiegowa
+Data i miejsce: Wykładowcy:
+9 marca 2026 y Konrad Lepiarski – Główny Specjalista ds. Aplikacji
+Akademia Siemens Healthineers y Tomasz Sikora – Główny Specjalista ds. Aplikacji
+w Warszawie, ul. Polna 11, piętro IX
+10:00 – 16:00 (13:00 lunch)
+Program:
+Część pierwsza – Wprowadzenie Część druga
+1. Podstawy – bardziej praktyczna z wykorzystaniem symulatorów
+ • Budowa angiografu 1. Narzędzia wspomagające w postprocessingu
+ • Angiografia DSA i DR a. AutoPixelShift, OPAC, Anatomical Background, Nativ
+ • Fluoroskopia, RaodMAP (RDMP) 2. RDMP (RoadMap), DSA RDMP, Overlay
+ • CARE i CLEAR – obniżenia dawki i poprawa jakości a. Funkcje RDMP
+ obrazu 3. PERI – vision – stepping – korzyści, ograniczenia,
+ 4. Metody wymiarowania naczyń
+ a. Metody kalibracji
+ b. QVA, Linijka.
+ 5. AutoMap – jak działa + Overlay
+

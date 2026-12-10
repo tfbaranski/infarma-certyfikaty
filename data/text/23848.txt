@@ -1,0 +1,23 @@
+#src: /assets/components/ocenawydarzen/uploads/23848-20261021140419-agenda_2026_12_04.pdf
+PET – od fizyki do praktyki
+Data i miejsce: Osoby prowadzące:
+4 grudnia 2026 (9.00 – 18.00) y dr n. med. Inż. Monika Tulik
+Akademia Healthineers, y dr inż. Jakub Baran
+Warszawa, ul. Polna 11, piętro IX
+Kurs przeznaczony jest głównie dla fizyków, elektroradiologów oraz lekarzy pracujących w zakładach medycyny nuklearnej.
+Tematyka wykładu będzie skupiona na technicznych aspektach PET ze szczególnym naciskiem na praktyczne podejście do
+testowania skanerów PET. Kurs obejmuje podstawy fizyczne metody PET, akwizycję, rekonstrukcję i korekcję danych, a także ich
+wpływu na jakość obrazu. Przedstawione zostaną również aspekty prawne i praktyczne prowadzenia testów odbiorczych oraz
+podstawowych skanerów PET.
+Program kursu:
+1. Fizyka 3. Rekonstrukcja danych
+ a. Pozyton vs Pozytonium – co my właściwie badamy? a. Metody MLEM/OSEM oraz inne?
+ b. Radiofarmaceutyki i ich charakterystyka. b. Normalizacja, korekcje danych PET i ich implementacja.
+ c. Detektory promieniowania: L(Y)SO, BGO, LAr(Xe)… c. Wybór parametrów rekonstrukcji i ich wpływ na jakość
+ i dlaczego nie NaI. obrazu PET.
+2. Akwizycja 4. Od odbiorów do rutyny
+ a. List-mode vs sinogram vs Michealogram. a. Polska legislacja związana z testowaniem skanerów PET.
+ b. TOF – czy możliwy jest PET bez rekonstrukcji? b. Testy odbiorcze – jak się przygotować? jak wykonać? jak
+ d. Hybrydy PET/CT i PET/MR – dlaczego korekcja osłabienia analizować?
+ jest istotna? c. Testy podstawowe – łatwe, ale diabeł tkwi w szczegółach…
+

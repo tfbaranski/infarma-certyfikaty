@@ -1,0 +1,182 @@
+{
+ "_list": {
+  "approved": 1,
+  "certificate_no": 10573,
+  "certification_status": "compliant",
+  "city": "Łódź",
+  "closed": true,
+  "compliant": true,
+  "created_on": "2026-01-16 11:28:40",
+  "date": "12 grudnia 2026",
+  "date_end": "2026-12-12",
+  "date_start": "2026-12-12",
+  "delete": false,
+  "edit": false,
+  "event_name": "Wojewódzka Konferencja dla Podstawowej Opieki Zdrowotnej z zakresu chorób cywilizacyjnych",
+  "event_type": "cykliczne",
+  "file_hospitality": "",
+  "file_programme": "21386-20260116112725-program_ramowy_konferencja_IAMP2026.pdf",
+  "id": 21386,
+  "is_webinar": 0,
+  "location": "Hotel Ambasador",
+  "organization": false,
+  "owner": false,
+  "parent": null,
+  "preview": true,
+  "target_audience": "lekarze",
+  "tile_color": null,
+  "url": "http://www.iamp.com.pl",
+  "webinar_hotel": null,
+  "webinar_hybrid": null
+ },
+ "accompany_criteria": 1,
+ "approved": 1,
+ "approved_on": "2026-01-21 13:09:30",
+ "certificate_no": 10573,
+ "certification_result": null,
+ "certification_status": "compliant",
+ "clarity_criteria": 1,
+ "created_on": "2026-01-16 11:28:40",
+ "editions": "mniej_jak_3",
+ "event_name": "Wojewódzka Konferencja dla Podstawowej Opieki Zdrowotnej z zakresu chorób cywilizacyjnych",
+ "event_type": "cykliczne",
+ "file_final_hospitality": "",
+ "file_final_programme": "",
+ "file_programme": "21386-20260116112725-program_ramowy_konferencja_IAMP2026.pdf",
+ "file_programme_url": "/assets/components/ocenawydarzen/uploads/21386-20260116112725-program_ramowy_konferencja_IAMP2026.pdf",
+ "form_version": 231110,
+ "hospitality_criteria": 1,
+ "id": 21386,
+ "is_webinar": 0,
+ "locations": [
+  {
+   "city": "Warszawa",
+   "date": "28 lutego 2026",
+   "date_end": "2026-02-28",
+   "date_start": "2026-02-28",
+   "location": "Centrum Konferencyjne IBIB PAN"
+  },
+  {
+   "city": "Kraków",
+   "date": "7 marca 2026",
+   "date_end": "2026-03-07",
+   "date_start": "2026-03-07",
+   "location": "Hotel Galaxy"
+  },
+  {
+   "city": "Wrocław",
+   "date": "21 marca 2026",
+   "date_end": "2026-03-21",
+   "date_start": "2026-03-21",
+   "location": "Hotel Ibis Style"
+  },
+  {
+   "city": "Olsztyn",
+   "date": "11 kwietnia 2026",
+   "date_end": "2026-04-11",
+   "date_start": "2026-04-11",
+   "location": "Warmiński Hotel & Conference"
+  },
+  {
+   "city": "Białystok",
+   "date": "18 kwietnia 2026",
+   "date_end": "2026-04-18",
+   "date_start": "2026-04-18",
+   "location": "Hotel Gołębiewski"
+  },
+  {
+   "city": "Opole",
+   "date": "9 maja 2026",
+   "date_end": "2026-05-09",
+   "date_start": "2026-05-09",
+   "location": "Hotel Mercure"
+  },
+  {
+   "city": "Szczecin",
+   "date": "16 maja 2026",
+   "date_end": "2026-05-16",
+   "date_start": "2026-05-16",
+   "location": "Hotel Radisson Blu"
+  },
+  {
+   "city": "Gdańsk",
+   "date": "30 maja 2026",
+   "date_end": "2026-05-30",
+   "date_start": "2026-05-30",
+   "location": "Hotel Grano"
+  },
+  {
+   "city": "Rzeszów",
+   "date": "5 września 2026",
+   "date_end": "2026-09-05",
+   "date_start": "2026-09-05",
+   "location": "Hotel Prezydencki"
+  },
+  {
+   "city": "Bydgoszcz",
+   "date": "12 września 2026",
+   "date_end": "2026-09-12",
+   "date_start": "2026-09-12",
+   "location": "Hotel City"
+  },
+  {
+   "city": "Katowice",
+   "date": "19 września 2026",
+   "date_end": "2026-09-19",
+   "date_start": "2026-09-19",
+   "location": "Hotel Silesian"
+  },
+  {
+   "city": "Zielona Góra",
+   "date": "10 października 2026",
+   "date_end": "2026-10-10",
+   "date_start": "2026-10-10",
+   "location": "Hotel Ruben"
+  },
+  {
+   "city": "Poznań",
+   "date": "17 października 2026",
+   "date_end": "2026-10-17",
+   "date_start": "2026-10-17",
+   "location": "Hotel Novotel Malta"
+  },
+  {
+   "city": "Kielce",
+   "date": "21 listopada 2026",
+   "date_end": "2026-11-21",
+   "date_start": "2026-11-21",
+   "location": "Grand Hotel"
+  },
+  {
+   "city": "Lublin",
+   "date": "5 grudnia 2026",
+   "date_end": "2026-12-05",
+   "date_start": "2026-12-05",
+   "location": "Hotel Arche"
+  },
+  {
+   "city": "Łódź",
+   "date": "12 grudnia 2026",
+   "date_end": "2026-12-12",
+   "date_start": "2026-12-12",
+   "location": "Hotel Ambasador"
+  }
+ ],
+ "meta_criteria": 1,
+ "organiser_1": "IAMP Sp. z o.o.",
+ "organiser_2": "",
+ "organiser_3": "IAMP Sp. z o.o.",
+ "organiser_4": "",
+ "organiser_5": "",
+ "parent": null,
+ "participants": "100_399_uczestnikow",
+ "programme_criteria": 1,
+ "public_comments": null,
+ "range": "lokalny",
+ "rx_accessibility_criteria": 1,
+ "status": "closed",
+ "target_audience": [
+  "lekarze"
+ ],
+ "url": "http://www.iamp.com.pl"
+}

@@ -1,0 +1,85 @@
+#src: /assets/components/ocenawydarzen/uploads/21708-20260210083658-od%20genetyki%20do%20kliniki_program.docx
+Konferencja „Od Genetyki do Kliniki”
+Warszawa, 24 – 25.04.2026 rok
+Piątek 24.04.2026 rok
+13:50 – 14:00 Powitanie uczestników spotkania
+Joanna Kufel-Grabowska/Bartosz Wasąg/Tomasz Kubiatowski
+14:00 – 14:30 Diagnostyka molekularna jako podstawa nowoczesnej terapii chorób nowotworowych.
+ Wykładowca: Hanna Piper
+14:30 – 15:40 Sesja 1
+ Płynna Biopsja (ctDNA) – od monitorowania leczenia po epigenetykę
+ Moderator: Bartosz Wasąg
+14:30 – 14:50 MDR w guzach litych: modyfikacja leczenia w oparciu o analizę ctDNA.
+ Wykładowca: Piotr Wysocki
+14:50 – 15:10 ctDNA jako wczesny predyktor odpowiedzi i oporności na immunoterapię i terapie celowane.
+ Wykładowca: Jacek Mackiewicz
+15:10 – 15:30 Przyszłość ctDNA: integracja metylacji, fagmentomiki i analiza zgodności z biopsją tkankową.
+ Wykładowca: Artur Kowalik
+15:30 – 15:40 Dyskusja
+15:40 – 16:50 Sesja 2
+ Comprehensive Genome Profiling (CGP) – nowe cele, złożone biomarkery i multiomika.
+ Moderator: Joanna Kufel-Grabowska
+15:40 – 16:00 Wykorzystanie techniki CGP do identyfikacji nowych celów terapeutycznych.
+ Wykładowca: Dariusz Kowalski
+16:00 – 16:20 Zastosowanie złożonych biomarkerów CGP – HRD, sygnatury mutacyjne i utrata HLA – w praktyce klinicznej.
+ Wykładowca: Radosław Mądry
+16:20 – 16:40 CGP przyszłości: konieczność integracji RNA-seq i rola badań agnostycznych tkankowo.
+ Wykładowca: M. Oczko-Wojciechowska
+16:40 – 16:50 Dyskusja
+16:50 – 17:10 Przerwa na kawę i dalsze dyskusje
+17:10 – 18:10 Zajęcia warsztatowe 
+Pułapki diagnostyczne – interpretacja złożonych wariantów (VUS, Fuzje, HRD).
+Moderator: Małgorzata Stawicka
+ocena VUS: co robić, gdy na raporcie widnieje VUS?
+ocena fuzji genowych: Jak zweryfikować wiarygodność fuzji?
+ocena raportu ctDNA: Jak ocenić jakość "negatywnego" raportu?
+ocena złożonych biomarkerów: Jak raportowane jest HRD? 
+18:10 – 19:20 Molecular Tumor Board 
+Od wyniku CGP/ctDNA do decyzji klinicznej
+Onkolog: M.Szwiec
+Diagnosta:
+przypadek I: 
+przypadek II:
+przypadek III:
+przypadek IV:
+Sobota 25.04.2026 rok
+9:00 – 10:30 Sesja 3
+Co diagnostyka molekularna zmieniła w nowoczesnym leczeniu nowotworów cz.I 
+Moderator: T. Kubiatowski/ Andrzej Marszałek
+9:00 – 9:15 Diagnostyka molekularna mięsaków tkanek miękkich i kości
+ Wykładowca: Andrzej Tysarowski
+9:15 – 9:30 Czy ja potrzebuję tych wyników, aby leczyć mięsaki?
+ Wykładowca: Piotr Rutkowski/Hania Koseła
+9:30 – 9:45 Diagnostyka molekularna i patomorfologiczna w nowotworach OUN
+ Wykładowca: Prof. Iżycka
+9:45 – 10:00 Czy ja potrzebuję tych wyników, aby leczyć nowotwory OUN?
+ Wykładowca: T.Kubiatowski
+10:00 – 10:15 Diagnostyka molekularna w nowotworach przewodu pokarmowego.
+ Wykładowca: 
+10:15 – 10:30 Czy ja potrzebuję tych wyników, aby leczyć nowotwory przewodu pokarmowego
+ Wykładowca: M.Drzymała
+10:30 – 11:50 Sesja 4
+ Implikacje kliniczne zaburzenia szlaku sygnałowego PI3k/PTEN/AKT dla podejmowanych decyzji terapeutycznych
+ Moderator: Bartosz Wasąg
+10:30 – 10:45 Diagnostyka genetyczna mutacji w genach PIK3CA, AKT1 oraz PTEN.
+ Wykładowca: Bartosz Wasąg
+10:45 – 11:05 NGS w raku piersi: jak czytać wynik biomarkerów — kluczowe informacje, pułapki interpretacyjne i praktyczne wyzwania.
+ Wykładowca: M. Oczko-Wojciechowska
+11:05 – 11:20 Nowe opcje terapeutyczne w leczeniu zaawansowanego HR+, HER2- raka piersi.
+ Wykładowca: Asia Kufel-Grabowska
+11:20 – 11:30 Dyskusja
+11:30 – 11:50 Przerwa kawowa i rozmowy przy ciastku
+11:50 – 12:50 Sesja 5 
+ Moderator: J.Kufel-Grabowska/T.Kubiatowski
+11:50 – 12:05 wykład sponsorowany1
+12:05 – 12:20 wykład sponsorowany 2
+12:20 – 12:35 wykład sponsorowany 3
+12:35 – 12:50 wykład sponsorowany 4
+12:50 – 13:30 Sesja 6
+ Bo na końcu i tak są… pieniądze
+ Moderator: J.Kufel-Grabowska
+ Diagnostyka genetyczna – jak ją rozliczyć na przykładzie nowotworów BRCA-zależnych.
+ Wykładowca: dr M.Chrobot
+13:30 – 13:40 Dyskusja
+13:40 – 13:50 Zakończenie
+14:00 Lunch

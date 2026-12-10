@@ -1,0 +1,34 @@
+#src: /assets/components/ocenawydarzen/uploads/21291-20260107101016-Program%20monitorowanie%20hemodynamiczne.docx
+Zaawansowane monitorowanie hemodynamiczne w czasie znieczulenia
+Miejsce Kursu:
+Centrum Symulacji Medycznych WUM,
+Pawińskiego 3a, Warszawa
+Prowadząca:
+dr n. med. Joanna Cylwik
+Starszy asystent w Oddziale Anestezjologii i Intensywnej Terapii Mazowieckiego Szpitala Wojewódzkiego, im. Św. Jana Pawła II, w Siedlcach Sp. z o.o., Siedlecki Szpital Specjalistyczny
+Wykładowca w „Roztoczańskiej Szkole Ultrasonografii” w Zamościu.
+Wykładowca w zakresie tematyki dotyczącej opieki okołooperacyjnej ze szczególnym uwzględnieniem monitorowania hemodynamicznego.
+Wykładowca na kursach CEEA.
+Redaktor działu Anesthesiology, Intensive Care and Emergency w Journal of Ultrasonography.
+Autorka i współautorka wielu publikacji dotyczących opieki okołoperacyjnej, z zakresu hemodynamiki oraz ultrasonografii point-of-care.
+Opis:
+Szkolenie ma na celu zapoznanie uczestników z zagadnieniami dotyczącymi optymalizacji funkcji układu krążenia  w trakcie znieczulenia ogólnego. Przedstawione zostaną rożne techniki monitorowania hemodynamicznego oraz najnowsze technologie wpierające opiekę hemodynamiczną (wczesna predykcja hipotensji, technologie wspomagające zarządzanie płynoterapią).  Omówione zostaną aktualne zalecenia ESC i ESAIC dotyczące wskazań do zaawansowanego monitowania hemodynamicznego w zabiegach niekardiochirurgicznych.
+W części warsztatowej kursu zaprezentowane zostaną praktyczne aspekty dotyczące zasady działania czujników ciśnienia, prawidłowego przygotowanie czujników i linii, oceny jakości sygnału. Omówione zostaną metody oceny podatności na płynoterapię. Kurs zakończony będzie sesją z wykorzystaniem symulatora hemodynamicznego.
+Kurs będzie prowadzony na sprzęcie Edwards.
+Program:
+9.00 – 9.15 Wstęp, przywitanie uczestników.
+9.15-9.45 Zaawansowane monitorowanie hemodynamiczne na bloku operacyjnym — czy rzeczywiście jest potrzebne?
+9.45-10.45  ABC – fizjologia układu krążenia, podstawowe parametry hemodynamiczne oraz podstawy farmakoterapii
+10.45-11.00 Przerwa
+11.00 –11.45 Techniki zaawansowanego monitorowania hemodynamicznego – pro i contra (analiza konturu fali tętna, termodylucja przezpłucna, cewnik Swana-Ganza, echokardiografia przezklatkowa)
+11.45–12.30 Warsztaty – aspekty techniczne (zasada działania czujników ciśnienia, prawidłowe przygotowanie czujników i linii, ocena jakości sygnału)
+12.30–13.00 Wskazania do zaawansowanego monitorowania hemodynamicznego czasie znieczulenia
+13.00-13.45 Przerwa
+13.45-14.15 Hipotensja — definicja, wpływ hipotensji na powikłania narządowe
+14.15 – 15.15 – Warsztaty – predykcja hipotensji. Quiz interaktywny z wykorzystaniem platformy Kahoot.
+15.15-15.30 – Przerwa
+15.30-16.15 Płynoterapia śródperacyjna – pułapki i problemy. Powikłania nieadekwatnej płynoterapii.
+16.15–17.00 Warsztaty - nieinwazyjne techniki monitorowania hemodynamicznego. Kliniczne testy oceny podatności na płynoterapię.
+17.00 – 17.45 Warsztaty z wykorzystaniem symulatora hemodynamicznego
+17.45 – 18.00 Zakończenie kursu
+Uczestnicy kursu otrzymują zaświadczenie i punkty edukacyjne.

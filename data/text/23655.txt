@@ -1,0 +1,125 @@
+#src: /assets/components/ocenawydarzen/uploads/23655-20260925161934-PROGRAM%20KONFERENCJI%20EKG%20I%20STYMULATOR.pdf
+ Konferencja EKG I STYMULATOR
+26.11.2026 - Czwartek
+ 15.00 - 16.00 Sesja 1
+ Nowe technologie i kontrowersje w arytmologii
+15.00 - 15.15
+Stymulacja bezelektrodowa: jedno, a może dwujamowa. Dla kogo ta technologia?
+Mateusz Tajstra (Zabrze) – wykład sponsorowany firmy Abbott
+15.15 - 15.30
+Stymulacja resynchronizujaca serce: dwukomorowa czy układu przewodzącego?
+Paweł Moskal (Kraków)
+15.30 - 15.45
+Wykład sponsorowany
+15.45 - 16.00
+Dyskusja
+16.00 - 16.10
+Przerwa
+ 16.10 - 17.10 Sesja 2
+ EKG dużo Ci powie
+16.10 - 16.25
+Pacjent ze stymulatorem - jak uniknąć błędów w interpretacji EKG przy stymulacji układu
+przewodzącego?
+Paweł Szymkiewicz (Warszawa)
+16.25 - 16.40
+Kogo kierować do zaawansowanego ośrodka elektrofizjologicznego, bo może wymagać ablacji
+epikardialnej - kryteria w standardowym EKG.
+Paweł Derejko (Warszawa)
+16.40 - 16.55
+Czy powierzchniowe EKG wskaże bardziej zagrożonych pacjentów z preekscytacją?
+Piotr Kułakowski (Warszawa)
+16.55 - 17.10
+Dyskusja
+17.10 - 17.20
+Przerwa
+ 17.20 - 18.20 Sesja 3
+ Trudne decyzje kliniczne
+17.20 - 17.35
+Mam dyżur na kardiologii: na porodówkę przyjęto pacjentkę z ICD.
+Krzysztof Kaczmarek (Łódź)
+17.35 - 17.50
+Konsultuję w Poradni Kardiologicznej: pacjentka z ICD ma lewostronnego raka piersi i jest
+przewidziana do radioterapii.
+Ewa Lewicka (Gdańsk)
+17.50 - 18.05
+Wykład sponsorowany
+18.05 - 18.20
+Dyskusja
+18.20 - 18.30
+Przerwa
+ 18.30 - 19.30. Sesja 4
+ Sesja warsztatowa - Z tym EKG mam problem
+18.30 - 19.00
+Z tym Ekg mam problem cz. 1
+Rafał Baranowski (Warszawa)
+19.00 - 19.30
+Z tym Ekg mam problem cz. 2
+Bartosz Szafran (Wrocław)
+19.30 -19.40
+Przerwa
+ 19.40 - 20.10 Sesja 5
+ Sesja warsztatowa: z tym ECHO mam problem
+19.40 - 20.10
+Rozpoznanie różnicowe amyloidozy serca na podstawie badania ekg i echokardiografii
+Alicja Dąbrowska-Kugacka (Gdańsk)
+27.11.2026 - Piątek
+ 15.00 - 16.00 Sesja 1
+ Gorące tematy w kardiologii
+15.00 - 15.15
+Nowoczesna rehabilitacja kardiologiczna w świetle aktualnych wytycznych ESC
+Małgorzata Kurpesa (Łódź)
+15.15 - 15.30
+Niewydolność serca - najczęściej aktualizowane wytyczne ESC
+Maria Trusz-Gluza (Katowice)
+15.30 - 15.45
+Co kardiolog musi wiedzieć o elektrodach stosowanych w elektroterapii serca
+Przemysław Mitkowski (Poznań)
+16.45 - 16.00
+Dyskusja
+16.00 - 16.10
+Przerwa
+ 16.10 - 17.10 Sesja 2
+ Kanałopatie: EKG i nie tylko
+16.10 - 16.25
+Jak warianty patogenne kształtują EKG i fenotyp arytmii - kanał sodowy i kalmodulina
+Michalina Krych (Warszawa)
+16.25 - 16.40
+Inne rzadkie i nowe kanałopatie - rodzinny zespół obniżonego odcinka ST i zespół upośledzonego
+uwalniania wapnia
+Karolina Borowiec (Warszawa)
+16.40 - 16.55
+Stymulator zamiast defibrylatora (ICD) w kanałopatiach? Trudne wybory w erze sICD
+Maria Miszczak-Knecht (Warszawa)
+15.55 - 17.10
+Dyskusja
+17.10 - 17.20
+Przerwa
+ 17.20 - 18.20 Sesja 3
+ Lekarskie tutti frutti: Cyfrowa rewolucja w kardiologii - AI, smartfony i telemedycyna w
+ rękach lekarza praktyka
+17.20 - 17.35
+Sztuczna inteligencja w arytmologii
+Paweł Krzesiński (Warszawa)
+17.35 - 17.50
+Czy na podstawie rozpoznania rejestracji migotania przedsionków w telefonie można włączyć
+terapię przeciwkrzepliwą?
+Andrzej Lubiński (Gdańsk/Gdynia)
+17.50 - 18.05
+Wykład sponsorowany
+18.05 - 18.20
+Dyskusja
+18.20 - 18.30
+Przerwa
+ 18.30 - 19.30 Sesja 4
+ Sesja warsztatowa
+18.30 - 19.30
+Warsztaty holterowskie Profesora Piotra Kułakowskiego
+Piotr Kułakowski (Warszawa)
+19.30 - 19.40
+Przerwa
+ 19. 40 - 20.30 Sesja 5
+ Sesja warsztatowa
+19.40 - 20.40
+Programowanie stymulatorów i ICD
+Stefan Karczmarewicz (Otwock/Warszawa)
+

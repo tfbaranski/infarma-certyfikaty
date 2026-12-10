@@ -1,0 +1,91 @@
+#src: /assets/components/ocenawydarzen/uploads/21556-20260128143037-PROGRAM%20RAMOWY.docx
+XIII Kurs Transplantologii Praktycznej
+AI w transplantologii / AI in organ transplantation
+27-28 marca 2026
+Program
+Piątek, 27 marca 2026
+10:00 – 10:10 Uroczyste otwarcie Kursu
+Minister Nauki i Szkolnictwa Wyższego – Dr inż. Marcin Kulasek
+Jego Magnificencja Rektor Warszawskiego Uniwersytetu Medycznego – Prof. Rafał Krenke
+10:10 – 11:50 SESJA I
+Przewodniczący: Prof. Rafał Krenke, Prof. Leszek Pączek, Prof. Wojciech Załuska
+10:10 – 10:25 AI Act
+E&Y
+10:25 – 10:40 Algorytmy & ocena zdrowia
+Ergo Hestia
+10:40 – 10:55 Uczenie maszynowe w analizie naukowej danych medycznych.
+Prof. Witold Rudnicki
+10:55 – 11:10 Od pomysłu do produktu – jak powstaje narzędzie oparte o AI
+11:10 – 11:25 Czy są koszty społeczne AI?
+11:25 – 11:40 AI – ile realnie kosztuje?
+E&Y
+11:40 – 11:50 Dyskusja
+11:50 – 12:10 Przerwa kawowa
+12:10 – 13:35 SESJA II 
+Przewodniczący: Prof. Zbigniew Gałązka, Prof. Artur Kamiński, Prof. Katarzyna Krzanowska
+12:10 – 12:25 Współczesna alokacja narządów.
+Prof. Michał Grąt 
+12:25 – 12:40 Perspektywy stosowania AI w transplantacji serca.
+Prof. Małgorzata Sobieszczańska-Małek
+12:40 – 12:55 Prezerwacja przeszczepianej nerki.
+Prof. Maciej Kosieradzki
+12:55 – 13:10 Kwalifikacja biorcy przeszczepu płuca. Jak zastosować AI?
+Prof. Marek Ochman 
+13:10 – 13:25 Temat w trakcie przygotowań.
+Prof. Bartosz Kubisa 
+13:25 – 13:35 Dyskusja
+13:35 – 14:35 Lunch
+14:35 – 16:05 SESJA III
+Przewodniczący: Prof. Leszek Domański, Prof. Bartosz Foroncewicz, Prof. Krzysztof Mucha
+14:35 – 14:55 AI in kidney transplant histopathology 
+Prof. Peter Borr (wykład online) 
+14:55 – 15:15 AI – driven approach to genetic testing in transplant candidates
+Prof. Krzysztof Kiryluk 
+15:15 – 15:35 AI in patients with glomerular diseases
+Andrew Bomback (wykład online) 
+15:35 – 15:55 The future of lung transplantation.
+Prof. Peter Jaksch 
+15:55 – 16:05 Dyskusja
+16:05 – 16:25 Przerwa kawowa
+16:25 – 17:50 SESJA IV
+Przewodniczący: Prof. Ilona Kurnatowska, Prof. Sławomir Nazarewski, Doc. Jolanta Gozdowska
+16:25 – 16:40 Czy AI obniży ciśnienie pacjentom, czy podwyższy lekarzom?
+Prof. Andrzej Więcek 
+16:40 – 16:55 AI w edukacji pacjentów nefrologicznych + film 3 minuty
+Prof. Beata Naumnik 
+16:55 – 17:10 AI czy człowiek w opiece po przeszczepieniu wątroby
+Prof. Krzysztof Mucha 
+17:10 – 17:25 Medycyna spersonalizowana
+Prof. Bartosz Foroncewicz 
+17:25 – 17:40 Optymalizacja farmakoterapii po transplantacji
+Dr hab. Dominika Dęborska-Mataerkowska 
+17:40 – 17:50 Dyskusja
+Sobota, 28 marca 2026
+10:00 – 10:10 Rozpoczęcie II dnia Kursu
+Prof. Krzysztof Mucha, Prof. Bartosz Foroncewicz
+10:10 – 11:40 SESJA V
+Przewodniczący: Prof. Tomasz Jakimowicz, Prof. Ewa Kwiatkowska, Doc. Michał Ciszek
+10:10 – 10:25 Modele predykcyjne nefrotoksyczności w onkologii
+Prof. Jolanta Małyszko (wykład online) 
+10:25 – 10:40 Kalkulatory ryzyka w transplantologii 
+Prof. Ilona Kurnatowska 
+10:40 – 10:55 Optymalizacja doboru dawca – biorca w czasach rozwoju AI
+Prof. Alicja Dębska-Ślizień 
+10:55 – 11:10 Biomarkery tolerancji przeszczepu nerki.
+Prof. Magdalena Krajewska 
+11:10 – 11:30 Diagnostyka chorób rzadkich / aHUS
+Dr Agnieszka Furmańczyk-Zawiska 
+11:30 – 11:40 Dyskusja
+11:40 – 12:00 Przerwa kawowa
+12:00 – 13:30 SESJA VI
+Przewodniczący: Prof. Przemysław Rutkowski, Doc. Marek Pacholczyk, 
+12:00 – 12:15 AI w chirurgii naczyniowej
+Prof. Zbigniew Gałązka
+12:15 – 12:30 Wykorzystanie robotów w transplantacji nerki
+Dr Michał Macech
+12:30 – 12:45 Możliwości i ograniczenia robotycznego wsparcia w transplantacji wątroby.
+Dr Łukasz Masior 
+12:45 – 13:00 Nowoczesna chirurgia dróg żółciowych.
+Prof. Tadeusz Wróblewski 
+13:00 – 13:30 Dyskusja 
+13:30 – 13:40 Zakończenie Kursu

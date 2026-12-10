@@ -1,0 +1,77 @@
+#src: /assets/components/ocenawydarzen/uploads/23812-20261020095523-Kurs%20badania%20kliniczme.pdf
+ Praktyczne aspekty badań klinicznych
+Prowadzący: dr hab. n. med. Jacek Calik, mgr farm. Natalia Sauer, mgr Katarzyna
+Gadowska
+Miejsce szkolenia: Akademia Dermatoskopii, Wybrzeże Wyspiańskiego 11, 50-370
+Wrocław
+Czas trwania kursu: 09:00 – 16:00
+08:45 – 09:00 | Rejestracja uczestników & Poranna kawa
+ ● Odbiór materiałów szkoleniowych, zajmowanie miejsc w sali i oficjalne powitanie.
+09:00 – 10:15 | Blok I: Fundamenty i ramy prawne badań klinicznych
+ ● 09:00 – 09:30 | Wprowadzenie do badań klinicznych; dr hab. n. med. Jacek Calik
+ ○ Czym są badania kliniczne? Fazy badań (I-IV) i ich cele.
+ ○ Kto jest kim w badaniu? (Sponsor, CRO, Badacz, Koordynator, Monitor -
+ CRA).
+ ● 09:30 – 10:15 | Podstawy prawa, etyki i GCP; dr hab. n. med. Jacek Calik
+ ○ Zasady Dobrej Praktyki Klinicznej (ICH-GCP) w codziennej pracy.
+ ○ Proces uzyskiwania zgód: Komisja Bioetyczna i Urząd Rejestracji (URPL).
+ ○ Świadoma zgoda pacjenta (Informed Consent Form) – kluczowy element
+ etyczny.
+10:15 – 10:30 | Przerwa kawowa
+10:30 – 12:00 | Blok II: Dokumentacja, organizacja i monitorowanie
+ ● 10:30 – 11:15 | Dokumentacja i organizacja badania klinicznego; mgr farm.
+ Natalia Sauer
+ ○ Przewodnik po najważniejszych dokumentach: Protokół badania, Broszura
+ Badacza (IB), Karta Obserwacji Klinicznej (eCRF).
+ ○ Akta Badania Klinicznego: TMF (Trial Master File) oraz ISF (Investigator Site
+ File).
+ ○ Dokumentacja medyczna, a dokumentacja badaniowa – różnice, zasady
+ prowadzenia, regulacje.
+11:15 – 12:00 | Monitorowanie badań klinicznych w praktyce; mgr Katarzyna Gadowska
+ ○ Rola i obowiązki Sponsora, Badacza, Monitora (CRA) oraz Koordynatora.
+ ○ Cykl życia ośrodka – przegląd wizyt monitorujących:
+ ■ PSSV (Pre-Study Selection Visit) – jak ocenić potencjał ośrodka?
+ ■ SIV (Site Initiation Visit) – zielone światło dla startu badania.
+ ■ IMV (Interim Monitoring Visit) – bieżąca kontrola, weryfikacja danych
+ źródłowych (SDV).
+ ■ COV (Close-Out Visit) – formalne zamknięcie ośrodka.
+ ■ Site rediness – gotowość ośrodka do inspekcji i audytów, zarządzanie
+ znaleziskami (CAPA).
+12:00 – 12:45 | Przerwa lunchowa
+12:45 – 13:45 | Blok III: Systemy i programy w badaniach klinicznych
+12:45 – 13:15 | Narzędzia po stronie Ośrodka Badawczego (Site-centric) mgr Katarzyna
+Gadowska
+ Systemy klasy SMOS (Site Management Organization System) do
+ zarządzania pracą ośrodka, wizytami i logistyką lekową.
+ ○ Wstęp do eMR w badaniach klinicznych (electronic Medical Records).
+ ○ Hyggio – szczegółowe omówienie najpopularniejszego w Polsce systemu do
+ kompleksowego zarządzania badaniami z perspektywy koordynatora i
+ badacza.
+ ● 13:15 – 13:45 |Decentralizacja badań klincznych: narzędzia po stronie
+ Sponsora i Monitora; mgr farm. Natalia Sauer
+ ○ Cyfrowe akta badania: systemy eTMF / eISF – wparcie dla elektronicznego
+ zarządzania dokumentacją, zdalnego monitorowania (Remote Monitoring)
+ oraz bezpapierowego obiegu dokumentów ISF/TMF.
+ ○ Przegląd systemów klasy EDC (Electronic Data Capture, np. Rave, Oracle
+ Clinical) służących do wprowadzania danych pacjentów oraz IRT/RTSM (np.
+ do randomizacji i zarządzania dostawami leków).
+ ○ Cyfrowe wsparcie pacjenta: eDiary/ePRO, eCOA, Werables.
+13:45 – 14:00 | Przerwa kawowa
+14:00 – 15:30 | Blok IV: Warsztaty praktyczne i analiza dokumentacji
+14:00 – 15:00 | Warsztat dr hab. n. med. Jacek Calik, mgr farm. Natalia Sauer, mgr
+Katarzyna Gadowska
+ ○ Analiza przykładowego Protokołu Badania pod kątem wyszukiwania błędów.
+ ○ Ćwiczenie z weryfikacji dokumentacji źródłowej (SDV) – porównywanie
+ dokumentacji medycznej pacjenta z wpisami w eCRF.
+ ○ Symulacja sytuacji kryzysowej w ośrodku (np. niezgłoszone SAE lub
+ zagubiony lek) – wypracowanie ścieżki postępowania.
+ ● 15:00 – 15:30 | Zadanie praktyczne (Zaliczeniowe)
+ ○ Krótki test case study (np. ocena poprawności wypełnienia formularza zgody
+ pacjenta lub sporządzenie mini-notatki z wizyty IMV).
+15:30 – 16:00 | Podsumowanie, Q&A i wręczenie certyfikatów; dr hab. n. med.
+Jacek Calik, mgr farm. Natalia Sauer, mgr Katarzyna Gadowska
+● Dyskusja, odpowiedzi na pytania uczestników.
+● Uroczyste wręczenie Certyfikatów Uczestnictwa w kursie "Praktyczne aspekty
+ badań klinicznych".
+● Zakończenie kursu.
+

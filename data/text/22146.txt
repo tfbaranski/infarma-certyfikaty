@@ -1,0 +1,118 @@
+#src: /assets/components/ocenawydarzen/uploads/10971-ostateczny-program-naukowy-2026-09-04-11-23-20.pdf
+ KOORDYNATORZY PROGRAMU NAUKOWEGO
+ dr Dorota Link-Lenczowska, dr Marta Libura,
+ dr Iwona Solarska, prof. Tomasz Stokłosa,
+ dr Marzena Wojtaszewska, dr Magdalena Zawada
+PONIEDZIAŁEK | 14.09.2026
+14.00 – 14.05 (5’) Powitanie
+ dr Magdalena Zawada
+14.05 – 16.00 (115’) SESJA 1 | Markery i cele terapeutyczne
+ Moderatorzy: dr Magdalena Zawada, prof. Tomasz Stokłosa
+14.05 – 14.25 (20’) Wyniki badań mutacji germinalnych w nowotworach hematologicznych
+ – poradnictwo genetyczne w rodzinach z nowotworami mieloidalnymi
+ prof. Olga Haus
+14.25 – 14.45 (20’) Cell-free DNA liquid biopsy in the clinical management of cancer
+ paTents
+ dr Simon Joosse
+14.45 – 14.55 (10’) Dyskusja
+14.55 – 15.15 (20’) Płynna biopsja w chłoniakach
+ dr Magdalena Zawada
+15.15 – 15.35 (20’) Chłoniaki agresywne (np. DLBCL): Rola badań molekularnych w
+ rozróżnianiu podtypów GCB i ABC oraz identyﬁkacja chłoniaków typu
+ double hit (rearanżacje MYC, BCL2, BCL6)
+ dr Agnieszka Giza
+15.35 – 15.45 (10’) Mastocytoza – 1 rok od ankiety – podsumowanie, czy coś się zmieniło?
+ dr Dorota Link-Lenczowska
+15.45 – 16.00 (15’) Dyskusja
+16.00 – 16.15 (15’) Przerwa kawowa
+16.15 – 17.45 (90’) SESJA 2 | Sesja pod Patronatem
+ Limfoproliferacje – od klonalności po proﬁlowanie genomowe
+ Moderatorzy: dr hab. Paulina Własiuk, dr Marzena Wojtaszewska
+16.15 – 16.35 (20’) Taq – CLL
+ dr Marzena Wojtaszewska
+16.35 – 16.55 (20’) Mutacje oporności BTK – możliwości diagnostyczne/panele, testy,
+ zestawy
+ dr Agnieszka Chudy
+16.55 – 17.15 (20’) Nowinki diagnostyczne w limfoproliferacjach
+ prof. Tomasz Stokłosa
+17.15 – 17.35 (20’) CHIP: klonalna hematopoeza o nieokreślonym potencjale
+ dr Ewa Studniak
+17.35 – 17.45 (10’) Dyskusja
+17.45 – 18.05 (20’) Przerwa kawowa
+18.05 – 19.10 (65’) SESJA 3 | Panel ekspertów – Interpretacja wariantów wykrytych
+ w oparciu o badania techniką NGS
+ Moderatorzy: dr Magdalena Zawada, dr hab. Artur Kowalik
+18.05 – 18.20 (15’) Wykład Sponsorowany
+ Poszukiwanie nieznanych i weryﬁkacja znanych fuzji genowych w
+ ostrych białaczkach z wykorzystaniem panelu SureSeq Myeloid Fusion
+ NGS Panel OGT-Sysmex
+ dr Marzena Wojtaszewska
+18.20 – 19.10 (50’) Panel dyskusyjny
+ Eksperci: dr Marzena Wojtaszewska, dr hab. Artur Kowalik,
+ prof. Tomasz Stokłosa
+19.30 Kolacja
+WTOREK | 15.09.2026
+09.00 – 09.05 (5’) Powitanie i wprowadzenie
+ dr Magdalena Zawada
+09.05 – 10.55 (110’) SESJA 4 | Przełamujemy granice – przyszłość diagnostyki ostrych
+ białaczek
+ Moderatorzy: dr Marta Libura, dr Magdalena Zawada
+09.05 – 09.25 (20’) Zastosowanie NGS w ocenie mierzalnej choroby resztkowej
+ w AML (MRD)
+ dr hab. Artur Kowalik
+09.25 – 09.45 (20’) MRD w AML – nowe wytyczne 2025
+ dr Iwona Solarska
+09.45 – 10.05 (20’) Charakterystyka zmian genetycznych u 64 pacjentów z AML i MDS
+ – doświadczenia własne
+ dr Magdalena Zawada
+10.05 – 10.25 (20’) Diagnostyka ALL u dzieci – zastosowanie techniki OGM
+ dr hab. Monika Lejman
+10.25 – 10.45 (20’) RNAseq w hematologii
+ dr hab. Małgorzata Dawidowska
+10.45 – 10.55 (10’) Dyskusja
+10.55 – 11.10 (15’) Przerwa kawowa
+11.10 – 12.40 (90’) SESJA 5 | Sesja sponsorowana
+ Diagnostyka AML – aktualny stan procesu standaryzacji oraz
+ certyﬁkacji laboratoriów w Polsce w zakresie krótkiej ścieżki
+ diagnostyki mutacji IDH1
+ Moderatorzy: dr Marta Libura, dr Iwona Solarska
+11.10 – 11.30 (20’) Iwosydenib w AML 2026. Real world evidence, nowe kombinacje oraz
+ perspektywy zastosowania w leczeniu pacjentów „ﬁt”
+ dr hab. Agnieszka Pluta
+11.30 – 11.50 (20’) Bazy danych – niezastąpione narzędzie w ocenie czasowości
+ wydawania wyników badań IDH1: ranking pracowni referencyjnych ds.
+ diagnostyki AML
+ mgr Michał Soin
+11.50 – 12.00 (10’) Standaryzacja metodologii oceny IDH1 w Polsce: aktualnie stosowane
+ techniki w ocenie krótkiej ścieżki
+ dr Iwona Solarska
+12.00 – 12.30 (30’) Podsumowanie procesu certyﬁkacji Laboratoriów w zakresie oceny
+ krótkiej ścieżki badania IDH1 w Polsce
+ Rozdanie certyﬁkatów w zakresie badania przesiewowego zmian w
+ genie IDH1 w czasie 48–72 h
+ dr Marta Libura
+12.30 – 12.40 (10’) Dyskusja
+12.40 – 12.50 (10’) Od wrodzonych niewydolności szpiku do transformacji białaczkowej
+ – wyzwania diagnostyczne w hematologii dziecięcej
+ dr Katarzyna Bąbol-Pokora
+12.50 – 13.05 (15’) Przerwa kawowa
+13.05 – 13.50 (45’) SESJA 6 | Młody diagnosta/genetyk
+ Sesja plakatowa/prezentacja własnych doświadczeń
+ Moderatorzy: dr Dorota Link-Lenczowska, dr Sylwia Czekalska
+13.05 – 13.20 (15’) Wykład sponsorowany
+ fastGEN MPN Cancer Kit: Experience from a Molecular GeneTcs
+ Laboratory
+ dr Petr Fajkus
+13.20 – 13.27 (7’) Proﬁl genomowy i korelacje kliniczne wysokiej hiperdiploidii u dzieci z
+ ostrą białaczką limfoblastyczną z komórek B
+ mgr Borys Styka
+13.27 – 13.34 (7’) Znaczenie diagnostyczne i prognostyczne aberracji dic(9;20) u dzieci
+ z ostrą białaczką limfoblastyczną z prekursorów B
+ mgr Łucja Walczak
+13.34 – 13.41 (7’) Wtórna ostra białaczka szpikowa z fuzją genową RUNX1:CBFA2T3
+ po leczeniu mięsaka Ewinga – opis przypadku
+ mgr Aneta Wiśnik
+13.41 – 13.50 (9’) Dyskusja
+13.50 – 13.55 (5’) Podsumowanie
+13.55 Lunch Box
+

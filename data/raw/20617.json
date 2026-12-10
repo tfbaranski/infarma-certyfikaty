@@ -1,0 +1,141 @@
+{
+ "_list": {
+  "approved": 1,
+  "certificate_no": 10151,
+  "certification_status": "compliant",
+  "city": "Warszawa",
+  "closed": true,
+  "compliant": true,
+  "created_on": "2025-09-23 14:15:20",
+  "date": "15 stycznia 2026",
+  "date_end": "2026-01-15",
+  "date_start": "2026-01-15",
+  "delete": false,
+  "edit": false,
+  "event_name": "SZCZEPIENIA OSÓB DOROSŁYCH W APTEKACH - CYKL KONFERENCJI DLA FARMACEUTÓW",
+  "event_type": "cykliczne",
+  "file_hospitality": "",
+  "file_programme": "20617-20250923141511-SZCZEPIENIA OSÓB DOROSŁYCH W APTEKACH - CYKL KONFERENCJI DLA FARMACEUTÓW.pdf",
+  "id": 20617,
+  "is_webinar": 0,
+  "location": "Novotel Warszawa Centrum",
+  "organization": false,
+  "owner": false,
+  "parent": 20592,
+  "preview": true,
+  "target_audience": "lekarze,farmaceuci",
+  "tile_color": null,
+  "url": "https://www.termedia.pl/Konferencja-SZCZEPIENIA-OSOB-DOROSLYCH-W-APTEKACH-Intro,2759,39301.html",
+  "webinar_hotel": null,
+  "webinar_hybrid": null
+ },
+ "accompany_criteria": 1,
+ "approved": 1,
+ "approved_on": "2025-09-24 15:48:31",
+ "certificate_no": 10151,
+ "certification_result": null,
+ "certification_status": "compliant",
+ "clarity_criteria": 1,
+ "created_on": "2025-09-23 14:15:20",
+ "editions": "pierwszy_raz",
+ "event_name": "SZCZEPIENIA OSÓB DOROSŁYCH W APTEKACH - CYKL KONFERENCJI DLA FARMACEUTÓW",
+ "event_type": "cykliczne",
+ "file_final_hospitality": "",
+ "file_final_programme": "",
+ "file_programme": "20617-20250923141511-SZCZEPIENIA OSÓB DOROSŁYCH W APTEKACH - CYKL KONFERENCJI DLA FARMACEUTÓW.pdf",
+ "file_programme_url": "/assets/components/ocenawydarzen/uploads/20617-20250923141511-SZCZEPIENIA%20OS%C3%93B%20DOROS%C5%81YCH%20W%20APTEKACH%20-%20CYKL%20KONFERENCJI%20DLA%20FARMACEUT%C3%93W.pdf",
+ "form_version": 231110,
+ "hospitality_criteria": 1,
+ "id": 20617,
+ "is_webinar": 0,
+ "locations": [
+  {
+   "city": "Kraków",
+   "date": "14 października 2025 - 14 stycznia 2026",
+   "date_end": "2026-01-14",
+   "date_start": "2025-10-14",
+   "location": "Hilton Garden Inn Kraków"
+  },
+  {
+   "city": "Gdańsk",
+   "date": "28 października 2025",
+   "date_end": "2025-10-28",
+   "date_start": "2025-10-28",
+   "location": "Focus Hotel Premium Gdańsk"
+  },
+  {
+   "city": "Poznań",
+   "date": "4 listopada 2025",
+   "date_end": "2025-11-04",
+   "date_start": "2025-11-04",
+   "location": "Hotel Mercure Poznań Centrum"
+  },
+  {
+   "city": "Białystok",
+   "date": "18 listopada 2025",
+   "date_end": "2025-11-18",
+   "date_start": "2025-11-18",
+   "location": "Ibis Styles Białystok"
+  },
+  {
+   "city": "Łódź",
+   "date": "9 grudnia 2025",
+   "date_end": "2025-12-09",
+   "date_start": "2025-12-09",
+   "location": "Novotel Łódź Centrum"
+  },
+  {
+   "city": "Lublin",
+   "date": "10 grudnia 2025",
+   "date_end": "2025-12-10",
+   "date_start": "2025-12-10",
+   "location": "Arche Hotel Lublin"
+  },
+  {
+   "city": "Wrocław",
+   "date": "11 grudnia 2025",
+   "date_end": "2025-12-11",
+   "date_start": "2025-12-11",
+   "location": "Ibis Styles Wroclaw Centrum"
+  },
+  {
+   "city": "Szczecin",
+   "date": "16 grudnia 2025",
+   "date_end": "2025-12-16",
+   "date_start": "2025-12-16",
+   "location": "Radisson Blu Szczecin"
+  },
+  {
+   "city": "Katowice",
+   "date": "18 grudnia 2025",
+   "date_end": "2025-12-18",
+   "date_start": "2025-12-18",
+   "location": "Novotel Katowice Centrum"
+  },
+  {
+   "city": "Warszawa",
+   "date": "15 stycznia 2026",
+   "date_end": "2026-01-15",
+   "date_start": "2026-01-15",
+   "location": "Novotel Warszawa Centrum"
+  }
+ ],
+ "meta_criteria": 1,
+ "organiser_1": "Termedia s.p z.o.o.",
+ "organiser_2": "",
+ "organiser_3": "Termedia s.p z.o.o.",
+ "organiser_4": "",
+ "organiser_5": "",
+ "parent": 20592,
+ "participants": "50_99_uczestnikow",
+ "programme_criteria": 1,
+ "public_comments": "",
+ "range": "krajowy",
+ "rx_accessibility_criteria": 1,
+ "status": "closed",
+ "target_audience": [
+  "lekarze",
+  "farmaceuci"
+ ],
+ "url": "https://www.termedia.pl/Konferencja-SZCZEPIENIA-OSOB-DOROSLYCH-W-APTEKACH-Intro,2759,39301.html"
+}

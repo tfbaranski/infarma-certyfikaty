@@ -1,0 +1,62 @@
+#src: /assets/components/ocenawydarzen/uploads/23860-20261026114333-Pom%20Hem%20Meeting%20program.pdf
+ 8:30 Opening of the Conference
+9:00-10:50 InterHem Conference (Interreg VIA Project)
+ Chair: Bogusław Machaliński, Christian A. Schmidt
+Dendritic cell therapies: towards low-cost personalized cancer vaccines (20’)
+Paweł Kaliński (Pittsburg, USA)
+PIM kinases in DLBCL: from pathogenesis to targeted therapy (15’)
+Przemysław Juszczyński (Warsaw, Poland)
+The dynamics of pediatric ALL: from cellular di erentiation to hematopoietic reprogramming (15’)
+Krzysztof Szade (Cracow, Poland)
+BCL11B depletion restrains exhaustion and enhances antitumor activity of CISH-de cient CD8+ T cells (15’)
+Christian A. Schmidt (Greifswald, Germany)
+BCL11B/CISH-depleted DAP12 based CAR T cells enhance selectivity in a 3D solid tumor model (15’)
+Björn Lode (Greifswald, Germany)
+HSA-HA Nanoparticles Co-delivering Angiostatin and Thrombospondin-1 Modulate Myeloma Cell–
+Microenvironment Signaling Through Coordinated Inhibition of Angiogenic and Chemokine Pathways (15’)
+Bogusław Machaliński (Szczecin, Poland)
+Next-generation sequencing in comprehensive diagnostics of rare hematological diseases (15’)
+Tomasz Stokłosa (Warsaw, Poland)
+ 10:50-11:00 co ee break
+11:00-12:00 Honorary Lecture
+Mystery of Cancer Initiation: Lessons from the Bladder Cancer Model
+Bogdan Czerniak (Houston, USA)
+ 12:00-12:45 lunch
+12:45-13:45 Session – Plasma cell discrasias
+ Chair: Jan Krönke, Jan Maciej Zaucha
+From MGUS to MGCS: when a small clone causes major disease (15’)
+Krzysztof Giannopoulos (Lublin, Poland)
+New concepts for rst line therapy in multiple myeloma - All in? (15’)
+Jan Krönke (Greifswald, Germany)
+Second line therapy in resistant immunologic complications after CAR-T cell therapy (15’)
+Jan Maciej Zaucha (Gdańsk, Poland)
+The next CAR revolution: emerging trends and future directions (15’)
+Grzegorz Basak (Warsaw, Poland)
+ 13:45-14:00 co ee break
+ff
+ff
+ fi
+ ff
+ fi
+14:00-14:45 Session – AML
+ Chair: Christian Junghanss, Agnieszka Wierzbowska
+Relapsed and refractory AML – the European IMPACT-AML project (15’)
+Christian Junghanss (Rostock, Germany)
+Personalized approach to treatment of newly diagnosed AML patients (15’)
+Agnieszka Wierzbowska (Łódź, Poland)
+Beyond BCL2 Inhibition: Exploiting Mitochondrial and Metabolic Vulnerabilities in AML (15’)
+Natalia Baran (Bern, Switzerland)
+ 14:45-15:00 co ee break
+15:00-16:30 Session – South Baltic – panel discussion
+Niels Henrik Hollander (South Baltic Projects) (Zealand, Denmark)
+Bogusław Machaliński/Christian A. Schmidt (Szczecin, Poland/Greifswald, Germany)
+Panelists
+Bogusław Machaliński (Szczecin, Poland)
+Christian A. Schmidt (Greifswald, Germany)
+Niels Henrik Hollander (Zealand, Denmark)
+Christian Junghanss (Rostock, Germany)
+Jan Maciej Zaucha (Gdańsk, Poland)
+Jan Krönke (Greifswald, Germany)
+16:30 Closing remarks
+ ff
+

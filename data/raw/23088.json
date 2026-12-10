@@ -1,0 +1,154 @@
+{
+ "_list": {
+  "approved": 1,
+  "certificate_no": 11436,
+  "certification_status": "compliant",
+  "city": "Opole",
+  "closed": true,
+  "compliant": true,
+  "created_on": "2026-07-20 11:42:50",
+  "date": "27 października 2026",
+  "date_end": "2026-10-27",
+  "date_start": "2026-10-27",
+  "delete": false,
+  "edit": false,
+  "event_name": "SZCZEPIMY W APTEKACH",
+  "event_type": "cykliczne",
+  "file_hospitality": "",
+  "file_programme": "23088-20260723103008-Szczepimy w aptekach Agenda.docx",
+  "id": 23088,
+  "is_webinar": 0,
+  "location": "Hotel Mercure",
+  "organization": false,
+  "owner": false,
+  "parent": null,
+  "preview": true,
+  "target_audience": "farmaceuci",
+  "tile_color": null,
+  "url": "https://szczepimywaptekach.pl/",
+  "webinar_hotel": null,
+  "webinar_hybrid": null
+ },
+ "accompany_criteria": 1,
+ "approved": 1,
+ "approved_on": "2026-07-23 10:30:22",
+ "certificate_no": 11436,
+ "certification_result": null,
+ "certification_status": "compliant",
+ "clarity_criteria": 1,
+ "created_on": "2026-07-20 11:42:50",
+ "editions": "wiecej_niz_3",
+ "event_name": "SZCZEPIMY W APTEKACH",
+ "event_type": "cykliczne",
+ "file_final_hospitality": "",
+ "file_final_programme": "",
+ "file_programme": "23088-20260723103008-Szczepimy w aptekach Agenda.docx",
+ "file_programme_url": "/assets/components/ocenawydarzen/uploads/23088-20260723103008-Szczepimy%20w%20aptekach%20Agenda.docx",
+ "form_version": 260527,
+ "hospitality_criteria": 1,
+ "id": 23088,
+ "is_webinar": 0,
+ "locations": [
+  {
+   "city": "Kalisz",
+   "date": "10 września 2026",
+   "date_end": "2026-09-10",
+   "date_start": "2026-09-10",
+   "location": "Hotel Hampton by Hilton"
+  },
+  {
+   "city": "Olsztyn",
+   "date": "14 września 2026",
+   "date_end": "2026-09-14",
+   "date_start": "2026-09-14",
+   "location": "Hotel Przystań"
+  },
+  {
+   "city": "Toruń",
+   "date": "17 września 2026",
+   "date_end": "2026-09-17",
+   "date_start": "2026-09-17",
+   "location": "Hotel Bulwar"
+  },
+  {
+   "city": "Oświęcim",
+   "date": "28 września 2026",
+   "date_end": "2026-09-28",
+   "date_start": "2026-09-28",
+   "location": "Hotel Hampton by Hilton"
+  },
+  {
+   "city": "Bielsko Biała",
+   "date": "29 września 2026",
+   "date_end": "2026-09-29",
+   "date_start": "2026-09-29",
+   "location": "Hotel Ibis Styles"
+  },
+  {
+   "city": "Bydgoszcz",
+   "date": "7 października 2026",
+   "date_end": "2026-10-07",
+   "date_start": "2026-10-07",
+   "location": "Hotel Mercure"
+  },
+  {
+   "city": "Włocławek",
+   "date": "8 października 2026",
+   "date_end": "2026-10-08",
+   "date_start": "2026-10-08",
+   "location": "Hotel Victoria"
+  },
+  {
+   "city": "Tarnów",
+   "date": "13 października 2026",
+   "date_end": "2026-10-13",
+   "date_start": "2026-10-13",
+   "location": "Hotel Słoneczne Wzgórze"
+  },
+  {
+   "city": "Świlcza k/ Rzeszowa",
+   "date": "14 października 2026",
+   "date_end": "2026-10-14",
+   "date_start": "2026-10-14",
+   "location": "Hotel Wellness & SPA"
+  },
+  {
+   "city": "Kielce",
+   "date": "20 października 2026",
+   "date_end": "2026-10-20",
+   "date_start": "2026-10-20",
+   "location": "Grand Hotel"
+  },
+  {
+   "city": "Radom",
+   "date": "21 października 2026",
+   "date_end": "2026-10-21",
+   "date_start": "2026-10-21",
+   "location": "Hotel Europejski Boutique"
+  },
+  {
+   "city": "Opole",
+   "date": "27 października 2026",
+   "date_end": "2026-10-27",
+   "date_start": "2026-10-27",
+   "location": "Hotel Mercure"
+  }
+ ],
+ "meta_criteria": 1,
+ "organiser_1": "MedicalEvents",
+ "organiser_2": "",
+ "organiser_3": "OKRĘGOWA IZBA APTEKARSKA W WARSZAWIE",
+ "organiser_4": "",
+ "organiser_5": "",
+ "parent": null,
+ "participants": "50_99_uczestnikow",
+ "programme_criteria": 1,
+ "public_comments": null,
+ "range": "lokalny",
+ "rx_accessibility_criteria": 1,
+ "status": "closed",
+ "target_audience": [
+  "farmaceuci"
+ ],
+ "url": "https://szczepimywaptekach.pl/"
+}

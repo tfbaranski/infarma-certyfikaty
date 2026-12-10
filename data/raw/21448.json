@@ -1,0 +1,168 @@
+{
+ "_list": {
+  "approved": 1,
+  "certificate_no": 10579,
+  "certification_status": "compliant",
+  "city": "Warszawa",
+  "closed": true,
+  "compliant": true,
+  "created_on": "2026-01-21 15:02:48",
+  "date": "28 listopada 2026",
+  "date_end": "2026-11-28",
+  "date_start": "2026-11-28",
+  "delete": false,
+  "edit": false,
+  "event_name": "Forum Lekarza Praktyka Medycyna Rodzinna 2026",
+  "event_type": "cykliczne",
+  "file_hospitality": "",
+  "file_programme": "21448-20260121150211-FLP 2026.docx",
+  "id": 21448,
+  "is_webinar": 0,
+  "location": "Hotel Novotel Centrum",
+  "organization": false,
+  "owner": false,
+  "parent": 21390,
+  "preview": true,
+  "target_audience": "lekarze",
+  "tile_color": null,
+  "url": "http://www.forumlekarzapraktyka.pl",
+  "webinar_hotel": null,
+  "webinar_hybrid": null
+ },
+ "accompany_criteria": 1,
+ "approved": 1,
+ "approved_on": "2026-01-22 11:23:05",
+ "certificate_no": 10579,
+ "certification_result": null,
+ "certification_status": "compliant",
+ "clarity_criteria": 1,
+ "created_on": "2026-01-21 15:02:48",
+ "editions": "wiecej_niz_3",
+ "event_name": "Forum Lekarza Praktyka Medycyna Rodzinna 2026",
+ "event_type": "cykliczne",
+ "file_final_hospitality": "",
+ "file_final_programme": "",
+ "file_programme": "21448-20260121150211-FLP 2026.docx",
+ "file_programme_url": "/assets/components/ocenawydarzen/uploads/21448-20260121150211-FLP%202026.docx",
+ "form_version": 231110,
+ "hospitality_criteria": 1,
+ "id": 21448,
+ "is_webinar": 0,
+ "locations": [
+  {
+   "city": "Wrocław",
+   "date": "28 lutego 2026",
+   "date_end": "2026-02-28",
+   "date_start": "2026-02-28",
+   "location": "Hotel Hilton"
+  },
+  {
+   "city": "Łódź",
+   "date": "7 marca 2026",
+   "date_end": "2026-03-07",
+   "date_start": "2026-03-07",
+   "location": "Hotel Hilton"
+  },
+  {
+   "city": "Warszawa",
+   "date": "28 marca 2026",
+   "date_end": "2026-03-28",
+   "date_start": "2026-03-28",
+   "location": "Hotel Golden Tulip"
+  },
+  {
+   "city": "Gdynia",
+   "date": "11 kwietnia 2026",
+   "date_end": "2026-04-11",
+   "date_start": "2026-04-11",
+   "location": "Hotel Mercure"
+  },
+  {
+   "city": "Poznań",
+   "date": "18 kwietnia 2026",
+   "date_end": "2026-04-18",
+   "date_start": "2026-04-18",
+   "location": "Hotel Mercure"
+  },
+  {
+   "city": "Kraków",
+   "date": "9 maja 2026",
+   "date_end": "2026-05-09",
+   "date_start": "2026-05-09",
+   "location": "Hotel Hilton"
+  },
+  {
+   "city": "Bydgoszcz",
+   "date": "23 maja 2026",
+   "date_end": "2026-05-23",
+   "date_start": "2026-05-23",
+   "location": "Hotel Qubus"
+  },
+  {
+   "city": "Białystok",
+   "date": "13 czerwca 2026",
+   "date_end": "2026-06-13",
+   "date_start": "2026-06-13",
+   "location": "Hotel Ibis Styles"
+  },
+  {
+   "city": "Szczecin",
+   "date": "12 września 2026",
+   "date_end": "2026-09-12",
+   "date_start": "2026-09-12",
+   "location": "Hotel Courtyard by Marriott"
+  },
+  {
+   "city": "Olsztyn",
+   "date": "19 września 2026",
+   "date_end": "2026-09-19",
+   "date_start": "2026-09-19",
+   "location": "Hotel Wileński"
+  },
+  {
+   "city": "Rzeszów",
+   "date": "3 października 2026",
+   "date_end": "2026-10-03",
+   "date_start": "2026-10-03",
+   "location": "Hotel Hilton"
+  },
+  {
+   "city": "Lublin",
+   "date": "10 października 2026",
+   "date_end": "2026-10-10",
+   "date_start": "2026-10-10",
+   "location": "Hotel Mercure"
+  },
+  {
+   "city": "Katowice",
+   "date": "21 listopada 2026",
+   "date_end": "2026-11-21",
+   "date_start": "2026-11-21",
+   "location": "Hotel Courtyard by Marriott"
+  },
+  {
+   "city": "Warszawa",
+   "date": "28 listopada 2026",
+   "date_end": "2026-11-28",
+   "date_start": "2026-11-28",
+   "location": "Hotel Novotel Centrum"
+  }
+ ],
+ "meta_criteria": 1,
+ "organiser_1": "Medical Experts",
+ "organiser_2": "",
+ "organiser_3": "Medical Experts",
+ "organiser_4": "",
+ "organiser_5": "",
+ "parent": 21390,
+ "participants": "powyzej_2000",
+ "programme_criteria": 1,
+ "public_comments": null,
+ "range": "krajowy",
+ "rx_accessibility_criteria": 1,
+ "status": "closed",
+ "target_audience": [
+  "lekarze"
+ ],
+ "url": "http://www.forumlekarzapraktyka.pl"
+}

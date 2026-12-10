@@ -1,0 +1,140 @@
+{
+ "_list": {
+  "approved": 1,
+  "certificate_no": 10585,
+  "certification_status": "compliant",
+  "city": "Gdynia",
+  "closed": true,
+  "compliant": true,
+  "created_on": "2026-01-19 16:07:32",
+  "date": "21 listopada 2026",
+  "date_end": "2026-11-21",
+  "date_start": "2026-11-21",
+  "delete": false,
+  "edit": false,
+  "event_name": "Akademia Interny 2026",
+  "event_type": "cykliczne",
+  "file_hospitality": "",
+  "file_programme": "21407-20260119160636-Cykl AKADEMIA INTERNY 2026 - program 2026 .pdf",
+  "id": 21407,
+  "is_webinar": 0,
+  "location": "Hotel Mercure",
+  "organization": false,
+  "owner": false,
+  "parent": null,
+  "preview": true,
+  "target_audience": "lekarze",
+  "tile_color": null,
+  "url": "https://akademiainterny.pl/",
+  "webinar_hotel": null,
+  "webinar_hybrid": null
+ },
+ "accompany_criteria": 1,
+ "approved": 1,
+ "approved_on": "2026-01-22 12:57:21",
+ "certificate_no": 10585,
+ "certification_result": null,
+ "certification_status": "compliant",
+ "clarity_criteria": 1,
+ "created_on": "2026-01-19 16:07:32",
+ "editions": "mniej_jak_3",
+ "event_name": "Akademia Interny 2026",
+ "event_type": "cykliczne",
+ "file_final_hospitality": "",
+ "file_final_programme": "",
+ "file_programme": "21407-20260119160636-Cykl AKADEMIA INTERNY 2026 - program 2026 .pdf",
+ "file_programme_url": "/assets/components/ocenawydarzen/uploads/21407-20260119160636-Cykl%20AKADEMIA%20INTERNY%202026%20-%20program%202026%20.pdf",
+ "form_version": 231110,
+ "hospitality_criteria": 1,
+ "id": 21407,
+ "is_webinar": 0,
+ "locations": [
+  {
+   "city": "Kraków",
+   "date": "7 marca 2026",
+   "date_end": "2026-03-07",
+   "date_start": "2026-03-07",
+   "location": "Holiday Inn Krakow City Centre"
+  },
+  {
+   "city": "Katowice",
+   "date": "21 marca 2026",
+   "date_end": "2026-03-21",
+   "date_start": "2026-03-21",
+   "location": "Aula A-3 im. prof. W. Zahorskiego, SUM"
+  },
+  {
+   "city": "Poznań",
+   "date": "11 kwietnia 2026",
+   "date_end": "2026-04-11",
+   "date_start": "2026-04-11",
+   "location": "Hotel Moderno"
+  },
+  {
+   "city": "Wrocław",
+   "date": "18 kwietnia 2026",
+   "date_end": "2026-04-18",
+   "date_start": "2026-04-18",
+   "location": "Hotel Mercure Wrocław Centrum"
+  },
+  {
+   "city": "Szczecin",
+   "date": "16 maja 2026",
+   "date_end": "2026-05-16",
+   "date_start": "2026-05-16",
+   "location": "Hotel COURTYARD BY MARRIOTT"
+  },
+  {
+   "city": "Bydgoszcz",
+   "date": "13 czerwca 2026",
+   "date_end": "2026-06-13",
+   "date_start": "2026-06-13",
+   "location": "CITY HOTEL"
+  },
+  {
+   "city": "Lublin",
+   "date": "5 września 2026",
+   "date_end": "2026-09-05",
+   "date_start": "2026-09-05",
+   "location": "Hotel Ibis Styles Lublin Stare Miasto"
+  },
+  {
+   "city": "Warszawa",
+   "date": "26 września 2026",
+   "date_end": "2026-09-26",
+   "date_start": "2026-09-26",
+   "location": "Hotel Novotel Centrum"
+  },
+  {
+   "city": "Olsztyn",
+   "date": "10 października 2026",
+   "date_end": "2026-10-10",
+   "date_start": "2026-10-10",
+   "location": "Hotel Przystań"
+  },
+  {
+   "city": "Gdynia",
+   "date": "21 listopada 2026",
+   "date_end": "2026-11-21",
+   "date_start": "2026-11-21",
+   "location": "Hotel Mercure"
+  }
+ ],
+ "meta_criteria": 1,
+ "organiser_1": "Exima Solutions sp. z o.o.",
+ "organiser_2": "",
+ "organiser_3": "Exima Solutions sp. z o. o.",
+ "organiser_4": "",
+ "organiser_5": "",
+ "parent": null,
+ "participants": "100_399_uczestnikow",
+ "programme_criteria": 1,
+ "public_comments": null,
+ "range": "krajowy",
+ "rx_accessibility_criteria": 1,
+ "status": "closed",
+ "target_audience": [
+  "lekarze"
+ ],
+ "url": "https://akademiainterny.pl/"
+}

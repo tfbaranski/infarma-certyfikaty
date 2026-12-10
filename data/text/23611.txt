@@ -1,0 +1,77 @@
+#src: /assets/components/ocenawydarzen/uploads/23611-20260922073226-PROGRAM%20KURSU.pdf
+PROGRAM KURSU
+16.10.2026
+Zjazd bazowy – stacjonarnie (6 h): Fundamenty i start przeglądu
+Prowadząca: dr hab. n. med. i n. o zdr. Dorota Sys, prof. CMKP
+10:00-10:15 Wprowadzenie do przeglądów systematycznych: rodzaje przeglądów, standardy (PRISMA
+2020), etapy pracy
+10:15-11:30 Formułowanie pytania badawczego metodyką PICO – warsztat na własnych tematach
+uczestników
+11:30-12:30 Definiowanie kryteriów włączenia i wyłączenia badań
+12:30-14:00 Protokół przeglądu i rejestracja w PROSPERO
+14:00-15:00 Strategia przeszukiwania baz danych (PubMed, Scopus, Web of Science, Cochrane) –
+budowanie zapytań, warsztat
+15:00-16:00 Wprowadzenie do selekcji badań i diagramu PRISMA; konfiguracja narzędzi
+wspierających (np. Rayyan)
+→ Zadanie do kolejnego spotkania: uruchomienie wyszukiwania i eksport rekordów dla własnego
+tematu
+31.10.2026 Spotkanie online 1 (2 h): Selekcja badań
+Prowadząca: dr hab. n. med. i n. o zdr. Dorota Sys, prof. CMKP
+17:00-18:00 Screening tytułów/abstraktów i pełnych tekstów; stosowanie kryteriów włączenia i
+wyłączenia w praktyce
+18:00-19:00 Diagram przepływu PRISMA i dokumentacja procesu; omówienie wyników wyszukiwania
+uczestników
+→ Między spotkaniami: przeprowadzenie selekcji we własnym przeglądzie
+14.11.2026 Spotkanie online 2 (2 h): Ekstrakcja danych i ocena ryzyka błędu
+Prowadząca: dr hab. n. med. i n. o zdr. Dorota Sys, prof. CMKP
+17:00-18:00 Projekt arkusza ekstrakcji danych
+18:00-19:00 Ocena ryzyka stronniczości: RoB 2, ROBINS-I, Newcastle–Ottawa
+→ Między spotkaniami: ekstrakcja danych i ocena jakości włączonych badań
+28.11.2026 Spotkanie online 3 (2 h): Wprowadzenie do metaanalizy
+Prowadząca: dr hab. n. med. i n. o zdr. Dorota Sys, prof. CMKP
+17:00-18:00 Miary efektu, modele (stały/losowy), heterogeniczność (I²)
+18:00-19:00 Kiedy metaanaliza jest zasadna, a kiedy właściwsza jest synteza narracyjna
+→ Między spotkaniami: przygotowanie danych do analizy
+12.12.2026 Spotkanie online 4 (2 h): Metaanaliza w praktyce i interpretacja
+Prowadząca: dr hab. n. med. i n. o zdr. Dorota Sys, prof. CMKP
+17:00-18:00 Analiza w R (metafor) lub RevMan; forest plot, funnel plot, ocena błędu publikacji
+18:00-19:00 Interpretacja wyników i ocena jakości dowodów (GRADE)
+→ Między spotkaniami: wykonanie analiz dla własnego przeglądu
+23.01.2027 Spotkanie online 5 (2 h): Redakcja manuskryptu i podsumowanie
+Prowadząca: dr hab. n. med. i n. o zdr. Dorota Sys, prof. CMKP
+17:00-17:30 Struktura manuskryptu: tabele, wykresy, opis wyników, dyskusja, wnioski
+17:30-18:00 Właściwa prezentacja wyników w manuskrypcie i supplementary materials
+18:00-18:40 Zgodność z wytycznymi PRISMA 2020; przygotowanie do publikacji
+18:40-19:00 Podsumowanie i ewaluacja kursu
+Materiały i ewaluacja
+Uczestnicy otrzymują materiały do każdego etapu: omówienia, listy kontrolne, zestawy pytań oraz
+wskazówki dotyczące efektywnego przeszukiwania baz. Uczestnicy otrzymują zaświadczenie o
+ukończeniu kursu. Ostatnie spotkanie obejmuje podsumowanie oraz ewaluację kursu.
+Przegląd systematyczny i metaanaliza
+od pytania badawczego do publikacji
+Formuła hybrydowa: 6 h stacjonarnie + 5 spotkań online po 2 h (łącznie 16 h)
+Cel kursu
+Dostarczenie uczestnikom kompleksowej wiedzy i praktycznych umiejętności w zakresie
+przeprowadzania przeglądów systematycznych oraz przygotowania kompletnego manuskryptu
+gotowego do publikacji – od rygorystycznego formułowania pytania badawczego, przez
+systematyczne przeszukiwanie literatury, selekcję i ocenę ryzyka stronniczości, po analizę danych i
+precyzyjne raportowanie wyników.
+Efekty kształcenia
+Po ukończeniu kursu uczestnik będzie potrafił:
+sformułować precyzyjne pytanie badawcze metodyką PICO;
+zdefiniować kryteria włączenia i wyłączenia badań;
+efektywnie przeszukiwać bazy danych (PubMed, Scopus, Web of Science, Cochrane);
+przeprowadzić selekcję artykułów zgodnie z PRISMA flow chart i udokumentować każdy etap;
+ocenić ryzyko stronniczości i błędu systematycznego włączonych badań;
+przeprowadzić analizę statystyczną i metaanalizę z uwzględnieniem heterogeniczności;
+zinterpretować wyniki w kontekście badanego zagadnienia;
+przygotować kompletny manuskrypt (właściwa prezentacja wyników w tekście i supplementary
+materials) zgodny z wytycznymi PRISMA 2020.
+Efekt końcowy: gotowy do publikacji przegląd literatury – pod warunkiem systematycznej realizacji
+zadań pomiędzy kolejnymi spotkaniami.
+Forma zajęć
+Szkoła/mentoring – każdy uczestnik pracuje nad własnym przeglądem. Kurs rozpoczyna się 6-
+godzinnym zjazdem bazowym w formie stacjonarnej (integracja grupy, warsztaty i uruchomienie
+prac), a następnie prowadzony jest w formie 5 spotkań online po 2 godziny, w rytmie mentoringu z
+pracą własną pomiędzy spotkaniami.
+

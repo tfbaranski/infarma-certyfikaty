@@ -1,0 +1,27 @@
+#src: /assets/components/ocenawydarzen/uploads/21887-20260225141630-agenda_2026_04_17-18.pdf
+Zaawansowane warsztaty dla elektroradiologów CT:
+badania kardiologiczne, perfuzja mózgowia oraz
+badania dwuenergetyczne.
+Data i miejsce: Wykłady oraz warsaztaty poprowadzą:
+17–18 kwietnia 2026 y Dominika Borowik – Starsza Specjalistka ds. Aplikacji
+Akademia Siemens Healthineers, y Joanna Dobrołęcka-Ciskowska – Starsza Specjalistka ds. Aplikacji
+Warszawa, ul. Polna 11, piętro IX y Karolina Kołsut – Starsza Specjalistka ds. Aplikacji
+Piątek 17 kwietnia 2026 Sobota 18 kwietnia 2026
+12:30 – 13:00 Kawa 09:00 – 11:30 BADANIA TK W PEDIATRII
+13:00 – 13:15 Powitanie, wprowadzenie oraz agenda spotkania. Optymalizacja dawki. Protokoły badań.
+ Omówienie zasad korzystania ze stacji (symulator). 11:30 – 11:45 Przerwa kawowa
+13:15 – 15:00 TWORZENIE I ZAPISYWANIE PROTOKOŁÓW 11:45 – 12:45 TESTY PODSTAWOWE W TK
+ Łączenie protokołów. My exam designer. Wykonywanie testów podstawowych TK.
+ Scan protocol assistant. My exam companion. 12:45 – 13:15 Dyskusja – najczęściej występujące problemy
+15:00 – 15:15 Przerwa kawowa podczas planowania i wykonywania badań.
+15:15 – 16:45 WIELOFAZOWE BADANIA ŁĄCZONE 13:15 – 13:30 QUIZ z nagrodami
+ Protokoły badań łączonych.
+ Ćwiczenia na symulatorach.
+16:45 – 17:00 Przerwa kawowa
+17:00 – 18:45 BADANIA ANGIO-TK
+ Test Bolus/Bolus Tracking.
+ Zasady wykonywania badań Angio-TK.
+ Protokoły badań angio oraz badań DSA.
+ Ćwiczenia na symulatorach.
+18:45 – 19:00 Podsumowanie pierwszego dnia
+

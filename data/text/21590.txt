@@ -1,0 +1,61 @@
+#src: /assets/components/ocenawydarzen/uploads/21590-20260206124130-Warsztaty%20IGHV%20Rzesz%C3%B3w_luty2026_program_AKCEPT%20kopia.pdf
+WARSZTATY DIAGNOSTYCZNE
+ANALIZA REARANŻACJI I STANU ZMUTOWANIA GENU IGHV
+ METODĄ TAG-CLL W TECHNOLOGII NGS ILLUMINA
+ Rzeszów, 16-17.02.2026 r.
+WARSZTATY DIAGNOSTYCZNE
+Analiza rearanżacji i stanu zmutowania genu IGHV metodą TAG-CLL
+w technologii NGS Illumina
+Miejsce Warsztatów:
+Pracownia Biologii Molekularnej Kliniki Hematologii
+Uniwersytecki Szpital Kliniczny w Rzeszowie
+ul. Fryderyka Szopena 2, 35-055 Rzeszów
+Termin: 16-17.02.2026 r.
+PLAN WARSZTATÓW:
+Dzień 1 | 16.02.2026
+ Przygotowanie bibliotek
+ Mgr Kamila Pawlik
+8:00-8:15 Szkolenie BHP/Ppoż
+8:15-8:45 Omówienie teoretyczne protokołu laboratoryjnego (cz. 1):
+ izolacja i amplifikacja
+8:45-12:00 Amplifikacja materiału genetycznego przygotowanego przez uczestników
+ Dr Monika Pępek
+9:30-11:30 Omówienie teoretyczne protokołu laboratoryjnego (cz. 2):
+ oczyszczanie, tagmentacja
+11:30-12:00 Przerwa kawowa
+12:00-12:30 Oczyszczanie próbek i analiza QC
+12:30-14:30 Przeprowadzenie tagmentacji
+ Mgr inż. Justyna Załocha
+14:00-14:30 Podczas BLT-PCR, omówienie teoretyczne protokołu laboratoryjnego
+ (cz. 3 i 4): poolowanie i denaturacja. Najczęstsze błędy popełniane
+ przy protokole nextera
+14:30-15:00 Lunch (catering)
+15:00-16:30 Poolowanie i qc bibliotek, rozmrażanie odczynników do sekwencjonowania,
+ denaturacja, sekwencjonowanie
+Dzień 2 | 17.02.2026
+8:00-14:15 Analiza bioinformatyczna i immunoinformatyczna
+ Dr Marzena Wojtaszewska
+8:00-9:00 Omówienie teoretyczne: kluczowe parametry sekwencjonowania.
+ Wewnątrzlaboratoryjna kontrola jakości
+9:00-9:30 Omówienie teoretyczne: struktura genów IGHV a struktura danych fastq
+9:30-10:15 Omówienie teoretyczne: prezentacja programu MIXCR
+ • Instalacja programu
+ • aktywacja licencji i dodanie zmiennej środowiskowej javy
+ • obsługa wiersza poleceń
+ • podstawowe komendy MIXCR, ich tworzenie i modyfikacje
+ • formaty plików i konwersja *TSV do *XLSX
+10:15-10:30 Przerwa kawowa
+Zajęcia praktyczne prowadzone wspólnie przez wszystkich prowadzących
+10:30-12:00 Warsztaty praktyczne przy komputerach:
+ • obsługa wiersza poleceń
+ • skrypt autobatch do automatycznej analizy wyników
+ • obróbka wyników własnych analiz i przykładów przygotowanych
+ przez gospodarzy
+12:00-13:00 Omówienie trudnych przypadków i diagnostyka błędów
+13:00-14:00 Czas dla Sponsora
+14:00-14:15 Zakończenie warsztatów i lunch
+ PATRONAT:
+Alfakonferencje Sp. z o.o.
+ul. Wiosenna 15
+60-185 Skórzewo
+

@@ -1,0 +1,164 @@
+#src: /assets/components/ocenawydarzen/uploads/21531-20260127154540-Konferencja%20SGL%20PTGC%2012-13.03.2026%20v1%20Warszawa%20%28004%29.pdf
+Konferencja SGL 12-13.03.2026 v1
+„Diagnostyka genetyczna nowotworów litych AD 2026– standardy, praktyka,
+perspektywy kliniczne - postęp w diagnostyce nowotworów od I wydania standardów
+PTGC w 2024”
+Miejsce: Sound Garden Hotel, Żwirki i Wigury 18, 02-092 Warszawa
+Termin: 12-13 Marzec 2026
+Organizator: Polskie Towarzystwo Genetyki Człowieka Sekcja Guzów Litych
+Przewodniczący: prof. Artur Kowalik
+DZIEŃ I – CZWARTEK, 12 marzec 2026
+09:30–10:30 — Prowadzenie:
+dr hab. Artur Kowalik – Przewodniczący Sekcji Guzów Litych PTGC
+10:30–11:30 — wykład inauguracyjny – Gene Fusions in Digestive Cancers: Detection
+and Clinical Impact
+dr Jerzy Lasota (National Cancer Institute, Bethesda, USA)
+SESJA I – REGULACJE, STANDARDY I ORGANIZACJA
+LABORATORIÓW
+11:00–12:00
+Moderatorzy: dr hab. Izabela Łaczmańska
+Propozycje wykładów (10min):
+ 1. PN-EN ISO 15189:2023-02 – czy laboratoria molekularne w Polsce są gotowe na
+ wdrożenie? (I. Łaczmańska)
+ 2. Spotkanie informacyjne z przedstawicielem Polskiego Centrum Akredytacji (do
+ potwierdzenia - organizuje IŁ)
+ 3. Kwalifikacje i kompetencje personelu genetycznych laboratoriów diagnostycznych -
+ co mówi polskie prawo? (nie wiem kto)
+ 4. LDT – jak spełnić warunki dyrektywy IVDR (mgr Mariola Semeniuk - Wrocław (od
+ IŁ))
+ 5. Koszt walidacji panelu NGS w świetle dyrektywy IVDR (dr Marzena Wojtaszewska
+ Marzena Wojtaszewska)
+12:00–12:15 – Przerwa kawowa
+ 1
+Konferencja SGL 12-13.03.2026 v1
+SESJA II – DIAGNOSTYKA GENETYCZNA Nowotworów gruczołów
+dokrewnych
+12:15–13:00
+Moderatorzy: dr hab. Małgorzata Oczko-Wojciechowska i dr Dagmara Rusinek
+Wykłady:
+ 1. Rola diagnostyki genetycznej w nowotworach tarczycy (Dr Dagmara Rusinek)
+ 2. Diagnostyka genetyczna w rzadkich zespołach gruczołów dokrewnychMałgorzata
+ Oczko-Wojciechowska (Zakład Genetyki Klinicznej i Molekularnej NIO-PIB,
+ Oddział w Gliwicach)
+ 3. Anaplastyczny rak tarczycy wyzwanie diagnostyczne oraz terapeutyczne (Dr Kinga
+ Hińcza - Nowak ŚCO, Kielce).
+ 4. Sekwencjonowanie genomu pacjentów chorych na sporadycznego raka rdzeniastego
+ tarczycy - czy znajdujemy to czego szukamy? mgr. inż. Hanna Langer-Macioł
+ (Zakład Genetyki Klinicznej i Molekularnej NIO-PIB, Oddział w Gliwicach)
+SESJA III – DIAGNOSTYKA GENETYCZNA RAKA PŁUCA
+13:00–14:45
+Moderatorzy: Dr n. med. Andrzej Tysarowski i Prof Marzena Lewandowska
+Wykłady:
+ • Rekomendacje ESCAT / ESMO / NCCN w NSCLC – czego oczekuje klinicysta od
+ laboratorium?
+ dr hab. Adam Płużański
+ • Aktualne molekularne czynniki predykcyjne w raku płuca
+ dr hab. Marzena Lewandowska
+ • Jakość i ilość materiału biologicznego – biopsja cienkoigłowa oczami klinicysty i
+ diagnosty
+ • Biopsja płynna vs FFPE – porównanie wyników (badanie LARGO)
+14:45–15:45 – Lunch/ sesja plakatowa
+SESJA IV - NOWOTWORY KOBIECE (JAJNIK, ENDOMETRIUM, PIERŚ)
+ 2
+Konferencja SGL 12-13.03.2026 v1
+15:45–17:15
+Moderatorzy: dr hab. Artur Kowalik, dr hab. Małgorzata Oczko-Wojciechowska
+Wykłady:
+Wykłady m.in.:
+ • Zakres badań germinalnych w raku piersi
+ • Profil molekularny raka endometrium (POLE, MMR, BRCA, TP53)
+ • MSI/MMR – qPCR, NGS czy IHC?
+ • Nowości w diagnostyce raka piersi (PIK3CA, AKT1, ESR1, NTRK)
+ • Jak wynik molekularny wpływa na decyzje terapeutyczne? – perspektywa kliniczna
+17:15–17:30 – Przerwa kawowa
+18:00–19:00 — POSIEDZENIE SEKCJI GUZÓW LITYCH PTGC (dla
+członków)
+Tematy:
+ ● Sprawozdanie z działalności
+ ● Plan działań na 2026–2027
+ ● Tworzenie grup roboczych i rejestrów molekularnych (TAK)
+ ● Dyskusja o wdrożeniu krajowych standardów diagnostycznych
+19:30 – 22:00 – spotkanie networkingowe
+DZIEŃ II – PIĄTEK, 13 marzec 2026
+SESJA V Bioinformatyka w badaniach genetycznych
+8.30 - 9.30- Moderator: Prof Małgorzata Oczko-Wojciechowska
+Wykłady:
+ • Bioinformatyczna kontrola jakości NGS – mgr inż. Marta Cieślicka
+ • Analiza wariantów germinalnych – mgr inż. Hanna Langer-Macioł
+ • Analiza CNV w badaniach NGS – dr inż. Aleksandra Pfeifer
+SESJA VI – NOWOTWORY OŚRODKOWEGO UKŁADU NERWOWEGO I
+NOWOTWORY DZIECIĘCE
+ 3
+Konferencja SGL 12-13.03.2026 v1
+9:30 - 10:15
+Moderatorzy: Prof. Marzena Lewandowska, dr hab. Joanna Trubicka
+Wykłady:
+ 1. „Od histopatologii do epigenetyki: zastosowanie oceny profilu metylacji DNA i
+ klasyfikatorów w diagnostyce nowotworów OUN” - Joanna Trubicka
+ 2. Czy NGS zastąpi FISH w glejakach - analiza zmiennej liczby kopii w tkance
+ nowotworowej. Wizja czy potrzeba. CDKN2A, 1p19q, 7(+)/10(-), amplifikacja EGFR
+ ( dr n med Katarzyna Kaminska , specjalista MGM, diagnosta lab; ZGIOM, CO
+ Bydgoszcz) 15 min
+ 3. Profil metylacyjny w diagnostyce guzów OUN dr n med Katarzyna Kaminska ,
+ specjalista MGM, diagnosta lab; ZGIOM, CO Bydgoszcz) 5 min
+ 4. Co nowego w diagnostyce genetycznej w dziecięcych nowotworach litych? - Joanna
+ Trubicka
+ 5. „Jak dane molekularne wpływają na decyzję o terapii celowanej / chemioterapii” –
+ onkolog kliniczny
+SESJA VII –Rola fuzji genowych w precyzyjnej diagnostyce genetycznej guzów litych
+10:15- 11:00
+Moderatorzy: dr n. med. Piotr Wójcik, Dr Jerzy Lasota
+Wykłady (krótkie wykłady ok 11 min):
+ 1. Jak badać i raportować fuzje genów w nowotworach litych? dr Dagmara Rusinek
+ (Zakład Genetyki Klinicznej i Molekularnej NIO-PIB, Oddział w Gliwicach)
+ 2. Fuzja genów jako cecha patognomoniczna w guzach litych (dr Piotr Wójcik,
+ Laboratorium Oncogene, Kraków)
+ 3. Fuzja genów jako czynnik predykcyjny w guzach litych (dr Małgorzata Zając,
+ Laboratorium Oncogene, Kraków)
+ 4. NGS vs FISH - analiza porównawcza w guzach litych (prof dr hab MA
+ Lewandowska, ZGIOM, CO Bydgoszcz)
+11:00 - 11:45 – Przerwa kawowa
+SESJA VIII – NOWOTWORY UROLOGICZNE (Prostata, Pęcherz)
+11:45-12:30
+Moderatorzy: Prof. Bartosz Wasąg
+ 4
+Konferencja SGL 12-13.03.2026 v1
+Wykłady:
+ 1. Diagnostyka genów BRCA1/BRCA2 w raku prostaty." - dr n. med. Katarzyna Gęca,
+ Centrum Genetyki Klinicznej, Centrum Onkologii Ziemi Lubelskiej w Lublinie
+ 2. Diagnostyka HRR w raku gruczołu krokowego: od BRCA1/2 do 12-genowego panelu
+ - mgr Dominika Klimczak (PIM MSWIA Warszawa)
+ 3. Biopsja płynna (ctDNA) w raku gruczołu krokowego: monitorowanie oporności na
+ ARPI i PARPi.
+SESJA IX – CZERNIAKI I MIĘSAKI ☺
+12:30–13:15
+Moderatorzy: Dr n. med. Andrzej Tysarowski
+ 1. Diagnostyka nowotworów GIST dr n. med Katarzyna Seliga (PIM MSWiA w
+ Warszawie)
+ 2. Diagnostyka genetyczna nowotworów tkanek miękkich i kości dr n. med Katarzyna
+ Seliga (PIM MSWiA w Warszawie)
+ 3. Wykorzystywane narzędzia diagnostyczne w mięsakach - FISH vs NGS dr n. med
+ Katarzyna Seliga (PIM MSWiA w Warszawie)
+ 4. Czerniak, czy BRAF to już szczyt diagnostyki genetycznej ? - mgr Aleksandra
+ Nowak (PIM MSWiA w Warszawie)
+ 5. Zastosowanie aCGH do różnicowania zmian melanocytarnych - Dr n. med. Katarzyna
+ Ozdarska (PIM MSWIA Warszawa)
+SESJA X – NOWOTWORY PRZEWODU POKARMOWEGO
+13:15–14:00
+Moderatorzy: dr hab. Agnieszka Adamczyk
+Wykłady:
+ 1. Wybór testu do diagnostyki molekularnej raka jelita- Dr Andrzej Jasiewicz/ Dr
+ Jarosław Kopiczak (CO w Brzozowie)
+ 2. Dziedziczne zespoły związane z nowotworami jelita grubego, żołądka i trzustki – Dr
+ n. med. Ewa Kwiatkowska (PIM MSWIA Warszawa)
+ 5
+Konferencja SGL 12-13.03.2026 v1
+ 3. Germinalne warianty patogenne wykrywane u pacjentów z rozpoznanym rakiem
+ trzustki - populacja polska. dr Zuzanna Frydrych (Zakład Genetyki Klinicznej i
+ Molekularnej NIO-PIB, Oddział w Gliwicach)
+ 4. „Jak wyniki genetyczne zmieniają kwalifikację do leczenia celowanego/lub tutuł
+ jeszcze do ustalenia (Prof Tomasz Kubiatowski UM w Rzeszowie, potwierdził swoją
+ obecność)”
+14:00–14:30 – PODSUMOWANIE I ZAMKNIĘCIE KONFERENCJI
+ 6
+

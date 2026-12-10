@@ -1,0 +1,55 @@
+#src: /assets/components/ocenawydarzen/uploads/23301-20260818150609-Pediatronicus_agenda.docx
+Pediatronicus - 2nd Central European Symposium on Robotics in Children
+Kraków, Hotel Forest, 8 października 2026
+Agenda
+09:30 – 10:00
+Registration
+10:00 – 10:15
+Opening
+Moderatorzy: prof. Rafał Chrzan
+10:15 – 11:30
+Education in pediatric robotic assisted procedures (RAP): where we are in Europe?
+10:15 – 10:35
+European Training Requirements (ETR) – are we really doing the same through Europe?
+Prof. Yazan Rawashdehpresident EBPU
+10:35 – 10:55
+Pediatric surgical and urological training in France
+Prof. Matthieu Peycelonchair Educational Committee ESPU
+10:55 – 11:15
+"Promaster”: European teaching program
+Prof. Ciro EspositoChair Educational Committee ESPES
+11:15 – 11:30
+Discussion
+11:30 – 12:00
+Coffee Break
+12:00 – 13:30
+Cases: tips & tricks
+12:00 – 12:20
+25 years of teaching laparoscopy and robotics focused on complications
+Prof. Henning OlsenUniversity of Arhus
+12:20 – 13:30
+Presentations of the accepted abstracts
+13:30 – 14:30
+Lunch
+14:30 – 15:30
+Let’s talk about numbers
+14:30 – 14:40
+Robotic assisted procedures in Poland – current status
+Krzysztof Jakubiak
+14:40 – 14:50
+500 RAPs in the national registry – big data makes us stronger
+prof. Rafal Chrzan
+14:50 – 15:00
+Discussion
+15:00 – 15:30
+Hot topics in robotics: RAPs in emergency setting
+prof. Michał PędziwiatrHead of Department of General and Oncological Surgery, Jagiellonian University, Krakow
+15:30 – 17:00
+Panel Discussion – Financial aspects of robotic assisted procedures in children
+Moderatorzy: prof. Rafał Chrzan
+Wojciech CyrulCEO of University Children's Hospital of Cracow
+Piotr CzaudernaMember of the Advisory Board of the President of RP/Head of Pediatric Surgery and Urology, Gdansk
+Beata JurkiewiczNational Consultant Pediatric Surgery/Head Pediatric Surgery and Urology Department, Warsaw
+Piotr GastołNational Consultant Pediatric Urology/Head Pediatric Surgery and Urology Department, Warsaw Warsaw
+Tomasz KoszutskiPresident of the Polish Society of Pediatric Surgery/Head Pediatric Surgery and Urology Department, Katowice
+Piotr KalicińskiMember of the Advisory Board for Robotics of Ministry of Health

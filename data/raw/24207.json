@@ -1,0 +1,126 @@
+{
+ "_list": {
+  "approved": null,
+  "certificate_no": null,
+  "certification_status": "not_reviewed",
+  "city": "Warszawa",
+  "closed": false,
+  "compliant": false,
+  "created_on": "2026-12-09 12:28:31",
+  "date": "31 marca 2027",
+  "date_end": "2027-03-31",
+  "date_start": "2027-03-31",
+  "delete": false,
+  "edit": false,
+  "event_name": "Wytyczne Praktyczne - Zalecenia Polskiego Towarzystwa Diabetologicznego 2027",
+  "event_type": "cykliczne",
+  "file_hospitality": "",
+  "file_programme": "24207-20261209122555-Program_2027.pdf",
+  "id": 24207,
+  "is_webinar": "0",
+  "location": "Golden Tulip Warszawa Centrum",
+  "organization": false,
+  "owner": false,
+  "parent": null,
+  "preview": true,
+  "target_audience": "lekarze",
+  "tile_color": null,
+  "url": "https://www.termedia.pl/Konferencja-Wytyczne-praktyczne-zalecenia-Polskiego-Intro,3216,48043.html#miejsce-konferencji",
+  "webinar_hotel": null,
+  "webinar_hybrid": null
+ },
+ "accompany_criteria": 1,
+ "approved": null,
+ "approved_on": null,
+ "certificate_no": null,
+ "certification_result": null,
+ "certification_status": "not_reviewed",
+ "clarity_criteria": 1,
+ "created_on": "2026-12-09 12:28:31",
+ "editions": "wiecej_niz_3",
+ "event_name": "Wytyczne Praktyczne - Zalecenia Polskiego Towarzystwa Diabetologicznego 2027",
+ "event_type": "cykliczne",
+ "file_final_hospitality": "",
+ "file_final_programme": "",
+ "file_programme": "24207-20261209122555-Program_2027.pdf",
+ "file_programme_url": "/assets/components/ocenawydarzen/uploads/24207-20261209122555-Program_2027.pdf",
+ "form_version": 261106,
+ "hospitality_criteria": 1,
+ "id": 24207,
+ "is_webinar": "0",
+ "locations": [
+  {
+   "city": "Lublin",
+   "date": "27 stycznia 2027",
+   "date_end": "2027-01-27",
+   "date_start": "2027-01-27",
+   "location": "Arche Hotel Lublin"
+  },
+  {
+   "city": "Katowice",
+   "date": "3 lutego 2027",
+   "date_end": "2027-02-03",
+   "date_start": "2027-02-03",
+   "location": "Novotel Katowice Centrum"
+  },
+  {
+   "city": "Wrocław",
+   "date": "10 lutego 2027",
+   "date_end": "2027-02-10",
+   "date_start": "2027-02-10",
+   "location": "IBIS Styles Wrocław"
+  },
+  {
+   "city": "Gdańsk",
+   "date": "17 lutego 2027",
+   "date_end": "2027-02-17",
+   "date_start": "2027-02-17",
+   "location": "Radisson Hotel & Apartments Gdańsk"
+  },
+  {
+   "city": "Szczecin",
+   "date": "10 marca 2027",
+   "date_end": "2027-03-10",
+   "date_start": "2027-03-10",
+   "location": "Courtyard by Marriott Szczecin City"
+  },
+  {
+   "city": "Poznań",
+   "date": "17 marca 2027",
+   "date_end": "2027-03-17",
+   "date_start": "2027-03-17",
+   "location": "Andersia Hotel"
+  },
+  {
+   "city": "Białystok",
+   "date": "24 marca 2027",
+   "date_end": "2027-03-24",
+   "date_start": "2027-03-24",
+   "location": "IBIS Styles Białystok"
+  },
+  {
+   "city": "Warszawa",
+   "date": "31 marca 2027",
+   "date_end": "2027-03-31",
+   "date_start": "2027-03-31",
+   "location": "Golden Tulip Warszawa Centrum"
+  }
+ ],
+ "meta_criteria": 1,
+ "organiser_1": "Termedia Sp. z o.o",
+ "organiser_2": "",
+ "organiser_3": "Termedia Sp. z o.o",
+ "organiser_4": "",
+ "organiser_5": "",
+ "parent": null,
+ "participants": "100_399_uczestnikow",
+ "programme_criteria": 1,
+ "public_comments": null,
+ "range": "krajowy",
+ "rx_accessibility_criteria": 1,
+ "status": "not_reviewed",
+ "target_audience": [
+  "lekarze"
+ ],
+ "url": "https://www.termedia.pl/Konferencja-Wytyczne-praktyczne-zalecenia-Polskiego-Intro,3216,48043.html#miejsce-konferencji"
+}

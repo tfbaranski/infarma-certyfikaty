@@ -1,0 +1,792 @@
+#src: /assets/components/ocenawydarzen/uploads/10906-ostateczny-program-naukowy-2026-05-05-16-45-34.pdf
+ CZWARTEK | THURSDAY | 7.05.2026
+ GODZINA WARSZTATY DIAGNOSTYCZNE | SALA S6 GODZINA WARSZTATY DIAGNOSTYCZNE | SALA S8
+ TIME DIAGNOSTIC WORKSHOP | MEETING ROOM S6 TIME DIAGNOSTIC WORKSHOP | MEETING ROOM S8
+ SPONSOROWANA SESJA WARSZTATOWA J&J
+ SPONSORED WORKSHOP SESSION J&J
+ Monitorowanie MRD w szpiczaku: wdrażanie wysokoczułej diagnostyki w praktyce i Zastosowanie ctDNA w hematoonkologii. Badanie IGHV w CLL
+ doświadczenia własne Application of ctDNA in Hematooncology. IGHV Testing in CLL
+ MRD Monitoring in Multiple Myeloma: Implementation of High-Sensitivity
+ Diagnostic Approaches in Clinical Practice and Institutional Experience Moderatorzy/Moderators: mgr Monika Szelest; dr hab. Paulina Własiuk;
+ dr Magdalena Zawada
+ Moderatorzy/Moderators: mgr Magdalena Paziewska; mgr Joanna Zaleska;
+ lek. Bartosz Gonsior
+ Zastosowanie wolnokrążącego DNA w diagnostyce chłoniaków
+ 16.00 - 16.15
+ The use of free circulating DNA in the diagnostics of lymphomas
+ Metodyka i standaryzacja oznaczania MRD w szpiczaku: od teorii do wiarygodnego [15']
+ dr Magdalena Zawada
+ wyniku – doświadczenia ośrodka we Wrocławiu
+ 16.00 - 16.30
+ Methodology and Standardisation of MRD Assessment in Multiple Myeloma: From Analiza ctDNA w chłoniaku DLBCL metodą NGS – doświadczenie z badania
+ [30']
+ Theory to Robust and Reproducible Results – Experience from the Wrocław Centre 16.15 - 16.30 klinicznego Rational
+ dr Donata Szymczak [15'] NGS Analysis of ctDNA in DLBCL – Experience from the Rational Clinical Trial
+ dr Magdalena Tyburczy
+ ctDNA w hematoonkologii – metody wykrywania wariantów i typowe wyzwania
+16.00 - 17.30 16.00 - 17.30 analityczne
+ [90'] [90'] 16.30 - 16.45
+ Wdrożenie standardów MRD oraz diagnostyka krążących komórek plazmatycznych ctDNA in Hematooncology – Methods for detecting variant types and typical
+ [15']
+ (CTC) w ocenie dynamiki szpiczaka – doświadczenia ośrodka w Gdańsku analytical challenges
+ 16.30 - 16.50 Implementation of MRD Standards and Evaluation of Circulating Plasma Cells lek. Marcin Kaszkowiak
+ [20'] (CTCs) in Monitoring Disease Dynamics in Multiple Myeloma – Experience from Oporność mutacyjna na inhibitory BTK w dobie szerokiego dostępu do terapii
+ the Gdańsk Centre celowanej w CLL
+ 16.45 - 17.00
+ lek. Bartosz Gonsior Mutational resistance to BTK inhibitors in the era of wide access to targeted
+ [15']
+ therapy in CLL
+ dr Marzena Wojtaszewska
+ IGHV w CLL: wyniki badania ogólnopolskiego
+ 17.00 - 17.15
+ IGHV in CLL: Results of a National Study
+ Dyskusja: Wymiana doświadczeń między ośrodkami, plan standaryzacji [15']
+ mgr Monika Szelest
+ diagnostyki MRD oraz wyzwania interpretacyjne w praktyce
+ Discussion: Exchange of institutional experience, perspectives on the Zaproszenie ośrodków do nowej inicjatywy publikacyjnej na ogólnopolskiej bazie
+ 16.50 - 17.30 17.15 - 17.20 IGHV
+ standardisation of MRD diagnostics, and key challenges in data interpretation in
+ [40'] [5'] Inviting centers to a new publication initiative in the nationwide IGHV database
+ routine clinical practice
+ mgr Magdalena Paziewska; mgr Joanna Zaleska; dr Donata Szymczak; dr hab. Paulina Własiuk
+ lek. Bartosz Gonsior
+ 17.20 - 17.30 Dyskusja
+ [10'] Discussion
+ 1 / 21
+17.30 - 18.00 PRZERWA KAWOWA | FOYER SALI S2
+ [30'] COFFEE BREAK | FOYER MEETING ROOM S5
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | HEMATOLOGIA DOŚWIADCZALNA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | EXPERIMENTAL HEMATOLOGY | MEETING ROOM S2
+ SESJA SPONSOROWANA GSK
+ SPONSORED SESSION GSK
+ BLENREP – kiedy nauka spotyka praktykę w RRMM.
+ Jak najnowsze dane redefiniują standard leczenia?
+ BLENREP – When science meets practice in RRMM
+ How are the latest data redefining the Standard of Care?
+ Moderatorzy/Moderators: prof. Krzysztof Giannopoulos; prof. Krzysztof Jamroziak
+ 18.00 - 18.05 Wprowadzenie
+ [5'] Opening
+ Aktualny krajobraz terapeutyczny nawrotowego/opornego szpiczaka plazmocytowego w Polsce: kierunki zmian oraz implikacje kliniczne
+ 18.05 - 18.25
+ Current Therapeutic Landscape of Relapsed/Refractory Multiple Myeloma in Poland: Emerging Trends and Clinical Implications
+ [20']
+ prof. Tomasz Wróbel
+18.00 - 19.45 Znaczenie BCMA jako celu terapeutycznego w RRMM oraz rola koniugatu przeciwciało-lek (ADC)
+ 18.25 - 18.40
+ [105'] Role of BCMA as a therapeutic target in RRMM and the importance of antibody-drug conjugate (ADCs)
+ [15']
+ prof. Krzysztof Jamroziak
+ Kluczowe dane z badania DREAMM-7
+ 18.40 - 18.55
+ Key Data from DREAMM-7 Study
+ [15']
+ prof. Dominik Dytfeld
+ Kluczowe dane z badania DREAMM-8
+ 18.55 - 19.10
+ Key Data from DREAMM-8 Study
+ [15']
+ prof. Krzysztof Giannopoulos
+ BLENREP w praktyce klinicznej: kluczowe aspekty optymalnego wdrożenia terapii
+ 19.10 - 19.40 BLENREP in Clinical Practice: Key aspects of optimal therapy implementation
+ [30']
+ Paneliści/Panelists: dr Beata Rymgayłło-Jankowska; prof. Lidia Usnarska-Zubkiewicz; prof. Dominik Dytfeld; prof. Marek Hus; prof. Artur Jurczyszyn; prof. Tomasz Wróbel
+ 19.40 - 19.45 Podsumowanie
+ [5'] Closing
+ KOLACJA | FOYER SALI S2 oraz SALA S2
+ 19.45
+ DINNER | FOYER S2 & MEETING ROOM S2
+ 2 / 21
+ PIĄTEK | FRIDAY | 8.05.2026
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | SALA S2 GODZINA HEMATOLOGIA DOŚWIADCZALNA | SALA S7
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | MEETING ROOM S2 TIME EXPERIMENTAL HEMATOLOGY | MEETING ROOM S7
+ SPOTKANIE POLSKIEJ GRUPY SZPICZAKOWEJ – PANEL EKSPERTÓW SESJA 1 / SESSION 1
+ POLISH MYELOMA GROUP MEETING – EXPERT PANEL Determinanty genetyczne i molekularne fenotypu nowotworowego w chorobach
+ hematologicznych: od biologii komórki do odpowiedzi na leczenie
+ Moderatorzy/Moderators: prof. Krzysztof Giannopoulos; prof. Krzysztof Jamroziak Genetic and molecular determinants of the neoplastic phenotype in hematological diseases:
+ Paneliści/Panelists: prof. Lidia Usnarska-Zubkiewicz; prof. Sebastian Böttcher; from cell biology to response to treatment
+09.00 - 10.00 prof. Dominik Dytfeld; dr hab. Norbert Grząśko; prof. Christian Junghanß;
+ [60'] prof. Artur Jurczyszyn Moderatorzy/Moderators: prof. Przemysław Juszczyński; dr Krzysztof Szade
+ Rejestry szpiczaka plazmocytowego
+ Białka wiążące żelazo w fizjologii i terapii nowotworów
+ Plasma cell myeloma registries 09.00 - 09.20
+ Iron-binding proteins in cancer physiology and therapy
+ Analiza danych SMPT NFZ, POMOST, OSHO Multiple Myeloma Registry [15' + 5']
+ prof. Tomasz Rygiel
+ POMOST study, OSHO Multiple Myeloma Registry, NFZ data analysis
+ Dynamika pediatrycznej ALL: od zróżnicowania komórkowego do
+ przeprogramowania układu krwiotwórczego
+ 09.20 - 09.40
+ Dynamics of pediatric ALL: From cellular differentiation to reprogramming of the
+ [15' + 5']
+ 09.00 - 10.20 hematopoietic system
+ SEKWENCYJNOŚĆ DOSTĘPNYCH TERAPII [80'] dr Krzysztof Szade
+ SEQUENTIALITY OF THERAPIES AVAILABLE
+ Przez splicing do lekooporności: jak gankiryna (PSMD10) steruje obróbką RNA i
+ Przewodniczący/Chairs: prof. Dominik Dytfeld; prof. Krzysztof Jamroziak opornością na inhibitory proteasomu w szpiczaku plazmocytowym
+ 09.40 - 10.00
+ Through splicing to drug resistance: How gankyrin (PSMD10) controls RNA
+ [15' + 5']
+ processing and resistance to proteasome inhibitors in multiple myeloma
+ dr hab. Irena Misiewicz-Krzemińska
+10.00 - 11.10
+ [70']
+ Leczenie pierwszej linii szpiczaka plazmocytowego – perspektywa niemiecka
+ 10.00 - 10.30 Pomiędzy liczbą, fenotypem a funkcją: charakterystyka neutrofili mobilizowanych
+ First line treatment in myeloma – the German perspective
+ [20'+10'] różnymi metodami farmakologicznymi
+ prof. Sebastian Böttcher 10.00 - 10.20
+ Between number, phenotype, and function: Characteristics of neutrophils
+ [15' + 5']
+ Miejsce CART w terapii chorych na szpiczaka mobilized by various pharmacological methods
+ 10.30 - 10.50 dr Agata Szade
+ The role of CAR-T in the treatment of multiple myeloma
+ [15' + 5']
+ prof. Dominik Dytfeld
+ Optymalne wykorzystanie immunotoksyn i przeciwciał dwuswoistych w terapii
+ 10.50 - 11.10 szpiczaka 10.20 - 10.30 PRZERWA KAWOWA | SALA S5
+ [15' + 5'] Optimal use of immunotoxins and bispecific antibodies in myeloma therapy [10'] COFFEE BREAK | MEETING ROOM S5
+ prof. Krzysztof Jamroziak
+ 3 / 21
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | SALA S2 GODZINA HEMATOLOGIA DOŚWIADCZALNA | SALA S7
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | MEETING ROOM S2 TIME EXPERIMENTAL HEMATOLOGY | MEETING ROOM S7
+ SESJA 2 / SESSION 2
+ Nowotwór hematologiczny w sieci zależności immunologicznych: interakcje z
+ PGSz – badania kliniczne mikrośrodowiskiem jako determinanty odpowiedzi terapeutycznej
+ PGSz – Clinical Trials Hematologic malignancy in the network of immunological dependencies: interactions with the
+ microenvironment as determinants of therapeutic response
+ Przewodniczący/Chairs: dr hab. Norbert Grząśko; prof. Krzysztof Jamroziak
+ Moderatorzy/Moderators: prof. Przemysław Juszczyński;
+ prof. Bogusław Machaliński
+ Przekazywanie sygnałów zapalnych w komórkach i tkankach na poziomie
+ Randomizowane, podwójnie zaślepione badanie 2 fazy oceniające skuteczność i
+ 10.30 - 10.50 pojedynczej komórki
+ bezpieczeństwo pierwotnej kardioprotekcji dapagliflozyną u nowo
+ [15' + 5'] Inflammatory signalling in cells and tissues at the single-cell level
+ zdiagnozowanych chorych na szpiczaka plazmocytowego kwalifikujących się do
+ prof. Paweł Paszek
+ 11.10 - 11.20 auto-HSCT (badanie HEART-DAPA-MM)
+ Kiedy komórki białaczkowe dorastają: stymulowanie dojrzewania białaczki w celu
+ [7'+3'] A randomized, double-blind, phase 2 study assessing the efficacy and safety of
+ wzmocnienia immunoterapii
+ primary cardioprotection with dapagliflozin in newly diagnosed multiple myeloma 10.50 - 11.10
+ When leukemia cells grow up: driving leukemic maturation to boost
+ patients eligible for auto-HSCT (HEART-DAPA-MM Study) [15' + 5']
+ immunotherapy
+ prof. Ewa Lech-Marańda
+ dr hab. Małgorzata Firczuk
+ Randomizowane badanie 3 fazy oceniające teclistamab i talquetamab (Tec-Tal)
+ versus daratumumab i lenalidomid (DR) u chorych z nowo rozpoznanym
+11.10 - 11.40 szpiczakiem plazmocytowym, MRD-dodatnich po autologicznym przeszczepieniu 10.30 - 11.50 Od genomiki białaczki do zachowania komórek CAR-T CD19: wielowymiarowa
+ [30'] krwiotwórczych komórek macierzystych (TITAN) [80'] analiza odpowiedzi na terapię u dzieci z BCP-ALL
+ 11.20 - 11.25 11.10 - 11.30
+ Phase 3 Randomized Study of Teclistamab and Talquetamab (Tec-Tal) Versus From leukemia genomics to CD19 CAR-T cell behavior: Multidimensional analysis
+ [5'] [15' + 5']
+ Daratumumab and Lenalidomide (DR) in Minimal Residual Disease (MRD) Positive of response to treatment in children with BCP-ALL
+ Patients With Newly Diagnosed Multiple Myeloma After Autologous Hematopoietic lek. Aleksandra Oszer
+ Stem Cell Transplantation (TITAN)
+ prof. Dominik Dytfeld
+ Wieloośrodkowe, randomizowane badanie 2 fazy oceniające bezpieczeństwo i
+ skuteczność terapii prowadzonej według MRD z zastosowaniem zredukowanej
+ versus standardowej dawki belantamabu mafodotyny w skojarzeniu z
+ pomalidomidem i deksametazonem u chorych z nawrotowym/opornym
+ 11.25 - 11.30 szpiczakiem plazmocytowym (REBEL) Phase II, Multicenter Rola kinaz PIM w kształtowaniu interakcji komórek nowotworowych z ich
+ [5'] Randomized Study to Evaluate Safety and Efficacy of MRD-guided Therapy with mikrośrodowiskiem w nowotworach limfoidalnych
+ 11.30 - 11.50
+ Reduced versus Standard Dose of Belantamab Mafodotin in Combination with The role of PIM kinases in shaping cancer cell interactions with their
+ [15' + 5']
+ Pomalidomide and Dexamethasone in Patients with Relapsed/Refractory Multiple microenvironment in lymphoid malignancies
+ Myeloma (REBEL) prof. Przemysław Juszczyński
+ prof. Krzysztof Jamroziak
+ 4 / 21
+ Organizacja ośrodka wczesnych faz badań klinicznych
+ 11.30 - 11.40
+ Phase I/Early clinical trials unit at the Charité
+ [7'+3']
+ dr Marie Luise Hütter-Krönke
+11.40 - 12.00 PRZERWA KAWOWA | SALA S5
+ [20'] COFFEE BREAK | MEETING ROOM S5
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | HEMATOLOGIA DOŚWIADCZALNA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | EXPERIMENTAL HEMATOLOGY | MEETING ROOM S2
+ OTWARCIE KONFERENCJI – DYSKUSJA SYSTEMOWA POD PATRONATEM INSTYTUTU OCHRONY ZDROWIA
+ CONFERENCE OPENING – SYSTEM-LEVEL DISCUSSION
+12.00 - 12.45
+ Moderatorzy/Moderators: prof. Krzysztof Giannopoulos; prof. Mariusz Gujski
+ [45']
+ Paneliści/Panelists: prof. Ewa Lech-Marańda; prof. Marek Hus;
+ Przedstawiciel MZ; dr hab. Marek Majewski; dyr Piotr Matej;
+ dyr Michał Szabelski; Marek Augustyn; Wojciech Wiśniewski; dr Tomasz Zieliński; prof. Wojciech Załuska
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | HEMATOLOGIA DOŚWIADCZALNA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | EXPERIMENTAL HEMATOLOGY | MEETING ROOM S2
+ SESJA PLENARNA
+ PLENARY SESSION
+ Limfoproliferacje – decyzje kliniczne w erze immunoterapii
+ Lymphoproliferative disorders – clinical decision-making in the era of immunotherapy
+ Przewodniczący/Chairs: prof. Lidia Usnarska-Zubkiewicz; prof. Krzysztof Jamroziak
+ Optymalizacja leczenia ALL u dorosłych – sekwencjonowanie immunoterapii i miejsce allo-HSCT
+12.45 - 14.00 12.45 - 13.10
+ Optimization of adult ALL treatment – sequencing of immunotherapy and the role of allo-HSCT
+ [75'] [20' + 5']
+ prof. Sebastian Giebel
+ Strategie leczenia indolentnych chorób limfoproliferacyjnych – decyzje terapeutyczne w erze leczenia celowanego
+ 13.10 - 13.35
+ Treatment strategies in indolent lymphoproliferative disorders – therapeutic decision-making in the era of targeted therapy
+ [20' + 5']
+ prof. Ewa Lech-Marańda
+ Postacie wysokiego ryzyka i transformacje w chorobach limfoproliferacyjnych – aktualne strategie leczenia w praktyce klinicznej
+ 13.35 - 14.00
+ High-risk disease and histological transformation in lymphoproliferative disorders – current treatment strategies in clinical practice
+ [20' + 5']
+ prof. Tomasz Wróbel
+ 5 / 21
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | HEMATOLOGIA DOŚWIADCZALNA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | EXPERIMENTAL HEMATOLOGY | MEETING ROOM S2
+ SESJA SPONSOROWANA / PARTNER WYKŁADU
+ SPONSORED SESSION / LECTURE PARTNER
+ Przewodniczący/Chairs: prof. Lidia Usnarska-Zubkiewicz; prof. Krzysztof Jamroziak
+ SESJA SPONSOROWANA PFIZER
+ Jak optymalnie wykorzystać potencjał przeciwciał dwuswoistych w leczeniu RR MM – elranatamab w praktyce klinicznej
+14.00 - 14.45 14.00 - 14.30
+ SPONSORED SESSION PFIZER
+ [45'] [30']
+ How to optimally utilize the potential of bispecific antibodies in the treatment of RR MM – elranatamab in clinical practice
+ prof. Krzysztof Jamroziak
+ PARTNER WYKŁADU AVANZANITE BIOSCIENSCE B.V
+ Wrodzone niedokrwistości hemolityczne od diagnostyki do leczenia
+ 14.30 - 14.45
+ LECTURE PARTNER AVANZANITE BIOSCIENSCE B.V
+ [15']
+ Congenital Hemolytic Anemias: From Diagnosis to Therapy
+ dr Eliza Głodkowska-Mrówka
+14.45 - 15.45 LUNCH | SALA S5
+ [60'] LUNCH | MEETING ROOM S5
+ 6 / 21
+ GODZINA HEMATOLOGIA | SALA S2 GODZINA TRANSFUZJOLOGIA | SALA S7
+ TIME HEMATOLOGY | MEETING ROOM S2 TIME TRANSFUSION MEDICINE | MEETING ROOM S7
+ PANEL PREZYDENCKI
+ PRESIDENTIAL PANEL
+ SESJA 1 / SESSION 1
+ Rola wytycznych w tworzeniu standardów terapii w hematologii i onkologii
+ Współpraca genetyki i immunohematologii w zapewnieniu bezpieczeństwa krwi
+ The role of clinical guidelines in establishing standards of care
+ The collaboration between genetics and immunohematology in ensuring blood safety
+ Moderatorzy/Moderators: prof. Krzysztof Giannopoulos; prof. Agnieszka Wierzbowska
+ Moderatorzy/Moderators: dr hab. Agnieszka Orzińska; dr Monika Pelc-Kłopotowska
+ Paneliści/Panelists: prof. Ewa Lech-Marańda; prof. Sebastian Giebel;
+ prof. Jan Maciej Zaucha
+ Doświadczenia międzynarodowe
+ International perspective Genotypowanie antygenów grup krwi w skali populacyjnej: doświadczenia polskie
+ na tle strategii poszukiwania dawców rzadkich w innych krajach
+ 15.45 - 16.20
+ Genotyping of blood group antigens at the population scale: Polish experiences in
+ Wykład wprowadzający [30' + 5']
+15.45 - 16.30 the context of strategies for identifying rare donors in other countries
+ Introductory lecture
+ [45'] 15.45 - 16.00 dr Katarzyna Guz
+ prof. Lars Bullinger
+ [15']
+ Dyskusja Współpraca genetyki i immunohematologii w nadzorze nad ciążą z konfliktem
+ Discussion serologicznym: doświadczenia kliniczne
+ 16.20 - 16.55
+ Genetics and immunohaematology cooperation in the management of pregnancies
+ Doświadczenia polskie [30' + 5']
+ with blood group incompatibility: clinical experience
+ Polish perspective dr Eliza Głodkowska-Mrówka
+ Wykład wprowadzający
+ 15.45 - 17.30 Choroba hemolityczna noworodka spowodowana obecnością przeciwciał do
+ Introductory lecture
+ [105'] antygenu o wysokiej częstości występowania – opis przypadku
+ 16.00 - 16.30 prof. Ewa Lech-Marańda 16.55 - 17.10
+ Hemolytic disease of the newborn caused by the alloantibodies against high
+ [30'] [10' + 5']
+ Dyskusja panelowa frequency antigen – case report
+ Panel Discussion mgr Magda Sierpińska
+ 7 / 21
+ GODZINA HEMATOLOGIA | SALA S2
+ TIME HEMATOLOGY | MEETING ROOM S2
+ SESJA PLENARNA – SZPICZAK / NOWOCZESNE IMMUNOTERAPIE
+ PLENARY SESSION – MULTIPLE MYELOMA / NOVEL IMMUNOTHERAPIES
+ Rejestr dawców KKCz o oznaczonych antygenach grup krwi w świetle realizacji
+ krajowego programu „Zapewnienie samowystarczalności Rzeczypospolitej Polskiej
+ Przewodniczący/Chairs: prof. Sebastian Giebel; prof. Artur Jurczyszyn
+ w krew i jej składniki … 2021-2026” – doświadczenia RCKiK w Lublinie
+ Optymalizacja leczenia szpiczaka w pierwszej linii 17.10 - 17.30 The RBC donor registry of typed blood group antigens in the light of the
+ 16.30 - 16.50
+ Optimization of first-line multiple myeloma treatment [15' + 5'] implementation of the National Program "Ensuring the self-sufficiency of the
+16.30 - 17.30 [20']
+ prof. Jan Krönke Republic of Poland in blood and its components... 2021-2026" – experience of the
+ [60'] Regional Blood Donor Center in Lublin
+ Optymalizacja drugiej i kolejnych linii leczenia w szpiczaku mnogim mgr Dorota Łakomiec-Królikowska
+ 16.50 - 17.10
+ Optimization of Second and Subsequent Lines of Treatment in Multiple Myeloma
+ [20']
+ prof. Andrzej Jakubowiak
+ 17.10 - 17.30 Dyskusja
+ [20'] Discussion
+17.30-17.45 PRZERWA KAWOWA | SALA S5
+ [15'] COFFEE BREAK | MEETING ROOM S5
+ 8 / 21
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | HEMATOLOGIA DOŚWIADCZALNA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | EXPERIMENTAL HEMATOLOGY | MEETING ROOM S2
+ WYKŁAD SPONSOROWANY / SESJA SPONSOROWANA
+ SPONSORED LECTURE / SPONSORED SESSION
+ Przewodniczący/Chairs: prof. Krzysztof Giannopoulos; prof. Dominik Dytfeld
+ WYKŁAD SPONSOROWANY NOVARTIS
+ SPONSORED LECTURE NOVARTIS
+ 17.45 - 18.00
+ Ocena rokowania i ryzyka progresji w PV: jak planować leczenie
+ [15']
+ Prognostic assessment and risk of progression in PV: how to plan treatment
+ prof. Iwona Hus
+ SESJA SPONSOROWANA JOHNSON & JOHNSON
+ Jak leczyć dziś, aby nie stracić jutra? Rola sekwencji leczenia w szpiczaku plazmocytowym
+ Moderator: prof. Krzysztof Giannopoulos
+17.45 - 18.30 Podejście do leczenia NDMM
+ [45'] prof. Dominik Dytfeld
+ Podejście do leczenia RRMM
+ prof. Krzysztof Jamroziak
+ Dyskusja
+ 18.00 - 18.30
+ [30']
+ SPONSORED SESSION JOHNSON & JOHNSON
+ Treating today without losing tomorrow - The role of treatment sequencing in Multiple Myeloma
+ Moderator: prof. Krzysztof Giannopoulos
+ Approach to treatment of NDMM
+ prof. Dominik Dytfeld
+ Approach to treatment of RRMM
+ prof. Krzysztof Jamroziak
+ Discussion
+ 9 / 21
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | HEMATOLOGIA DOŚWIADCZALNA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | EXPERIMENTAL HEMATOLOGY | MEETING ROOM S2
+ GALA OTWARCIA | SALA S1 & S2
+ OPENING GALA | MEETING ROOM S1 & S2
+ UROCZYSTOŚĆ OTWARCIA
+ 18.30 - 18.45
+ OPENING CEREMONY
+ [15']
+18.30 - 19.10 prof. Krzysztof Giannopoulos
+ [40']
+ WYKŁAD INAUGURACYJNY
+ INAUGURAL LECTURE
+ 18.45 - 19.10
+ Teraźniejszość i przyszłość CLL: perspektywy translacyjne i kliniczne
+ [25']
+ Present and future of CLL: translational and clinical perspectives
+ prof. Gianluca Gaidano
+19.10-21.00 KOKTAJL/COCKTAIL | SALA S7
+ 10 / 21
+ SOBOTA | SATURDAY | 9.05.2026
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | MEETING ROOM S2
+ SPOTKANIE ROBOCZE SEKCJI DIAGNOSTYCZNEJ
+08.00 - 09.00 08.00 - 09.00 WORKING MEETING OF THE DIAGNOSTIC SECTION
+ [60'] [60']
+ Moderatorzy/Moderators: dr Eliza Głodkowska-Mrówka; dr hab. Paulina Własiuk; dr Magdalena Zawada
+ GODZINA HEMATOLOGIA | SALA S2 GODZINA TRANSFUZJOLOGIA | SALA S7
+ TIME HEMATOLOGY | MEETING ROOM S2 TIME TRANSFUSION MEDICINE | MEETING ROOM S7
+ SESJA 2 / SESSION 2
+ SESJA EDUKACYJNA – CHŁONIAKI Działania służby krwi w sytuacjach kryzysowych
+ EDUCATIONAL SESSION – LYMPHOMAS Blood service operations in emergency situations
+ Przewodniczący/Chairs: prof. Anna Czyż; dr hab. Joanna Drozd-Sokołowska Przewodniczący/Chairs: prof. Jolanta Antoniewicz-Papis;
+ lek. Magdalena Gudzińska-Adamczyk
+ Organizacja pracy Centrum Krwiodawstwa w okresach zwiększonego pobierania
+ Chłoniak Hodgkina – leczenie pierwszej linii krwi i w sytuacjach kryzysowych
+ 09.00 - 09.15 09.00 - 09.20
+ Hodgkin lymphoma – first-line treatment The organisation of Blood Transfusion Centre during increased blood collection
+ [15'] [20']
+ prof. Jan Maciej Zaucha periods and in emergency situations
+ mgr Krzysztof Kędzierski
+ Sytuacje nadzwyczajne: rola Narodowego Centrum Krwi w koordynacji i
+ Chłoniak grudkowy – nowe terapie celowane 09.00 - 10.30 zapewnieniu ciągłości działania publicznej służby krwi
+ 09.15 - 09.30 09.20 - 09.40
+ Follicular lymphoma – novel targeted therapies [90'] Emergency situations: the role of the National Blood Centre in coordinating and
+ [15'] [20']
+ dr hab. Ewa Paszkiewicz-Kozik ensuring the operational continuity of the public blood service
+ mgr Łukasz Budzyński
+ Chłoniak z komórek płaszcza Wpływ zmian klimatycznych na organizację służby krwi na świecie
+ 09.30 - 09.45 09.40 - 10.00
+ Mantle cell lymphoma The impact of climate change on blood tansfusion services worldwide
+ [15'] [20']
+09.00 - 10.45 prof. Monika Długosz-Danecka prof. Elżbieta Lachert
+ [105'] Chłoniak rozlany z dużych komórek B (DLBCL) Rola centrum krwiodawstwa w przygotowaniu do sytuacji kryzysowych
+ 09.45 - 10.00 10.00 - 10.20
+ Diffuse large B-cell lymphoma (DLBCL) The function of blood donation centres in the context of emergency preparedness
+ [15'] [20']
+ prof. Anna Czyż lek. Magdalena Gudzińska-Adamczyk
+ Optymalizacja terapii CART w chłoniakach
+ 10.00 - 10.15 10.20 - 10.30 Dyskusja
+ Optimization of CART therapy in lymphomas
+ [15'] [10'] Discussion
+ prof. Lidia Gil
+ 11 / 21
+ SESJA SPONSOROWANA ROCHE
+ SPONSORED SESSION ROCHE 10.30 - 10.45 PRZERWA KAWOWA | SALA S5
+ [15'] COFFEE BREAK | MEETING ROOM S5
+ Prowadzący/Chairs: prof. Anna Czyż; dr hab. Joanna Drozd-Sokołowska
+ GODZINA TRANSFUZJOLOGIA | SALA S7
+ Glofitamab – nowa opcja leczenia chorych od drugiej linii DLBCL
+ TIME TRANSFUSION MEDICINE | MEETING ROOM S7
+ Glofitamab: A New Therapeutic Option for R/R DLBCL from the Second-Line
+ Setting
+ 10.15 - 10.45 prof. Anna Czyż SESJA 3 / SESSION 3
+ [30'] Współpraca jednostek służby krwi z podmiotami leczniczymi
+ Mosunetuzumab najnowsze dane kliniczne w chłoniaku grudkowym Collaboration between blood transfusion centers and hospitals
+ Mosunetuzumab: An Update on the Latest Clinical Trial Evidence and Efficacy Data
+ dr hab. Ewa Paszkiewicz-Kozik Przewidniczący/Chairs: prof. Elżbieta Lachert; prof. Zbigniew "Ziggy" Szczepiorkowski
+ Od żyły do żyły – z amerykańskiej perspektywy
+10.45 - 11.00 PRZERWA KAWOWA | SALA S5 10.45 - 11.05
+ The vein-to-vein blood transfusion pathway: an American perspective
+ [15'] COFFEE BREAK | MEETING ROOM S5 [20']
+ prof. Zbigniew "Ziggy" Szczepiorkowski
+ Zintegrowany system zarządzania krwią w szpitalu: współdziałanie lekarza
+ odpowiedzialnego za gospodarkę krwią z RCKiK
+ GODZINA HEMATOLOGIA | SALA S2 11.05 - 11.25 Integrated hospital blood management: collaboration between the hospital
+ TIME HEMATOLOGY | MEETING ROOM S2 [20'] responsible transfusion medicine physician and the Regional Blood Transfusion
+ 10.45 - 12.15 Center
+ [90'] prof. Paweł Łaguna
+ Współpraca szpital – centrum krwiodawstwa i krwiolecznictwa okiem
+ WYKŁADY SPONSOROWANE
+ transfuzjologa praktyka
+ SPONSORED LECTURES 11.25 - 11.45
+ Cooperation between hospitals and blood transfusion center from the perspective
+ [20']
+ of a practising blood transfusion physician
+ Prowadzący/Chairs: prof. Ewa Lech-Marańda; prof. Tomasz Wróbel
+ lek. Dorota Kosińska
+ WYKŁAD SPONSOROWANY SWIXX BIOPHARMA
+ Immunoterapia nowej generacji: synergia CD19 i CD20 w leczeniu drugiej linii Jak budować efektywną relację CKiK–szpital w systemie czuwania nad
+ chłoniaka grudkowego bezpieczeństwem krwi?
+ 11.00 - 11.15 11.45 - 12.05
+ SPONSORED LECTURE SWIXX BIOPHARMA How to develop an effective collaboration between blood centers and hospitals
+ [15'] [20']
+ Next-generation immunotherapy: synergy of CD19 and CD20 in second-line within the haemovigilance system?
+ treatment of follicular lymphoma dr Małgorzata Szymczyk‐Nużka
+ dr hab. Joanna Drozd-Sokołowska
+11.00 - 11.45
+ 12 / 21
+11.00 - 11.45
+ [45'] WYKŁAD SPONSOROWANY ABBVIE 12.05 - 12.15 Dyskusja
+ Terapia epkorytamabem w DLBCL i FL – kluczowe decyzje w praktyce klinicznej [10'] Discussion
+ 11.15 - 11.30
+ SPONSORED LECTURE ABBVIE
+ [15']
+ Epcoritamab in DLBCL and FL: key clinical decision-making in practice
+ dr hab. Katarzyna Brzeźniakiewicz-Janus
+ WYKŁAD SPONSOROWANY GILEAD | KITE
+ 12.15 - 12.30 PRZERWA KAWOWA | SALA S5
+ SPONSORED LECTURE GILEAD | KITE
+ [15'] COFFEE BREAK | MEETING ROOM S5
+ Sekwencja leczenia w DLBCL w erze ctDNA – od oceny ryzyka nawrotu do decyzji
+ 11.30 - 11.45
+ terapeutycznych
+ [15']
+ Treatment sequencing in DLBCL in era of ctDNA – from relapse risk assessment
+ to therapeutic decisions
+ prof. Krzysztof Giannopoulos
+ GODZINA HEMATOLOGIA | SALA S2 GODZINA TRANSFUZJOLOGIA | SALA S7
+ TIME HEMATOLOGY | MEETING ROOM S2 TIME TRANSFUSION MEDICINE | MEETING ROOM S7
+ PANEL EKSPERTÓW – CHŁONIAKI
+ EXPERT PANEL – LYMPHOMAS
+ SESJA 4 / SESSION 4
+ Metody zapewniające lepsze zabezpieczenie potrzeb pacjentów
+11.45 - 12.15 Moderatorzy/Moderators: prof. Ewa Lech-Marańda; prof. Tomasz Wróbel
+ Methods to better meet patients' needs
+ [30'] Paneliści/Panelists: prof. Anna Czyż; dr hab. Katarzyna Brzeźniakiewicz-Janus;
+ prof. Monika Długosz-Danecka; dr hab. Joanna Drozd-Sokołowska; prof. Lidia Gil;
+ Przewodniczący/Chairs: mgr Łukasz Budzyński; mgr Ewa Melka-Foltyńska
+ prof. Krzysztof Giannopoulos;
+ dr hab. Ewa Paszkiewicz-Kozik; prof. Jan Maciej Zaucha
+ Schłodzone koncentraty krwinek płytkowych – przyszłość czy tylko nadzieja?
+12.15 - 12.30 PRZERWA KAWOWA | SALA S5 12.30 - 12.50
+ Cold stored platelet concentrates – the future, or just a glimmer of hope?
+ [15'] COFFEE BREAK | MEETING ROOM S5 [20']
+ prof. Jolanta Antoniewicz-Papis
+ 13 / 21
+ Zarządzanie krwią pacjenta (PBM)
+ GODZINA HEMATOLOGIA | SALA S2 12.50 - 13.10
+ Patient Blood Management (PBM)
+ TIME HEMATOLOGY | MEETING ROOM S2 [20']
+ lek. Marta Iwanek
+ Prognozowanie krajowych stanów magazynowych KKCz w Polsce w latach 2017-
+ 2025. Porównanie klasycznych modeli SARIMA/SARIMAX i analiz wspomaganych
+ SESJA PLENARNA – AML / MDS
+ GenAI z uwzględnieniem oceny odporności na zakłócenia w okresie COVID-19
+ PLENARY SESSION – AML / MDS 13.10 - 13.30
+ Forecasting national RBCc inventories in Poland (2017-2025). A comparison of
+ [20']
+ classical SARIMA/SARIMAX models and GenAI-assisted analyses including a
+ Przewodniczący/Chairs: dr hab. Agnieszka Pluta; prof. Jerzy Hołowiecki 12.30 - 14.00
+ robustness assessment under COVID-19 disruptions
+ [90']
+ dr Agata Mikołowska
+ Jak wykorzystać mierzalną chorobę resztkową (MRD) do optymalizacji leczenia Racjonalna gospodarka KKCz grupy AB RhD+ czyli jak pogodzić interesy szpitali,
+ ostrej białaczki szpikowej (AML) dawców i centrów krwiodawstwa
+ 12.30 - 12.55 13.30 - 13.40
+ How to use measurable residual disease (MRD) to optimize treatment of acute The rational management of AB RhD+ RBCCs: how to reconcile the interests of
+ [20' + 5'] [10']
+ myeloid leukemia (AML) hospitals, donors and blood establishments
+ prof. Agnieszka Wierzbowska lek. Anna Jaźwińska
+12.30 - 14.00 Innowacyjne strategie leczenia AML
+ 12.55 - 13.20
+ [90'] Innovative treatment strategies in AML
+ [20' + 5']
+ prof. Lars Bullinger
+ AML związana z terapią – dlaczego narasta i jak wpływa na wyniki leczenia i
+ przebieg choroby?
+ 13.20 - 13.45
+ Therapy-related AML – why it's increasing and how it impacts outcome and
+ [20' + 5']
+ treatment?
+ prof. Sören Lehmann 13.40 - 14.00 Dyskusja
+ WYKŁAD SPONSOROWANY BMS [20'] Discussion
+ SPONSORED LECTURES BMS
+ Luspatercept w pierwszej linii leczenia LR MDS – jak osiągnąć maksymalne
+ korzyści kliniczne
+ 13.45 - 14.00
+ Luspatercept as First-Line Therapy in Lower-Risk MDS: How to Maximise Clinical
+ [15']
+ Benefit
+ prof. Krzysztof Giannopoulos
+14.00 - 14.30 LUNCH | SALA S5
+ [30'] LUNCH | MEETING ROOM S5
+ 14 / 21
+ GODZINA HEMATOLOGIA | SALA S2 GODZINA TRANSFUZJOLOGIA | SALA S7
+ TIME HEMATOLOGY | MEETING ROOM S2 TIME TRANSFUSION MEDICINE | MEETING ROOM S7
+ SESJA 5 / SESSION 5
+ SESJA PLENARNA – CLL
+ Bezpieczeństwo przetoczeń – wdrażanie badania RNA HEV u dawców krwi w Polsce
+ PLENARY SESSION – CHRONIC LYMPHOCYTIC LEUKEMIA (CLL)
+ Transfusion Safety – Implementation of HEV RNA screening in Blood Donors in Poland
+ Przewodniczący/Chairs: prof. Iwona Hus; prof. Krzysztof Giannopoulos
+ Przewodniczący/Chairs: prof. Piotr Grabarczyk; dr Małgorzata Szymczyk-Nużka
+ WYKŁAD SPONSOROWANY GRIFOLS
+ Przewlekła białaczka limfocytowa – indywidualizacja leczenia pierwszej linii SPONSORED LECTURE GRIFOLS
+ 14.30 - 14.45 14.30 - 14.55
+ Chronic lymphocytic leukemia – individualizing first-line treatment Badanie przeglądowe RNA HEV u dawców krwi – doświadczenie katalońskie
+ [15'] [25']
+ prof. Iwona Hus HEV RNA screening in blood donors – the Catalan experience
+ dr Silvia Sauleda
+ Badania weryfikacyjne i uzupełniające u dawców reaktywnych w badaniu RNA HEV
+ w Polsce, 2024-2026 – implikacje dla bezpieczeństwa przetoczeń oraz algorytmu
+ Przewlekła białaczka limfocytowa – wybór terapii w nawrotowej/opornej chorobie
+ 14.45 - 15.00 14.55 - 15.10 badań
+ Chronic lymphocytic leukemia – treatment selection in relapsed/refractory disease
+ [15'] [15'] Confirmatory and supplementary testing in donors reactive in RNA HEV screening
+ prof. Krzysztof Giannopoulos
+ in Poland, 2024-2026 – implications for transfusion safety and testing algorithm
+ dr Ewa Sulkowska
+ WYKŁADY SPONSOROWANE
+ SPONSORED LECTURES
+ Praktyka prowadzenia badań przeglądowych RNA HEV u dawców krwi w Polsce –
+ WYKŁAD SPONSOROWANY ASTRAZENECA wdrażanie, prowadzenie badań i najważniejsze obserwacje
+ SPONSORED LECTURE ASTRAZENECA 15.10 - 16.00 The practice of HEV RNA screening in blood donors in Poland – implementation,
+ 15.00 - 15.15 Rola akalabrutynibu w CLL: kluczowe wyniki badań klinicznych a praktyka kliniczna [5 x 10'] routine and most important observations
+ [15'] The role of acalabrutinib in CLL: key findings from clinical trials and clinical mgr Jolanta Gdowska; mgr Kamila Orleańska; dr n. o zdr. Marta Stanek;
+ practice mgr Małgorzata Szabelewska; mgr Tomasz Mularz
+14.30 - 16.45 prof. Iwona Hus 14.30 - 16.30
+ [135'] [120']
+ 15 / 21
+ [135'] [120']
+ WYKŁAD SPONSOROWANY BEONE
+ SPONSORED LECTURE BEONE
+ 15.15 - 15.30
+ Zanubrutynib w leczeniu chorych na PBL w starszym wieku
+ [15']
+ Zanubrutinib in the treatment of elderly patients with CLL
+ dr hab. Bartosz Puła
+ WYKŁAD SPONSOROWANY ABBVIE
+ SPONSORED LECTURE ABBVIE
+ 15.30 - 15.45
+ Indywidualizacja terapii VEN+X w PBL
+ [15']
+ Tailoring VEN+X Therapy in CLL
+ prof. Krzysztof Giannopoulos
+ WYKŁAD SPONSOROWANY LILLY
+ SPONSORED LECTURE LILLY
+ 15.45 - 16.00 Współczesne strategie leczenia opornej/nawrotowej przewlekłej białaczki
+ [15'] limfatycznej
+ 16.00 - 16.30 Dyskusja
+ Contemporary Strategies in Relapsed/Refractory CLL Treatment
+ [30'] Discussion
+ prof. Iwona Hus
+ WYKŁAD SPONSOROWANY JOHNSON&JOHNSON
+ SPONSORED LECTURE JOHNSON&JOHNSON
+ 16.00 - 16.15
+ Schemat I+V: kluczowe dowody, realne korzyści, codzienna praktyka
+ [15']
+ I+V regimen: key evidence, tangible benefits, practical use
+ prof. Krzysztof Jamroziak
+ PANEL DYSKUSYJNY CLL
+ PANEL DISCUSSION
+ 16.15 - 16.45
+ [30'] Moderatorzy/Moderators: prof. Iwona Hus; prof. Krzysztof Giannopoulos
+ Paneliści/Panelists: prof. Aleksandra Butrym; dr hab. Elżbieta Kalicińska;
+ prof. Krzysztof Jamroziak; dr hab. Bartosz Puła
+16.45 - 17.00 PRZERWA KAWOWA | SALA S5 16.30 - 16.45 PRZERWA KAWOWA | SALA S5
+ [15'] COFFEE BREAK | MEETING ROOM S5 [15'] COFFEE BREAK | MEETING ROOM S5
+ 16 / 21
+ GODZINA HEMATOLOGIA | SALA S2 GODZINA TRANSFUZJOLOGIA | SALA S7
+ TIME HEMATOLOGY | MEETING ROOM S2 TIME TRANSFUSION MEDICINE | MEETING ROOM S7
+ SESJA 6 / SESSION 6
+ Bezpieczeństwo biorcy koncentratu krwinek płytkowych – wyzwania organizacyjne,
+ SESJA PLENARNA – PNH
+ diagnostyczne i kliniczne
+ PLENARY SESSION – PAROXYSMAL NOCTURNAL HEMOGLOBINURIA
+ Platelet concentrate recipient safety: the challenges of organization, diagnosis, and clinical
+ management
+ Przewodniczący/Chairs: dr hab. Agnieszka Piekarska; prof. Marek Hus
+ Moderatorzy/Moderators: dr Katarzyna Guz; dr Eliza Głodkowska-Mrówka
+ Diagnostyka przeciwciał anty HLA i anty HPA w Polsce na tle modeli
+ zagranicznych – w stronę optymalizacji bezpieczeństwa zimmunizowanych
+ PNH – praktyczne aspekty diagnostyki i leczenia biorców
+ 17.00 - 17.20 16.45 - 17.05
+ PNH – practical aspects of diagnosis and treatment Diagnostics of anti-HLA and anti-HPA antibodies in Poland compared to
+ [15' + 5'] [15' + 5']
+ dr Patrycja Mensah-Glanowska international models – a step towards optimizing the safety of immunized
+ recipients
+ dr Eliza Głodkowska-Mrówka
+ Rola diagnostyki laboratoryjnej w zapewnieniu bezpieczeństwa zimmunizowanemu
+ biorcy koncentratu krwinek płytkowych
+ WYKŁADY SPONSOROWANE 17.05 - 17.25
+ The role of laboratory diagnostics in ensuring the safety of immunized recipients of
+ SPONSORED LECTURES [15' + 5']
+ platelet concentrates
+ dr Agnieszka Gierszon
+17.00 - 18.05 16.45-18.00
+ [65'] [75']
+ WYKŁAD SPONSOROWANY ROCHE Bezpieczeństwo przetoczeń koncentratów krwinek płytkowych. Doświadczenia
+ SPONSORED LECTURE ROCHE własne Regionalnego Centrum Krwiodawstwa i Krwiolecznictwa w Lublinie
+ 17.20 - 17.35 17.25 - 17.45
+ SMART-Ig: Walka z układem dopełniacza w PNH przy pomocy krowalimabu Safety of platelet concentrate transfusions. Experience of the Regional Blood
+ [15'] [15' + 5']
+ SMART-Ig: Targeting the Complement System in PNH with Crovalimab Donation and Blood Treatment Center in Lublin
+ dr Justyna Kozińska lek. Izabela Kloc
+ WYKŁAD SPONSOROWANY ASTRAZENECA
+ SPONSORED LECTURE ASTRAZENECA
+ 17.35 - 17.50 PNH niejedno ma oblicze
+ [15'] The many faces of PNH
+ prof. Marek Hus Praktyczne aspekty doboru koncentratu krwinek płytkowych – doświadczenia
+ dr hab. Agnieszka Piekarska RCKiK w Lublinie
+ 17.45 - 18.00
+ WYKŁAD SPONSOROWANY NOVARTIS Practical aspects of platelet concentrate selection: the experience of the Regional
+ [10' + 5']
+ SPONSORED LECTURE NOVARTIS Blood Donation Center in Lublin
+ Nowa rzeczywistość dla pacjentów z PNH – monoterapia doustna i pierwsze mgr Piotr Zielonka
+ 17.50 - 18.05
+ doświadczenia kliniczne
+ [15']
+ A new reality for patients with PNH – oral monotherapy and first clinical
+ experiences.
+ dr Łukasz Szukalski
+ 17 / 21
+18.00 - 18.20 PRZERWA KAWOWA | SALA S5
+ [20'] COFFEE BREAK | MEETING ROOM S5
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | MEETING ROOM S2
+ SESJA PLENARNA – IMMUNOTERAPIE
+ PLENARY SESSION – IMMUNOTHERAPIES
+ Przewodniczący/Chairs: prof. Grzegorz Basak; prof. Tomasz Stokłosa
+18.20 - 19.10 Sygnalizacja receptora antygenowego w limfomagenezie
+ [50'] 18.20 - 18.45
+ Antigen receptor signaling in lymphomagenesis
+ [20' + 5']
+ prof. Sandrine Sander
+ Alternatywne komórki CAR-T w terapiach komórkowych
+ 18.45 - 19.10
+ Alternative CAR-T cells for Cellular Therapies
+ [20' + 5']
+ prof. George Vassilopoulos
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | FOYER S1
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | FOYER S1
+ SESJA PLAKATOWA
+19.10 - 20.10 POSTER SESSION
+ [60']
+ Przewodniczący/Chairs: prof. Jolanta Antoniewicz-Papis; prof. Grzegorz Basak; dr Eliza Głodkowska-Mrówka; prof. Tomasz Stokłosa
+ KOLACJA
+20.10-21.30
+ DINNER
+ 18 / 21
+ NIEDZIELA | SUNDAY | 10.05.2026
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | MEETING ROOM S2
+ SESJA PLENARNA – MIELOPROLIFERACJE
+ PLENARY SESSION – MYELOPROLIFERATIVE NEOPLASMS
+ Przewodniczący/Chairs: dr hab. Marta Morawska; dr hab. Aneta Szudy-Szczyrek
+ Nowe spojrzenie na gospodarkę żelazową i krwioupusty w czerwienicy prawdziwej
+ 09.00 - 09.20
+ New insights into iron metabolism and bloodletting in polycythemia vera
+ [15' + 5']
+ dr hab. Marta Sobas
+ Cele terapii i leczenie sekwencyjne w PBSz w 2026 r.
+09.00 - 10.15 09.20 - 09.40
+ Therapy goals and sequential treatment in CML in 2026
+ [90'] [15' + 5']
+ prof. Tomasz Sacha
+ Obserwować czy leczyć? Współczesne podejście do terapii nowotworów mieloproliferacyjnych niskiego ryzyka
+ 09.40 - 10.00
+ Observe or treat? A contemporary approach to the treatment of low-risk myeloproliferative neoplasms
+ [15' + 5']
+ prof. Joanna Góra-Tybor
+ WYKŁAD SPONSOROWANY GSK
+ SPONSORED LECTURE GSK
+ 10.00 - 10.15
+ Inhibitor JAK1/JAK2 oraz ACVR1: Momelotynib w badaniach i w praktyce klinicznej
+ [15']
+ JAK1/JAK2 and ACVR1 inhibitor: Momelotinib in clinical studies and clinical practice
+ prof. Tomasz Sacha
+10.15 - 10.30 PRZERWA KAWOWA | SALA S5
+ [15'] COFFEE BREAK | MEETING ROOM S5
+ 19 / 21
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | MEETING ROOM S2
+ REFERATY USTNE
+ ORAL PRESENTATIONS
+ Przewodniczący/Chairs: prof. Piotr Grabarczyk; prof. Przemysław Juszczyński; prof. Jacek Tabarkiewicz
+ O1: Evaluating treatment response in advanced classic Hodgkin lymphoma: the advantage of ctDNA over PET in the SWOG S1826 Trial
+ 10.30 - 10.41 Autor prezentujący: Marcin Kaszkowiak
+ [7' + 4'] Współauotrzy: Julia Paczkowska, Michael Leblanc, Chip Stewart, Alex Herrera, Juan Carlos Fernandez del Castillo, Sharon Castellino, Sarah Rutherford, Andrew Evens, Kelly Davison, Hongli Li, Donna
+ Neuberg, Mark Murakami, Jasmine Makker, Brad Kahl, John Leonard, Nancy Bartlett, Sonali Smith, Joo Song, Kara Kelly, Gad Getz, Jonathan Friedberg, Margaret Shipp
+ O2: Rejestr dawców rzadkich grup krwi – raport z wysokoprzepustowego genotypowania wyselekcjonowanych dawców krwi w latach 2021-2025 (program polityki zdrowotnej MZ)
+ Registry of Rare Blood Group Donors - report on high-throughput genotyping in selected blood donors during the period 2021-2025 (The Health Policy Program of the Polish Ministry of
+ 10.41 - 10.52 Health)
+ [7' + 4'] Autor prezentujący: Katarzyna Guz
+10.30 - 11.25
+ Współauotrzy: Sylwia Purchla-Szepioła, Klaudia Kozioł, Justyna Smolarczyk-Wodzyńska, Magdalena Krzemienowska, Joanna Skulimowska, Monika Pelc-Kłopotowska, Weronika Kondrat, Edyta
+ [55']
+ Błażejewicz, Agnieszka Gierszon, Patrycja Łopacz, Eliza Głodkowska-Mrówka, Agnieszka Orzińska
+ O3: RelA/p65 S276 phosphorylation is critical for NFĸB-dependent expression of key pro-survival genes for the DLBCL cells
+ 10.52 - 11.03
+ Autor prezentujący: Maciej Szydłowski
+ [7' + 4']
+ Współauotrzy: Ewa Kurtz, Patryk Górnia, Zuzanna Tracz-Gaszewska, Justyna Chlebowska-Tuz, Przemysław Juszczyński
+ O4: IGHV-dependent prognostic impact of NPM1 expression in chronic lymphocytic leukemia
+ 11.03 - 11.14
+ Autor prezentujący: Monika Szelest
+ [7' + 4']
+ Współauotrzy: Magdalena Paziewska, Michał Kiełbus, Agnieszka Karczmarczyk, Joanna Zaleska, Krzysztof Giannopoulos
+ O5: Allogeniczne CAR-T – racjonalizacja użycia CAR-T w celu eradykcji krążących komórek nowotworowych na przykładzie przewodowego gruczolakoraka trzustki
+ 11.14 - 11.25 Allogeneic CAR-T – rationalization of CAR-T use for the eradication of circulating tumor cells, using pancreatic ductal adenocarcinoma as an example
+ [7' + 4'] Autor prezentujący: Marcin Piejko
+ Współauotrzy: Karolina Bak, Joanna Wierciak, Natalia Wilczynska-Zawal, Kamil Rapacz, Zofia Szwalec, Hanna Plutecka, Marek Sierzega, Patrycja Mensah-Glanowska, Jacek Kijowski
+ 20 / 21
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | MEETING ROOM S2
+ PANEL DYSKUSYJNY
+ PANEL DISCUSSION
+ Rozwój badań podstawowych i translacyjnych w Polsce
+11.25 - 12.10
+ Development of basic and translational research in Poland
+ [45']
+ Moderatorzy/Moderators: prof. Krzysztof Giannopoulos; prof. Przemysław Juszczyński
+ Paneliści/Panelists: prof. Wojciech Fendler; prof. Piotr Grabarczyk; prof. Krzysztof Jóźwiak; prof. Jarogniew Łuszczki; dr Piotr Zień
+ GODZINA HEMATOLOGIA | TRANSFUZJOLOGIA | SALA S2
+ TIME HEMATOLOGY | TRANSFUSION MEDICINE | MEETING ROOM S2
+ WRĘCZENIE NAGRÓD I WYRÓŻNIEŃ ORAZ ZAKOŃCZENIE KONFERENCJI
+12.10 - 12.25 AWARDS, DISTINCTIONS AND CLOSING OF THE CONFERENCE
+ [15'] Najlepsze wystąpienia ustne / Najlepsze prezentacje plakatowe
+ Best oral presentations / Best poster presentations
+ POCZĘSTUNEK | SALA S5
+ 12.25
+ REFRESHMENTS | MEETING ROOM S5
+ 21 / 21
+

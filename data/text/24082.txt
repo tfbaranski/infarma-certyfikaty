@@ -1,0 +1,48 @@
+#src: /assets/components/ocenawydarzen/uploads/24082-20261122204521-KMC%20kurs%20radio.pdf
+ 17.12.2026 • Kurs radiologiczny
+PROGRAM SZCZEGÓŁOWY KURSU • DZIEŃ 1
+Flipped classroom - teoria wideo online od 1.12.2026; na miejscu tylko warsztaty.
+DATA Czwartek, 17 grudnia 2026 r.
+MIEJSCE Mercure Brant Wiązowna, ul. Równa 20, 05-462 Majdan
+Prelegenci: dr hab. n. med. Marcin Waśko dr hab. n. med. Tomasz Guszczyn
+ dr hab. n. med. Jaromir Jarecki dr Marcin Hajzyk
+ dr Juliusz Sroczyński dr Łukasz Białek
+ lek. Oleg Nowak dr Michał Konik
+ dr Kinga Ciemniewska-Gorzela dr Marcin Gruba
+HARMONOGRAM DNIA
+ Przygotowanie online (od 1.12.2026)
+ Biomechanika urazów skrętnych kolana a obraz RTG, TK i MRI.
+ Anatomia radiologiczna: AM vs PL, strefa RAMP, korzenie łąkotek, kompleks
+ Przed kursem ALL/PLC.
+ Typowe obrazy uszkodzeń – na co zwrócić uwagę?
+ Samodzielny pomiar parametrów kostnych w dicom viewer (oś mechaniczna,
+ posterior tibial slope).
+ Test i wprowadzenie narzędziowe
+ 8:00 - 8:30 Test weryfikacyjny z materiałów online.
+ Instruktaż programu RadiANT.
+ Warsztat I: Architektura kostna i izolowany ACL
+ Praca własna na 45 surowych badaniach DICOM.
+ 8:30
+ 8:00--10:15
+ 8:15 Pomiar posterior tibial slope i osi mechanicznej.
+ Weryfikacja artroskopowa - co zobaczyliśmy vs co operator zastał (dr Ł.
+ Chojecki, prof. M. Waśko).
+ 10:15 - 10:30 Przerwa kawowa
+PROGRAM SZCZEGÓŁOWY KURSU • DZIEŃ 1
+Flipped classroom - teoria wideo online od 1.12.2026; na miejscu tylko warsztaty.
+ Warsztat II: Łąkotkowe strefy mroku - ramp i korzenie
+ Wyszukiwanie uszkodzeń ramp (różnicowanie z płynem i degeneracją).
+ 10:30 - 12:00 Korzenie łąkotek - „ghost sign” i ekstruzja.
+ Konsultacja ekspercka „over-the-shoulder”.
+ 12:00 - 12:30 Lunch
+ Warsztat III: Kompleks przednio-boczny (ALL/PLC)
+ i uszkodzenia wielowięzadłowe
+ 12:30-13:45
+ Identyfikacja uszkodzenia ALL na MRI.
+ Analiza dołu podkolanowego (m. podkolanowy, LCL).
+ Awulsje kostne w RTG (złamanie Segonda) i korelacja z niestabilnością w MRI.
+ Debriefing i test wyjściowy
+ 13:45-14:00 Podsumowanie błędów interpretacyjnych.
+ Quiz radiologiczny rapid-fire.
+ 13:30 - 15:00
+

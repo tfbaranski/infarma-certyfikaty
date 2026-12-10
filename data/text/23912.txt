@@ -1,0 +1,70 @@
+#src: /assets/components/ocenawydarzen/uploads/23912-20261103091953-Program%20Kursu.docx
+Program Kursu
+1. Nowa generacja hormonoterapii w zaawansowanym raku piersi: od fulwestrantu do doustnych SERD – (30 min)
+Zakres:
+Mechanizmy oporności na hormonoterapię, ze szczególnym uwzględnieniem mutacji ESR1 
+Elacestrant, imlunestrant i kolejne doustne SERD 
+Monoterapia czy połączenie z inhibitorem CDK4/6? 
+Rola ctDNA i moment wykonywania badania ESR1 
+Sekwencjonowanie hormonoterapii przed zastosowaniem chemioterapii lub ADC 
+Przypadek: progresja po AI i inhibitorze CDK4/6, mutacja ESR1 wykryta w ctDNA – jaki kolejny krok?
+2. Szlak PI3K/AKT/PTEN w praktyce: jeden mechanizm, kilka strategii leczenia – (30 min)
+Zakres:
+Znaczenie zmian w genach PIK3CA, AKT1 i PTEN 
+Inawolisib, kapiwasertib i alpelisib: różnice w populacjach i miejscu terapii 
+Tkanka czy ctDNA oraz jak interpretować wynik ujemny 
+Wpływ tempa progresji i wcześniejszej terapii CDK4/6 na wybór leczenia 
+Profil toksyczności: hiperglikemia, biegunka, wysypka i zasady kwalifikacji chorych 
+Przypadek: rak HR+/HER2− z mutacją PIK3CA, szybka progresja po adjuwantowej hormonoterapii – którą terapię celowaną wybrać?
+3. ADC w raku HR+/HER2−: jak wybrać właściwy lek i właściwy moment? – (30 min)
+Zakres:
+T-DXd w HER2-low i HER2-ultralow 
+Datopotamab derukstekan po hormonoterapii i wcześniejszym leczeniu systemowym 
+Sacituzumab govitecan w późniejszych liniach 
+Czy ekspresja HER2 lub TROP-2 jest rzeczywistym biomarkerem wyboru? 
+Znaczenie wcześniejszej ekspozycji na ADC i potencjalnej oporności krzyżowej 
+Różnice w toksyczności: ILD, stomatitis, powikłania oczne, neutropenia i biegunka 
+Przypadek: chora z rakiem HR+/HER2-low po CDK4/6 i dwóch liniach hormonoterapii – kolejna hormonoterapia, chemioterapia czy ADC?
+4. Pierwsza linia HER2-dodatniego raka piersi po DESTINY-Breast09 – (30 min)
+Zakres:
+Dotychczasowy standard oparty na taksanie, trastuzumabie i pertuzumabie 
+T-DXd z pertuzumabem jako nowa strategia pierwszej linii 
+Które chore nadal mogą być dobrymi kandydatkami do klasycznego PTH? 
+Wcześniejsze leczenie okołooperacyjne, czas do nawrotu i przerzuty do OUN 
+Konsekwencje przesunięcia T-DXd do pierwszej linii dla dalszego sekwencjonowania 
+Przypadek: nawrót HER2+ po 18 miesiącach od zakończenia leczenia uzupełniającego – PTH czy schemat zawierający T-DXd?
+5. Choroba resztkowa HER2+: czy T-DM1 nadal pozostaje jedynym standardem? – (30 min)
+Zakres:
+Ocena ryzyka po leczeniu neoadiuwantowym 
+T-DM1 jako dotychczasowy standard na podstawie KATHERINE 
+Wyniki DESTINY-Breast05 i nowe możliwości eskalacji 
+Toksyczność, monitorowanie ILD i dobór pacjentek 
+Konsekwencje zastosowania T-DXd dla leczenia późniejszego nawrotu 
+Przypadek: HER2+ ze znaczną chorobą resztkową po TCHP – T-DM1, T-DXd czy indywidualizacja postępowania?
+6. Nowa pierwsza linia przerzutowego TNBC: immunoterapia, ADC czy chemioterapia? – (30 min)
+Zakres:
+Algorytm oparty na PD-L1, mutacji BRCA1/2, wcześniejszej immunoterapii i czasie do nawrotu 
+Pembrolizumab z chemioterapią u chorych z CPS ≥10 
+Dane dotyczące wcześniejszego zastosowania sacituzumabu govitecan 
+Datopotamab derukstekan i nowe wyniki TROPION-Breast02 
+Znaczenie wcześniejszej terapii KEYNOTE-522 
+Jak zaplanować całą sekwencję, a nie tylko pierwszą linię? 
+Przypadek: PD-L1-ujemny TNBC, bez mutacji BRCA, nawrót 10 miesięcy po leczeniu okołooperacyjnym – chemioterapia czy ADC?
+7. Wczesny rak luminalny wysokiego ryzyka: jak łączyć dostępne metody eskalacji? – (30 min)
+Zakres:
+Ocena ryzyka klinicznego, patomorfologicznego, genomowego i genetycznego 
+Rybocyklib i abemacyklib: różnice pomiędzy NATALEE i monarchE 
+Olaparyb u nosicielek germinalnych mutacji BRCA1/2 
+Miejsce chemioterapii i testów wielogenowych 
+Brak bezpośrednich danych dotyczących łączenia lub sekwencjonowania CDK4/6 z olaparybem 
+Jak uwzględnić tolerancję, choroby współistniejące i preferencje chorej? 
+Przypadek: chora przed menopauzą, HR+/HER2−, cztery zajęte węzły i mutacja BRCA2 – jak zaplanować leczenie uzupełniające?
+8. Jakość życia jako element skutecznego leczenia: VMS i inne następstwa hormonoterapii – (30 min)
+Zakres:
+Wpływ objawów naczynioruchowych na sen, funkcjonowanie i kontynuację hormonoterapii 
+Nowe niehormonalne leczenie VMS, w tym antagoniści receptorów neurokininowych 
+Elinzanetant i dane z badań u kobiet leczonych z powodu raka piersi 
+Dobór leczenia do tamoksyfenu, inhibitorów aromatazy i OFS 
+Interakcje, działania niepożądane i ograniczenia klasycznych leków off-label 
+Praktyczny algorytm postępowania w poradni onkologicznej 
+Przypadek: młoda pacjentka otrzymująca OFS z inhibitorem aromatazy rozważa przerwanie leczenia z powodu nasilonych VMS – jak skutecznie interweniować?

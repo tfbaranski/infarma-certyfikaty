@@ -1,0 +1,191 @@
+#src: /assets/components/ocenawydarzen/uploads/23747-20261012160304-Program_konferencji%282%29.docx
+Program konferencji
+Wentylacja mechaniczna i opieka nad pacjentem krytycznie chorym
+Program dwudniowy z tematami wystąpień, wykładowcami i warsztatami. Godziny uporządkowano bez niezaplanowanych luk, zachowując czas wystąpień, dyskusji oraz zaplanowanych przerw. Braki w źródle oznaczono jako „do uzupełnienia”.
+Dzień 1 piątek
+¹ Przy nazwisku Marcina Wąsowicza w źródle dopisano „zaproszenie oficjalne”.
+Dzień 2 sobota
+W bloku 6 źródło nie zawiera punktu programu w godzinach 09:50–10:15. Usunięto tę 25-minutową lukę i przesunięto późniejsze punkty sobotniego programu o 25 minut. Zakończenia obu dni ustalono bezpośrednio po ostatniej dyskusji. Zakresy godzin bloków dopasowano do ich zawartości.
+Wykładowcy wymienieni w programie
+Zestawienie obejmuje wyłącznie osoby dopisane w źródle. Zachowano podane tytuły oraz oznaczono niepełne dane.
+Do uzupełnienia
+Temat wystąpienia w bloku 4 o 15:40–16:00 oraz wykładowcy przy pozycjach oznaczonych „do uzupełnienia”. W źródle część nazwisk pozostawiono pustą lub oznaczono „?”, „TBA”. Do uzupełnienia pozostają też imiona przy nazwiskach Krzych i Damps oraz terminy i prowadzący warsztaty.
+Warsztaty dotyczące zakażeń
+Praktyczna diagnostyka mikrobiologiczna, antybiotykoterapia i profilaktyka zakażeń dróg oddechowych u chorych wentylowanych
+Forma: warsztaty interaktywne z analizą przypadków klinicznych, głosowaniem uczestników i dyskusją z ekspertami.
+Terminy i prowadzący warsztaty — do uzupełnienia. W źródle nie przypisano warsztatów do godzin ani dnia konferencji.
+Warsztat 1
+Diagnostyka molekularna czy hodowla? Jak optymalnie wykorzystać obie metody w codziennej praktyce?
+Cele warsztatu
+kiedy wykonywać badania molekularne (PCR, panele multiplex),
+kiedy klasyczna hodowla pozostaje metodą referencyjną,
+jak prawidłowo pobrać materiał do badań,
+interpretacja wyników: kolonizacja, kontaminacja czy zakażenie,
+wpływ wyników diagnostyki na decyzje terapeutyczne.
+Forma
+krótkie wprowadzenie,
+analiza kilku rzeczywistych przypadków klinicznych,
+wspólna interpretacja wyników mikrobiologicznych.
+Warsztat 2
+Antybiotykoterapia ciężkich zakażeń płuc – od empirycznej terapii do leczenia celowanego
+Cele warsztatu
+aktualne zalecenia dotyczące leczenia zapaleń płuc pozaszpitalnych i szpitalnych,
+dobór antybiotyków u pacjentów wentylowanych,
+deeskalacja terapii po uzyskaniu wyników badań,
+leczenie zakażeń wywołanych przez drobnoustroje wielolekooporne,
+najczęstsze błędy w antybiotykoterapii.
+Forma
+analiza przypadków klinicznych,
+podejmowanie decyzji terapeutycznych przez uczestników,
+omówienie zgodności decyzji z aktualnymi rekomendacjami.
+Warsztat 3
+Jak skutecznie zapobiegać zakażeniom u chorych wentylowanych? Od zaleceń do codziennej praktyki
+Cele warsztatu
+elementy skutecznego pakietu profilaktyki VAP (VAP bundle),
+higiena rąk i organizacja pracy zespołu,
+pielęgnacja sztucznych dróg oddechowych,
+odsysanie wydzieliny i drenaż podgłośniowy,
+pozycjonowanie chorego, sedacja i wczesne odłączanie od respiratora,
+monitorowanie jakości i wdrażanie programów typu „Zero VAP”.
+Forma
+pokaz praktycznych procedur,
+analiza najczęściej popełnianych błędów,
+dyskusja nad organizacją profilaktyki zakażeń na oddziale.
+Godziny Temat i zakres Wykładowca
+08:30–08:50 Otwarcie konferencji i wykład otwarcia —
+Blok 1 • 08:50–10:25
+Wentylacja oparta na fizjologii – redefinicja podstaw Blok 1 • 08:50–10:25
+Wentylacja oparta na fizjologii – redefinicja podstaw Blok 1 • 08:50–10:25
+Wentylacja oparta na fizjologii – redefinicja podstaw
+08:50–09:05 Driving pressure vs transpulmonary pressure – co naprawdę chroni płuca 
+(rola ΔP vs PL, wpływ ściany klatki piersiowej, praktyczne targety ochronne) Dr Katarzyna Kuchnicka
+09:05–09:20 PEEP – tabele czy personalizacja (Pes, compliance, recruitability)
+(ograniczenia tabel PEEP/FiO₂, dobór PEEP wg compliance/Pes, kto jest recruitable) Do uzupełnienia
+09:20–09:35 Manewry rekrutacyjne – kiedy, jak i u kogo mają sens
+(selekcja pacjentów, techniki RM, ryzyko hemodynamiczne, konieczność utrzymania efektu) Do uzupełnienia
+09:35–09:50 Targety gazometryczne w ARDS – ile hipoksemii i hiperkapnii jest jeszcze bezpieczne?
+(PaO₂/SpO₂ – ile „wystarczy”, permissive hypercapnia, granice pH, kompromis VILI vs oksygenacja) Dr Mirosław Ziętkiewicz (KRK)
+09:50–10:05 WYKŁAD SPONSOROWANY Do uzupełnienia
+10:05–10:25 Dyskusja —
+10:25–10:40 Przerwa —
+Blok 2 • 10:40–11:55
+Spontaniczny oddech i P-SILI – kontrolować czy wspierać? Blok 2 • 10:40–11:55
+Spontaniczny oddech i P-SILI – kontrolować czy wspierać? Blok 2 • 10:40–11:55
+Spontaniczny oddech i P-SILI – kontrolować czy wspierać?
+10:40–10:55 P-SILI – mechanizmy, identyfikacja i znaczenie kliniczne 
+(wysoki wysiłek oddechowy, Pmus, pendelluft, które grupy pacjentów są zagrożone) Doc. Paweł Piwowarczyk
+10:55–11:10 Asynchronie oddechowe – kiedy są problemem, a kiedy adaptacją
+(typy asynchronii, kiedy wymagają interwencji, kiedy są kompensacją) Do uzupełnienia
+11:10–11:25 Monitoring wysiłku oddechowego – Pes, P0.1, EAdi w praktyce klinicznej
+(jak ocenić effort przy łóżku chorego i jak zmieniać ustawienia respiratora) Do uzupełnienia
+11:25–11:40 WYKŁAD SPONSOROWANY Do uzupełnienia
+11:40–11:55 Dyskusja —
+11:55–12:10 Przerwa —
+Blok 3 • 12:10–13:25
+HFNO, NIV i tlenoterapia – kiedy pomagają, a kiedy szkodzą? Blok 3 • 12:10–13:25
+HFNO, NIV i tlenoterapia – kiedy pomagają, a kiedy szkodzą? Blok 3 • 12:10–13:25
+HFNO, NIV i tlenoterapia – kiedy pomagają, a kiedy szkodzą?
+12:10–12:25 HFNO vs NIV vs CPAP – jak wybrać strategię w ostrej niewydolności oddechowej
+(algorytm wyboru w zależności od typu niewydolności) Jacek Górka
+12:25–12:40 NIV failure – jak go rozpoznać zanim będzie za późno
+(ROX index, work of breathing, moment intubacji) Prof. Szymon Skoczyński
+12:40–12:55 HFNO i NIV poza OIT – oddział, transport, blok operacyjny
+(zastosowania kliniczne i ograniczenia bezpieczeństwa) Prof. Krzych
+12:55–13:10 WYKŁAD SPONSOROWANY Do uzupełnienia
+13:10–13:25 Dyskusja —
+13:25–13:40 Przerwa —
+13:40–14:20 Debata Pro–Con
+Czy opóźniamy intubację stosując HFNO i NIV?
+(korzyści vs ryzyko opóźnionej intubacji) Prof. Szymon Skoczyński
+Jacek Górka
+14:20–15:20 Lunch —
+Blok 4 • 15:20–16:30 Blok 4 • 15:20–16:30 Blok 4 • 15:20–16:30
+15:20–15:40 Bronchofiberoskopia wykonywana w warunkach Intensywnej Terapii Prof. Sylweriusz Kosiński
+15:40–16:00 Temat do uzupełnienia (w źródle „XXXXXXXX”) Do uzupełnienia
+16:00–16:15 WYKŁAD SPONSOROWANY Do uzupełnienia
+16:15–16:30 Dyskusja —
+16:30–16:45 Przerwa —
+Blok 5 • 16:45–18:15
+Zaawansowany monitoring – co naprawdę zmienia decyzje kliniczne? Blok 5 • 16:45–18:15
+Zaawansowany monitoring – co naprawdę zmienia decyzje kliniczne? Blok 5 • 16:45–18:15
+Zaawansowany monitoring – co naprawdę zmienia decyzje kliniczne?
+16:45–17:00 Manometria przełykowa (Pes) – jak uzyskać wiarygodne pomiary i uniknąć błędów 
+(kalibracja, VBEST, błędy pomiarowe, zastosowanie kliniczne) Prof. Szymon Białka
+17:00–17:15 EIT – czy rzeczywiście zmienia prowadzenie wentylacji?
+(monitorowanie dystrybucji wentylacji, dobór PEEP) Do uzupełnienia
+17:15–17:30 Ocena rekrutowalności płuc – CT vs bedside USG Prof. Wojciech Gola
+17:30–17:45 Hemodynamiczne konsekwencje wentylacji mechanicznej – beyond the lung
+(wpływ PEEP i ciśnień na preload, CO i perfuzję) Dr Marcin Wąsowicz¹
+17:45–18:00 WYKŁAD SPONSOROWANY Do uzupełnienia
+18:00–18:15 Dyskusja —
+18:15 Zakończenie dnia 1 —
+Godziny Temat i zakres Wykładowca
+Blok 6 • 08:30–10:05
+Zakażenia dróg oddechowych u pacjentów wentylowanych i krytycznie chorych Blok 6 • 08:30–10:05
+Zakażenia dróg oddechowych u pacjentów wentylowanych i krytycznie chorych Blok 6 • 08:30–10:05
+Zakażenia dróg oddechowych u pacjentów wentylowanych i krytycznie chorych
+08:30–08:50 Zapalenie płuc pozaszpitalne (CAP). Aktualne wytyczne diagnostyki i leczenia – kiedy, czym i jak długo leczyć?
+(* aktualne rekomendacje (ERS/ESICM/IDSA), * diagnostyka, * wskazania do hospitalizacji i OIT, * empiryczna antybiotykoterapia, * deeskalacja i czas leczenia,* narastająca oporność drobnoustrojów) Do uzupełnienia
+08:50–09:10 Nietypowe zapalenia płuc – współczesne wyzwania
+(* Mycoplasma, Chlamydophila, Legionella, * diagnostyka molekularna, * kiedy myśleć o zakażeniu grzybiczym, * Aspergillus u chorych wentylowanych (CAPA), * Candida – kolonizacja czy zakażenie? ,* leczenie przeciwgrzybicze) Do uzupełnienia
+09:10–09:30 Zapalenie płuc związane z wentylacją mechaniczną (VAP). Profilaktyka i leczenie – czy możliwe jest „Zero VAP”?
+(* aktualne definicje VAP i VAT, * najnowsze wytyczne, * antybiotykoterapia empiryczna i celowana, * bundle profilaktyczny, * higiena dróg oddechowych, * subglottic suction, * pozycjonowanie chorego, * sedacja i wczesne odłączenie od respiratora,* czy programy „Zero VAP” rzeczywiście zmniejszają częstość zakażeń?) Do uzupełnienia
+09:30–09:50 Diagnostyka mikrobiologiczna zakażeń dolnych dróg oddechowych. Od pobrania materiału do wiarygodnego wyniku – praktyczne aspekty
+(* kiedy pobierać materiał, * BAL, mini-BAL, aspirat tchawiczy – co wybrać?, * technika bronchoskopii diagnostycznej, * jak uniknąć kontaminacji próbki, * badania ilościowe i jakościowe, * PCR, panele molekularne, posiewy klasyczne, * interpretacja wyników: kolonizacja czy zakażenie?) Do uzupełnienia
+09:50–10:05 WYKŁAD SPONSOROWANY Do uzupełnienia
+10:05–10:25 Przerwa —
+Blok 7 • 10:25–11:55
+Płyny, nerki i wentylacja – układ wzajemnych zależności Blok 7 • 10:25–11:55
+Płyny, nerki i wentylacja – układ wzajemnych zależności Blok 7 • 10:25–11:55
+Płyny, nerki i wentylacja – układ wzajemnych zależności
+10:25–10:40 Płynoterapia w ARDS – ile to za dużo? Tomasz Czarnik
+10:40–10:55 Prawe serce a restrykcja płynowa w ARDS
+(RV failure, preload, interakcja z PEEP) Dr Marcin Wąsowicz
+10:55–11:10 Ostre uszkodzenie nerek w ARDS – przyczyna czy konsekwencja
+(lung–kidney cross-talk, perfuzja nerek) Do uzupełnienia
+11:10–11:25 Diureza vs ultrafiltracja – jak kontrolować bilans płynowy podczas wentylacji mechanicznej
+(strategie odwadniania u pacjenta wentylowanego) Dariusz Onichimowski
+11:25–11:40 WYKŁAD SPONSOROWANY Do uzupełnienia
+11:40–11:55 Dyskusja —
+11:55–12:10 Przerwa —
+Blok 8 • 12:10–13:50
+Drogi oddechowe – jak uniknąć katastrofy? Blok 8 • 12:10–13:50
+Drogi oddechowe – jak uniknąć katastrofy? Blok 8 • 12:10–13:50
+Drogi oddechowe – jak uniknąć katastrofy?
+12:10–12:25 Fizjologicznie trudne drogi oddechowe Do uzupełnienia
+12:25–12:40 Awake tracheal intubation – postępowanie z wyboru w przewidywanych trudnych drogach oddechowych również w OIT Do uzupełnienia
+12:40–12:55 Natlenianie bezdechowe Do uzupełnienia
+12:55–13:10 Postępowanie w nieoczekiwanych trudnych drogach oddechowych – algorytm DAS 2025. Do uzupełnienia
+13:10–13:25 WYKŁAD SPONSOROWANY Do uzupełnienia
+13:25–13:50 Dyskusja —
+13:50–14:35 Lunch —
+Blok 9 • 14:35–16:20
+Wentylacja mechaniczna u pacjenta pediatrycznego Blok 9 • 14:35–16:20
+Wentylacja mechaniczna u pacjenta pediatrycznego Blok 9 • 14:35–16:20
+Wentylacja mechaniczna u pacjenta pediatrycznego
+14:35-14:50 Wentylacja oszczędzająca płuca (LPS) u dzieci podczas znieczulenia i intensywnej terapii. Małgorzata Mikaszewska-Sokolewicz
+14:50-15:05 VV ECMO w PARDS – mobilne i stacjonarne wsparcie, gdy konwencjonalne metody nieskuteczne. Jowita Rossata-Kurasińska
+15:05-15:20 Optymalizacja leczenia PARDS z zastosowaniem elektrycznej tomografii impedancyjnej (EIT). Alicja Bartkowska-Śniatkowska
+15:20-15:35 Techniki wentylacyjne u dzieci z protokołem terapii daremnej w oddziale anestezjologii i intensywnej terapii dziecięcej – pro i con. Damps (imię do uzupełnienia)
+15:35-15:50 Wentylacja mechaniczna a PICS (Post-Intensive Care Syndrome) Marzena Zielińska
+15:50–16:05 WYKŁAD SPONSOROWANY Do uzupełnienia
+16:05–16:20 Dyskusja —
+16:20 Zakończenie konferencji —
+Wykładowca Udział w programie
+Alicja Bartkowska-Śniatkowska Blok 9 — EIT w PARDS
+Prof. Szymon Białka Blok 5 — manometria przełykowa
+Tomasz Czarnik Blok 7 — płynoterapia w ARDS
+Damps — imię do uzupełnienia Blok 9 — techniki wentylacyjne u dzieci z protokołem terapii daremnej
+Prof. Wojciech Gola Blok 5 — ocena rekrutowalności płuc
+Jacek Górka Blok 3 — HFNO vs NIV vs CPAP; debata Pro–Con
+Prof. Sylweriusz Kosiński Blok 4 — bronchofiberoskopia
+Prof. Krzych — imię do uzupełnienia Blok 3 — HFNO i NIV poza OIT
+Dr Katarzyna Kuchnicka Blok 1 — driving pressure vs transpulmonary pressure
+Małgorzata Mikaszewska-Sokolewicz Blok 9 — wentylacja oszczędzająca płuca u dzieci
+Dariusz Onichimowski Blok 7 — diureza vs ultrafiltracja
+Doc. Paweł Piwowarczyk Blok 2 — P-SILI
+Jowita Rossata-Kurasińska Blok 9 — VV ECMO w PARDS
+Prof. Szymon Skoczyński Blok 3 — NIV failure; debata Pro–Con
+Dr Marcin Wąsowicz Blok 5 — hemodynamiczne konsekwencje wentylacji (dopisek „zaproszenie oficjalne”); blok 7 — prawe serce a restrykcja płynowa
+Marzena Zielińska Blok 9 — wentylacja mechaniczna a PICS
+Dr Mirosław Ziętkiewicz Blok 1 — targety gazometryczne w ARDS; dopisek w źródle „KRK”
