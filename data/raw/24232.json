@@ -29,13 +29,13 @@
   "webinar_hotel": null,
   "webinar_hybrid": null
  },
- "accompany_criteria": 0,
+ "accompany_criteria": 1,
  "approved": null,
  "approved_on": null,
  "certificate_no": null,
  "certification_result": null,
  "certification_status": "not_reviewed",
- "clarity_criteria": 0,
+ "clarity_criteria": 1,
  "created_on": "2026-12-10 14:56:15",
  "editions": "pierwszy_raz",
  "event_name": "Nowoczesna Chirurgia Piersi Wspólna Droga – Chirurgia Piersi – Od Implantacji do Rekonstrukcji. Kompleksowe Podejście do Chirurgii Piersi",
@@ -45,7 +45,7 @@
  "file_programme": "24232-20261210145326-„Nowoczesna Chirurgia Piersi Wspólna Droga – Chirurgia Piersi – Od Implantacji do Rekonstrukcji. Kompleksowe Podejście do Chirurgii Piersi”.docx",
  "file_programme_url": "/assets/components/ocenawydarzen/uploads/24232-20261210145326-%E2%80%9ENowoczesna%20Chirurgia%20Piersi%20Wsp%C3%B3lna%20Droga%20%E2%80%93%20Chirurgia%20Piersi%20%E2%80%93%20Od%20Implantacji%20do%20Rekonstrukcji.%20Kompleksowe%20Podej%C5%9Bcie%20do%20Chirurgii%20Piersi%E2%80%9D.docx",
  "form_version": 261106,
- "hospitality_criteria": 0,
+ "hospitality_criteria": 1,
  "id": 24232,
  "is_webinar": "0",
  "locations": [
@@ -57,7 +57,7 @@
    "location": "Szpital Uniwersytecki im. Karola Marcinkowskiego w Zielonej Górze"
   }
  ],
- "meta_criteria": 0,
+ "meta_criteria": 1,
  "organiser_1": "Fundacja Polskiego Towarzystwa Chirurgii Onkologicznej",
  "organiser_2": "",
  "organiser_3": "Fundacja Polskiego Towarzystwa Chirurgii Onkologicznej",
@@ -65,11 +65,11 @@
  "organiser_5": "",
  "parent": null,
  "participants": "do_50_uczestnikow",
- "programme_criteria": 0,
+ "programme_criteria": 1,
  "public_comments": null,
  "range": "krajowy",
- "rx_accessibility_criteria": 0,
- "status": "saved",
+ "rx_accessibility_criteria": 1,
+ "status": "not_reviewed",
  "target_audience": [
   "lekarze"
  ],
