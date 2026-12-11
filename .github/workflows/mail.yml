@@ -1,0 +1,41 @@
+name: Zapytania e-mailem (Resend)
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub uruchamia co ok. 5–15 minut
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mail
+  cancel-in-progress: false
+
+jobs:
+  mail:
+    if: vars.MAIL_FROM != ''   # nic nie robi, dopóki nie skonfigurujesz Resend
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            site
+            mail
+      - uses: actions/cache/restore@v4
+        with:
+          path: .mailstate
+          key: mailstate-${{ github.run_id }}
+          restore-keys: mailstate-
+      - run: mkdir -p .mailstate && pip install -q requests && python mail/resend_bot.py
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          MAIL_FROM: ${{ vars.MAIL_FROM }}
+          MAIL_TO: ${{ vars.MAIL_TO }}
+          MAIL_ALLOWED: ${{ vars.MAIL_ALLOWED }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .mailstate
+          key: mailstate-${{ github.run_id }}
