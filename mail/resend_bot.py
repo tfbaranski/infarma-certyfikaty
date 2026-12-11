@@ -23,7 +23,7 @@ TO = {a.strip().lower() for a in os.environ.get("MAIL_TO", "").split(",") if a.s
 ALLOWED = {a.strip().lower() for a in os.environ.get("MAIL_ALLOWED", "").split(",") if a.strip()}
 STATE = os.environ.get("STATE", os.path.join(ROOT, ".mailstate", "seen.json"))
 DASH = "https://programylekowe.info.pl/certyfikaty/"
-MAX_RES, MAX_ATT = 25, 3
+MAX_RES, MAX_ATT = 25, 0  # bez załączników PDF, tylko linki
 H = {"Authorization": f"Bearer {KEY}", "User-Agent": "infarma-certyfikaty-mail"}
 
 def fold(s):

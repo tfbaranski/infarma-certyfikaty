@@ -1,6 +1,6 @@
 # Zapytania e-mailem (Google Apps Script)
 
-Piszesz maila na swój alias, np. `twojlogin+infarma@gmail.com`, a w **temacie** wpisujesz zapytanie (tak jak w wyszukiwarce: `#kardiologia warszawa`, nazwa wydarzenia, numer certyfikatu albo `pomoc`). W ciągu ok. 5 minut dostajesz odpowiedź z pełnymi rekordami. Gdy wyników jest najwyżej 3, w załączniku są też PDF-y certyfikatów.
+Piszesz maila na swój alias, np. `twojlogin+infarma@gmail.com`, a w **temacie** wpisujesz zapytanie (tak jak w wyszukiwarce: `#kardiologia warszawa`, nazwa wydarzenia, numer certyfikatu albo `pomoc`). W ciągu ok. 5 minut dostajesz odpowiedź z pełnymi rekordami. Certyfikaty i programy są w mailu jako linki (bez załączników).
 
 Działa na Twoim Gmailu, za darmo, bez serwera. Alias `+infarma` nie wymaga zakładania konta, bo Gmail dostarcza go do Twojej skrzynki.
 

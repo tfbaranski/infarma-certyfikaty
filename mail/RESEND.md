@@ -1,6 +1,6 @@
 # Zapytania e-mailem przez Resend (odpowiedź w kilka sekund)
 
-Piszesz na adres odbiorczy Resend (np. `szukaj@<id>.resend.app`), a w **temacie** wpisujesz zapytanie, tak jak w wyszukiwarce: `#kardiologia warszawa`, nazwę, numer certyfikatu albo `pomoc`. Odpowiedź z pełnymi rekordami przychodzi po kilku sekundach na adres, z którego pisałeś. Przy najwyżej 3 wynikach w załączniku są też PDF-y certyfikatów.
+Piszesz na `szukaj@programylekowe.info.pl` (albo zapasowy `szukaj@uuelkeenue.resend.app`), a w **temacie** wpisujesz zapytanie, tak jak w wyszukiwarce: `#kardiologia warszawa`, nazwę, numer certyfikatu albo `pomoc`. Odpowiedź z pełnymi rekordami przychodzi po kilku sekundach na adres, z którego pisałeś. Certyfikaty i programy są w mailu jako linki (bez załączników).
 
 Jak to działa: Resend odbiera maila i od razu wysyła webhook `email.received` do Cloudflare Workera ([`worker.js`](worker.js)). Worker sprawdza podpis i nadawcę, szuka w danych dashboardu (`site/data.json`) i odpowiada przez Resend API. Cloudflare Workers jest darmowy (100 tys. wywołań dziennie) i nie usypia.
 

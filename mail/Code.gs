@@ -11,7 +11,7 @@ const CFG = {
   DANE: 'https://raw.githubusercontent.com/tfbaranski/infarma-certyfikaty/main/site/data.json',
   DASHBOARD: 'https://programylekowe.info.pl/certyfikaty/',
   MAX_WYNIKOW: 25,       // tyle pełnych rekordów w odpowiedzi
-  MAX_ZALACZNIKOW: 3,    // gdy wyników ≤ tyle, dołącz PDF certyfikatów
+  MAX_ZALACZNIKOW: 0,    // PDF-y w załączniku: wyłączone (decyzja 11.12.2026) – w mailu są linki
   ETYKIETA: 'INFARMA/odpowiedziano',
 };
 
