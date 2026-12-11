@@ -15,7 +15,7 @@ Na żywo: `https://programylekowe.info.pl/certyfikaty/` (strona ukryta: bez kafe
 | `scraper/archive.py` | Wydarzenia zaczynające się od 10.12.2026: kopiuje certyfikat PDF i programy do GitHub Releases (`archiwum-RRRR-MM`), a stan zapisuje w `data/archive.json`. Starsze wydarzenia mają tylko linki do źródła. |
 | `site/` | Dashboard (statyczny HTML + JS), wczytuje `data.json`. |
 | `.github/workflows/update.yml` | Codziennie ok. 4:15: pobranie, archiwum, budowa danych, commit. |
-| `mail/` | Zapytania e-mailem (temat = zapytanie, odpowiedź = pełne rekordy): przez Resend + GitHub Actions (`RESEND.md`, `resend_bot.py`, `mail.yml`) albo alternatywnie Google Apps Script (`README.md`, `Code.gs`). |
+| `mail/` | Zapytania e-mailem (temat = zapytanie, odpowiedź = pełne rekordy): przez Resend + Cloudflare Worker, w kilka sekund (`RESEND.md`, `worker.js`; zapas: `resend_bot.py` + `mail.yml`) albo alternatywnie Google Apps Script (`README.md`, `Code.gs`). |
 
 ## Wyszukiwarka
 

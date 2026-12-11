@@ -1,19 +1,30 @@
-# Zapytania e-mailem przez Resend
+# Zapytania e-mailem przez Resend (odpowiedź w kilka sekund)
 
-Piszesz na adres odbiorczy Resend (np. `szukaj@<id>.resend.app` albo `szukaj@infarma.programylekowe.info.pl`). W **temacie** wpisujesz zapytanie, tak jak w wyszukiwarce. Po ok. 5–15 minutach odpowiedź przychodzi z adresu `MAIL_FROM` na adres, z którego pisałeś.
+Piszesz na adres odbiorczy Resend (np. `szukaj@<id>.resend.app`), a w **temacie** wpisujesz zapytanie, tak jak w wyszukiwarce: `#kardiologia warszawa`, nazwę, numer certyfikatu albo `pomoc`. Odpowiedź z pełnymi rekordami przychodzi po kilku sekundach na adres, z którego pisałeś. Przy najwyżej 3 wynikach w załączniku są też PDF-y certyfikatów.
 
-Jak to działa: workflow `.github/workflows/mail.yml` co 5 minut pobiera nowe maile (`GET /emails/receiving`), szuka w `site/data.json` i odsyła wynik przez `POST /emails`. Nie ma serwera ani Google, a za uruchomienia nic się nie płaci (repozytorium jest publiczne).
+Jak to działa: Resend odbiera maila i od razu wysyła webhook `email.received` do Cloudflare Workera ([`worker.js`](worker.js)). Worker sprawdza podpis i nadawcę, szuka w danych dashboardu (`site/data.json`) i odpowiada przez Resend API. Cloudflare Workers jest darmowy (100 tys. wywołań dziennie) i nie usypia.
 
-## Konfiguracja
+## Konfiguracja (ok. 10 minut)
 
-1. **Resend → Domains → Add domain**: dodaj np. `programylekowe.info.pl` (albo subdomenę `mail.programylekowe.info.pl`). Rekordy DNS (DKIM, SPF/MX dla `send.`) wpisz u operatora domeny. Bez tego Resend wyśle odpowiedź tylko na adres właściciela konta.
-2. **Odbieranie (Resend → Receiving)**:
-   * najprościej: użyj gotowego adresu `…@<id>.resend.app` (bez DNS),
-   * albo własny: rekord MX dla np. `infarma.programylekowe.info.pl`, zgodnie z instrukcją Resend. Nie ustawiaj MX dla samej domeny głównej, jeśli przychodzi na nią inna poczta.
-3. **Resend → API Keys**: utwórz klucz z uprawnieniem *Full access* (potrzebny do odczytu odebranych maili).
-4. **GitHub → repozytorium → Settings → Secrets and variables → Actions**:
-   * *Secrets*: `RESEND_API_KEY` = klucz z kroku 3,
-   * *Variables*: `MAIL_FROM` = np. `INFARMA <szukaj@programylekowe.info.pl>`, `MAIL_TO` = adres odbiorczy z kroku 2, `MAIL_ALLOWED` = dozwoleni nadawcy po przecinku (małymi literami).
-5. Test: Actions → „Zapytania e-mailem (Resend)” → *Run workflow*, a potem mail z tematem `pomoc`.
+**A. Resend**
+1. **Domains → Add domain**: dodaj `programylekowe.info.pl` (albo subdomenę, np. `mail.programylekowe.info.pl`) i wpisz pokazane rekordy DNS u operatora domeny. Tylko z takiej domeny można wysyłać odpowiedzi do dowolnych adresów.
+2. **Receiving**: skopiuj gotowy adres `…@<id>.resend.app`, który nie wymaga DNS. Możesz też ustawić MX dla subdomeny, np. `infarma.programylekowe.info.pl`.
+3. **API Keys → Create**: klucz z uprawnieniem *Sending access* wystarczy.
 
-Dopóki zmienna `MAIL_FROM` jest pusta, workflow nic nie robi.
+**B. Cloudflare Worker** (darmowe konto na dash.cloudflare.com)
+1. **Workers & Pages → Create → Worker**, nazwa np. `infarma-mail`, a potem *Deploy*.
+2. **Edit code**: usuń przykładowy kod, wklej całą treść [`worker.js`](worker.js) i kliknij *Deploy*. Skopiuj adres Workera (`https://infarma-mail.<konto>.workers.dev`).
+3. **Settings → Variables and Secrets**:
+   * `RESEND_API_KEY` (typ *Secret*) = klucz z A3,
+   * `MAIL_FROM` = np. `INFARMA <szukaj@programylekowe.info.pl>` (adres w domenie z A1),
+   * `MAIL_ALLOWED` = Twoje adresy po przecinku, małymi literami,
+   * `WEBHOOK_SECRET` (typ *Secret*) uzupełnisz po kroku C.
+
+**C. Webhook w Resend**
+1. **Webhooks → Add endpoint**: URL = adres Workera, zdarzenie `email.received`.
+2. Skopiuj *Signing secret* (`whsec_…`) i wpisz go w Workerze jako `WEBHOOK_SECRET`.
+3. Test: wyślij maila z tematem `pomoc` na adres z A2. Logi zobaczysz w Cloudflare (Worker → *Logs*) i w Resend (*Webhooks*).
+
+## Zapas bez Workera
+
+[`resend_bot.py`](resend_bot.py) + workflow `mail.yml` robią to samo, odpytując Resend co 5–15 minut z GitHub Actions. Włączasz je zmienną repozytorium `MAIL_POLLING=true` (oraz sekret `RESEND_API_KEY`, klucz *Full access*, i zmienne `MAIL_FROM`, `MAIL_TO`, `MAIL_ALLOWED`). Nie włączaj obu naraz, bo przyjdą dwie odpowiedzi.

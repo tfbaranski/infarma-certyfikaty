@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   mail:
-    if: vars.MAIL_FROM != ''   # nic nie robi, dopóki nie skonfigurujesz Resend
+    if: vars.MAIL_POLLING == 'true'   # zapas: tylko gdy nie używasz Workera (mail/worker.js)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
