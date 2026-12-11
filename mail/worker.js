@@ -6,7 +6,7 @@
  *   WEBHOOK_SECRET   (secret)  „Signing secret” webhooka z Resend (whsec_…)
  *   MAIL_FROM        np. "INFARMA <szukaj@programylekowe.info.pl>"
  *   MAIL_ALLOWED     dozwoleni nadawcy, po przecinku, małymi literami
- *   MAIL_TO          (opcjonalnie) adres odbiorczy; maile na inne adresy są pomijane
+ *   MAIL_TO          (opcjonalnie) adresy odbiorcze po przecinku; maile na inne adresy są pomijane
  * Instrukcja: mail/RESEND.md
  */
 const CFG = {
@@ -35,7 +35,8 @@ async function handle(m, env) {
   const sender = addr(m.from);
   const allowed = (env.MAIL_ALLOWED || '').split(',').map(x => x.trim().toLowerCase()).filter(Boolean);
   const to = (m.to || []).map(addr);
-  if (env.MAIL_TO && !to.includes(env.MAIL_TO.trim().toLowerCase())) return;
+  const dest = (env.MAIL_TO || '').split(',').map(x => x.trim().toLowerCase()).filter(Boolean);
+  if (dest.length && !to.some(t => dest.includes(t))) return;
   if (allowed.length && !allowed.includes(sender)) { console.log('pomijam nadawcę', sender); return; }
   const q = String(m.subject || '').replace(/^\s*((re|fw|fwd|odp|pd)\s*:\s*)+/i, '').trim();
   const data = await fetch(CFG.DANE, {cf: {cacheTtl: 600, cacheEverything: true}}).then(r => r.json());
