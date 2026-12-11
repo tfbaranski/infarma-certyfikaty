@@ -43,7 +43,7 @@ select,input[type=date]{font:inherit;font-size:14px;min-height:36px;padding:5px 
 .btn[aria-disabled=true]{opacity:.4;pointer-events:none}
 table{width:100%;border-collapse:separate;border-spacing:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden}
 th{position:sticky;top:0;background:var(--panel);text-align:left;font-size:12px;font-weight:600;color:var(--muted);padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap;z-index:2}
-th[data-sort]{cursor:pointer}th[data-sort]:hover{color:var(--ink)}
+th[data-sort]{cursor:pointer}th[data-sort]::after{content:" " attr(data-dir);color:var(--ink)}th[data-sort]:hover{color:var(--ink)}
 td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14px}
 tr:last-child td{border-bottom:0}
 tbody tr{cursor:pointer}tbody tr:hover td{background:color-mix(in srgb,var(--accent-soft) 60%,var(--panel))}
@@ -133,7 +133,7 @@ footer a{color:inherit}
 
 <table>
   <thead><tr>
-    <th data-sort="ds">Data ↕</th><th data-sort="n">Wydarzenie ↕</th><th data-sort="city">Miasto / miejsce ↕</th><th>Standard</th><th>Certyfikat, program, strona</th>
+    <th data-sort="ds">Data</th><th data-sort="n">Wydarzenie</th><th data-sort="city">Miasto / miejsce</th><th>Standard</th><th>Certyfikat, program, strona</th>
   </tr></thead>
   <tbody id="rows"></tbody>
 </table>

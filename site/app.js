@@ -4,7 +4,7 @@ const fold = s => (s || "").toString().replace(/ł/g, "l").replace(/Ł/g, "L").n
 const esc = s => (s ?? "").toString().replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const MONTHS = ["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru"];
 const PAGE = 100;
-let D, ROWS = [], view = [], shown = 0, sortKey = "ds", sortDir = 1, TAGS = [];
+let D, ROWS = [], view = [], shown = 0, sortKey = "ds", sortDir = -1, TAGS = [];   // domyślnie: od najnowszej daty
 const today = new Date().toISOString().slice(0, 10);
 const STDL = {tak: "Spełnia", nie: "Nie spełnia", brak: "Bez oceny"};
 const TAGLABEL = {};
@@ -91,8 +91,9 @@ function apply(keepShown) {
     return true;
   });
   const k = sortKey;
-  view.sort((a, b) => (fold(a[k]) < fold(b[k]) ? -1 : fold(a[k]) > fold(b[k]) ? 1 : a.ds.localeCompare(b.ds)) * sortDir);
-  if (f.when === "past" && sortKey === "ds" && sortDir === 1) view.reverse();
+  const val = r => k === "ds" ? r.ds + "|" + r.de : fold(r[k]);
+  view.sort((a, b) => { const x = val(a), y = val(b); return (x < y ? -1 : x > y ? 1 : 0) * sortDir || a.n.localeCompare(b.n, "pl") || a.iLoc - b.iLoc; });
+  document.querySelectorAll("th[data-sort]").forEach(th => th.dataset.dir = th.dataset.sort === k ? (sortDir < 0 ? "↓" : "↑") : "");
   shown = keepShown ? Math.max(shown, PAGE) : PAGE;
   const ev = new Set(view.map(r => r.id)).size;
   $("#count").innerHTML = `<b>${ev.toLocaleString("pl")}</b> wydarzeń` + (ev !== view.length ? ` · ${view.length.toLocaleString("pl")} terminów` : "");
@@ -187,7 +188,7 @@ const el = k => k === "q" ? $("#q") : $("#f-" + k);
 function writeHash() {
   const p = new URLSearchParams();
   for (const k of FIELDS) { const v = el(k).value; if (v && !(k === "when" && v === "up")) p.set(k, v); }
-  if (sortKey !== "ds" || sortDir !== 1) p.set("sort", (sortDir < 0 ? "-" : "") + sortKey);
+  if (sortKey !== "ds" || sortDir !== -1) p.set("sort", (sortDir < 0 ? "-" : "") + sortKey);
   history.replaceState(null, "", p.toString() ? "#" + p.toString() : location.pathname);
 }
 function readHash() {
@@ -235,11 +236,11 @@ function bind() {
   $("#q").addEventListener("blur", () => setTimeout(() => $("#sugg").style.display = "none", 150));
   $("#clr").onclick = () => { $("#q").value = ""; apply(); $("#q").focus(); };
   FIELDS.slice(1).forEach(k => el(k).addEventListener("change", () => apply()));
-  $("#reset").onclick = () => { FIELDS.forEach(k => el(k).value = ""); $("#f-when").value = "up"; sortKey = "ds"; sortDir = 1; apply(); };
+  $("#reset").onclick = () => { FIELDS.forEach(k => el(k).value = ""); $("#f-when").value = "up"; sortKey = "ds"; sortDir = -1; apply(); };
   $("#more").onclick = () => { shown += PAGE; render(); };
   $("#csv").onclick = csv;
   $("#share").onclick = async () => { try { await navigator.clipboard.writeText(location.href); $("#share").textContent = "Skopiowano ✓"; setTimeout(() => $("#share").textContent = "Kopiuj link do widoku", 1500); } catch { prompt("Link:", location.href); } };
-  document.querySelectorAll("th[data-sort]").forEach(th => th.onclick = () => { const k = th.dataset.sort; sortDir = sortKey === k ? -sortDir : 1; sortKey = k; apply(true); });
+  document.querySelectorAll("th[data-sort]").forEach(th => th.onclick = () => { const k = th.dataset.sort; sortDir = sortKey === k ? -sortDir : (k === "ds" ? -1 : 1); sortKey = k; apply(true); });
   $("#chips").onclick = e => { const b = e.target.closest(".chip"); if (b) toggleTag(b.dataset.tag); };
   $("#rows").onclick = e => {
     if (e.target.closest("a")) return;
