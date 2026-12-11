@@ -9,14 +9,14 @@ Jak to działa: Resend odbiera maila i od razu wysyła webhook `email.received` 
 **A. Resend** (domena `programylekowe.info.pl` jest już zweryfikowana, więc nie trzeba dodawać domeny ani DNS do wysyłki)
 1. **Receiving**: skopiuj gotowy adres `…@<id>.resend.app`, który nie wymaga DNS. Własny adres jest możliwy tylko na **subdomenie** (np. rekord MX dla `infarma.programylekowe.info.pl`). **Nie zmieniaj MX domeny głównej**, bo przestałaby działać obecna poczta.
 2. **API Keys → Create**: utwórz **osobny klucz** dla Workera (np. „infarma-mail”), z uprawnieniem *Sending access*, najlepiej ograniczony do domeny `programylekowe.info.pl`. Nie używaj klucza od aktualizacji stron: osobny klucz możesz w razie czego wyłączyć bez wpływu na resztę.
-3. Adres nadawcy (`MAIL_FROM`) może być dowolny w tej domenie, np. `INFARMA <szukaj@programylekowe.info.pl>`.
+3. Adres nadawcy (`MAIL_FROM`) może być dowolny w tej domenie, np. `Wyszukiwarka wydarzeń <szukaj@programylekowe.info.pl>`.
 
 **B. Cloudflare Worker** (darmowe konto na dash.cloudflare.com)
 1. **Workers & Pages → Create → Worker**, nazwa np. `infarma-mail`, a potem *Deploy*.
 2. **Edit code**: usuń przykładowy kod, wklej całą treść [`worker.js`](worker.js) i kliknij *Deploy*. Skopiuj adres Workera (`https://infarma-mail.<konto>.workers.dev`).
 3. **Settings → Variables and Secrets**:
    * `RESEND_API_KEY` (typ *Secret*) = klucz z A2,
-   * `MAIL_FROM` = np. `INFARMA <szukaj@programylekowe.info.pl>` (dowolny adres w domenie programylekowe.info.pl),
+   * `MAIL_FROM` = np. `Wyszukiwarka wydarzeń <szukaj@programylekowe.info.pl>` (dowolny adres w domenie programylekowe.info.pl),
    * `MAIL_ALLOWED` = Twoje adresy po przecinku, małymi literami,
    * `WEBHOOK_SECRET` (typ *Secret*) uzupełnisz po kroku C.
 

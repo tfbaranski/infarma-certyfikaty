@@ -4,7 +4,7 @@
  * Zmienne Workera (Settings → Variables and Secrets):
  *   RESEND_API_KEY   (secret)  klucz API Resend
  *   WEBHOOK_SECRET   (secret)  „Signing secret” webhooka z Resend (whsec_…)
- *   MAIL_FROM        np. "INFARMA <szukaj@programylekowe.info.pl>"
+ *   MAIL_FROM        np. "Wyszukiwarka wydarzeń <szukaj@programylekowe.info.pl>"
  *   MAIL_ALLOWED     dozwoleni nadawcy, po przecinku, małymi literami
  *   MAIL_TO          (opcjonalnie) adresy odbiorcze po przecinku; maile na inne adresy są pomijane
  * Instrukcja: mail/RESEND.md

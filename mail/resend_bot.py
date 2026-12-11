@@ -7,7 +7,7 @@ nadawcy pełne rekordy przez Resend API (POST /emails). Odpowiada tylko adresom 
 
 Zmienne (sekrety/zmienne repozytorium):
   RESEND_API_KEY  – klucz API Resend (sekret)
-  MAIL_FROM       – nadawca odpowiedzi, z domeny zweryfikowanej w Resend, np. "INFARMA <szukaj@programylekowe.info.pl>"
+  MAIL_FROM       – nadawca odpowiedzi, z domeny zweryfikowanej w Resend, np. "Wyszukiwarka wydarzeń <szukaj@programylekowe.info.pl>"
   MAIL_TO         – adres odbiorczy (np. szukaj@xxxx.resend.app); maile na inne adresy są pomijane (puste = wszystkie)
   MAIL_ALLOWED    – dozwoleni nadawcy, po przecinku, małymi literami
   STATE           – plik ze stanem (przetworzone id), domyślnie .mailstate/seen.json
