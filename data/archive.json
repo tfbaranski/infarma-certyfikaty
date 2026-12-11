@@ -304,6 +304,18 @@
    "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2026-12/23157-programme-af16f3c2.pdf"
   }
  },
+ "23280": {
+  "file_hospitality": {
+   "bytes": 108094,
+   "src": "22792-20260803130153-Program niemerytoryczny - Vascular Conference - Lodz - 2027 .pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-03/23280-hospitality-e31abf0b.pdf"
+  },
+  "file_programme": {
+   "bytes": 990492,
+   "src": "23280-20261210195113-Program_3rd_VTaVM.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-03/23280-programme-5cbb29a6.pdf"
+  }
+ },
  "23299": {
   "certificate": {
    "bytes": 585892,
@@ -2428,9 +2440,9 @@
  },
  "24203": {
   "file_programme": {
-   "bytes": 13861,
-   "src": "24140-20261201100248-program.xlsx",
-   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-03/24203-programme-08f1128a.xlsx"
+   "bytes": 14105,
+   "src": "24203-20261210212000-program.xlsx",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-03/24203-programme-830bd355.xlsx"
   }
  },
  "24204": {
