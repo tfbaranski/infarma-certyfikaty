@@ -5,7 +5,7 @@
  *   RESEND_API_KEY   (secret)  klucz API Resend
  *   WEBHOOK_SECRET   (secret)  „Signing secret” webhooka z Resend (whsec_…)
  *   MAIL_FROM        np. "Wyszukiwarka wydarzeń <szukaj@programylekowe.info.pl>"
- *   MAIL_ALLOWED     dozwoleni nadawcy, po przecinku, małymi literami
+ *   MAIL_ALLOWED     dozwoleni nadawcy, po przecinku, małymi literami; „@domena.pl” = cała domena (wtedy sprawdzany jest DMARC/SPF/DKIM)
  *   MAIL_TO          (opcjonalnie) adresy odbiorcze po przecinku; maile na inne adresy są pomijane
  * Instrukcja: mail/RESEND.md
  */
@@ -37,7 +37,11 @@ async function handle(m, env) {
   const to = (m.to || []).map(addr);
   const dest = (env.MAIL_TO || '').split(',').map(x => x.trim().toLowerCase()).filter(Boolean);
   if (dest.length && !to.some(t => dest.includes(t))) return;
-  if (allowed.length && !allowed.includes(sender)) { console.log('pomijam nadawcę', sender); return; }
+  const ok = a => a === sender || (a.startsWith('@') && sender.endsWith(a));
+  if (allowed.length && !allowed.some(ok)) { console.log('pomijam nadawcę', sender); return; }
+  if (allowed.some(a => a.startsWith('@') && sender.endsWith(a)) && !(await authOk(m.email_id, env))) {
+    console.log('pomijam: nadawca nie przeszedł SPF/DKIM/DMARC', sender); return;
+  }
   const q = String(m.subject || '').replace(/^\s*((re|fw|fwd|odp|pd)\s*:\s*)+/i, '').trim();
   const data = await fetch(CFG.DANE, {cf: {cacheTtl: 600, cacheEverything: true}}).then(r => r.json());
   const ans = await odpowiedz(q, data);
@@ -47,6 +51,24 @@ async function handle(m, env) {
   const r = await fetch('https://api.resend.com/emails', {method: 'POST',
     headers: {'Authorization': 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json'}, body: JSON.stringify(payload)});
   console.log('odpowiedź do', sender, 'na', q, '→', r.status, r.ok ? '' : await r.text());
+}
+
+/* Dla nadawców dopuszczonych całą domeną: odrzuć maile, które nie przeszły uwierzytelnienia (podszywanie się).
+   Czyta nagłówek Authentication-Results odebranego maila (Resend API). Gdy nie da się go odczytać, przepuszcza. */
+async function authOk(id, env) {
+  if (!id) return true;
+  try {
+    const r = await fetch('https://api.resend.com/emails/receiving/' + id, {headers: {'Authorization': 'Bearer ' + env.RESEND_API_KEY}});
+    if (!r.ok) { console.log('authOk: brak dostępu do nagłówków', r.status); return true; }
+    const j = await r.json();
+    const h = j.headers || {};
+    const ar = String(Array.isArray(h) ? h.filter(x => /authentication-results/i.test(x.name || '')).map(x => x.value).join(' ')
+                                      : Object.entries(h).filter(([k]) => /authentication-results/i.test(k)).map(([, v]) => v).join(' ')).toLowerCase();
+    if (!ar) return true;
+    if (/dmarc=pass/.test(ar)) return true;
+    if (/dmarc=fail/.test(ar)) return false;
+    return /dkim=pass|spf=pass/.test(ar);
+  } catch (e) { console.log('authOk błąd', e); return true; }
 }
 
 async function pdfAttachment(url, cert) {

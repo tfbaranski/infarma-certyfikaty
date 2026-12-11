@@ -17,7 +17,7 @@ Jak to działa: Resend odbiera maila i od razu wysyła webhook `email.received` 
 3. **Settings → Variables and Secrets**:
    * `RESEND_API_KEY` (typ *Secret*) = klucz z A2,
    * `MAIL_FROM` = np. `Wyszukiwarka wydarzeń <szukaj@programylekowe.info.pl>` (dowolny adres w domenie programylekowe.info.pl),
-   * `MAIL_ALLOWED` = Twoje adresy po przecinku, małymi literami,
+   * `MAIL_ALLOWED` = Twoje adresy po przecinku, małymi literami; wpis `@medisonpharma.com` dopuszcza całą domenę (wtedy mail musi przejść DMARC/SPF/DKIM),
    * `WEBHOOK_SECRET` (typ *Secret*) uzupełnisz po kroku C.
 
 **C. Webhook w Resend**
