@@ -16,7 +16,7 @@ Jak to działa: Resend odbiera maila i od razu wysyła webhook `email.received` 
 2. **Edit code**: usuń przykładowy kod, wklej całą treść [`worker.js`](worker.js) i kliknij *Deploy*. Skopiuj adres Workera (`https://infarma-mail.<konto>.workers.dev`).
 3. **Settings → Variables and Secrets**:
    * `RESEND_API_KEY` (typ *Secret*) = klucz z A2,
-   * `MAIL_FROM` = np. `INFARMA <szukaj@programylekowe.info.pl>` (adres w domenie z A1),
+   * `MAIL_FROM` = np. `INFARMA <szukaj@programylekowe.info.pl>` (dowolny adres w domenie programylekowe.info.pl),
    * `MAIL_ALLOWED` = Twoje adresy po przecinku, małymi literami,
    * `WEBHOOK_SECRET` (typ *Secret*) uzupełnisz po kroku C.
 
