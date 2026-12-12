@@ -1,11 +1,11 @@
 {
  "_list": {
-  "approved": null,
-  "certificate_no": null,
-  "certification_status": "insufficent",
+  "approved": 1,
+  "certificate_no": 11996,
+  "certification_status": "compliant",
   "city": "Toruń",
-  "closed": false,
-  "compliant": false,
+  "closed": true,
+  "compliant": true,
   "created_on": "2026-12-10 13:26:12",
   "date": "25 - 27 lutego 2027",
   "date_end": "2027-02-27",
@@ -30,11 +30,11 @@
   "webinar_hybrid": null
  },
  "accompany_criteria": 1,
- "approved": null,
- "approved_on": null,
- "certificate_no": null,
+ "approved": 1,
+ "approved_on": "2026-12-11 14:17:32",
+ "certificate_no": 11996,
  "certification_result": null,
- "certification_status": "insufficent",
+ "certification_status": "compliant",
  "clarity_criteria": 1,
  "created_on": "2026-12-10 13:26:12",
  "editions": "wiecej_niz_3",
@@ -71,7 +71,7 @@
  "public_comments": null,
  "range": "krajowy",
  "rx_accessibility_criteria": 1,
- "status": "not_reviewed",
+ "status": "closed",
  "target_audience": [
   "lekarze",
   "pielegniarki"

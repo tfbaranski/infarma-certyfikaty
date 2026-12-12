@@ -1,16 +1,18 @@
-#src: /assets/components/ocenawydarzen/uploads/24171-20261203145649-PROGRAM%20RAMOWY_PSS2027.pdf
+#src: /assets/components/ocenawydarzen/uploads/24222-20261211085931-PROGRAM%20RAMOWY_PSS2027.pdf
  PROGRAM RAMOWY
 Czwartek, 14 stycznia 2027 r.
 09:00- 16:00 Warsztaty USG stawów
 Piątek, 15 stycznia 2027 r.
 08:00 – 08:30 Otwarcie Konferencji
-08:30-10:44 Sesja I: Postępy w leczeniu układowych chorób tkanki łącznej - cz. 1
+08:30-10:45 Sesja I: Postępy w leczeniu układowych chorób tkanki łącznej - cz. 1
 - Nowości w leczeniu układowych chorób tkanki łącznej
 - Nowości w leczeniu zapaleń naczyń (wykład sponsorowany)
 - Dyskusja okrągłego stołu: wczesna diagnostyka kluczem do skutecznego leczenia
 10:45-11:00 Przerwa kawowa
 11:00- 13:00 Sesja II: Postępy w leczeniu układowych chorób tkanki łącznej – cz. 2
-- Inhibitory kinaz JAK a ryzyko sercowo-naczyniowe (wykład sponsorowany)
+- Inhibitory kinaz JAK a ryzyko sercowo-naczyniowe
+Prof. dr hab. n. med. Brygida Kwiatkowska
+wykład sponsorowany firmy SOBI
 - Plejotropowe działanie inhibitorów kinaz JAK (wykład sponsorowany)
 - Dyskusja okrągłego stołu: indywidualizacja leczenia chorych z układowymi chorobami tkanki
 łącznej
@@ -82,5 +84,5 @@ Prof. Bogdan Batko, dr Piotr Krawiec, dr Anna Lewandowska-Polak
 17:30 – 17:50 Take home messages from the experts
 17:50 – 18.00 Closing of the meeting
 Prof. Marco Matucci-Cerinic - President of WSF
-Prof. Zbigniew Żuber - President of PSR
+Prof. Zbigniew Żuber - President of PSR
 

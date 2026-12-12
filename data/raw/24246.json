@@ -1,6 +1,6 @@
 {
  "_list": {
-  "approved": null,
+  "approved": 1,
   "certificate_no": null,
   "certification_status": "insufficent",
   "city": "Warszawa",
@@ -16,12 +16,12 @@
   "event_type": "kongres_konferencja",
   "file_hospitality": "",
   "file_programme": "24185-20261209142855-program zimowa.pdf",
-  "id": 24217,
+  "id": 24246,
   "is_webinar": 0,
   "location": "Golden Tulip Warsaw Centre",
   "organization": false,
   "owner": false,
-  "parent": 24185,
+  "parent": 24217,
   "preview": true,
   "target_audience": "lekarze,pielegniarki,farmaceuci,studenci",
   "tile_color": null,
@@ -30,8 +30,8 @@
   "webinar_hybrid": null
  },
  "accompany_criteria": 1,
- "approved": null,
- "approved_on": null,
+ "approved": 1,
+ "approved_on": "2026-12-11 14:17:01",
  "certificate_no": null,
  "certification_result": null,
  "certification_status": "insufficent",
@@ -46,7 +46,7 @@
  "file_programme_url": "/assets/components/ocenawydarzen/uploads/24185-20261209142855-program%20zimowa.pdf",
  "form_version": 261106,
  "hospitality_criteria": 1,
- "id": 24217,
+ "id": 24246,
  "is_webinar": 0,
  "locations": [
   {
@@ -63,13 +63,13 @@
  "organiser_3": "VM Media Group",
  "organiser_4": "",
  "organiser_5": "",
- "parent": 24185,
+ "parent": 24217,
  "participants": "100_399_uczestnikow",
  "programme_criteria": 1,
  "public_comments": null,
  "range": "krajowy",
  "rx_accessibility_criteria": 1,
- "status": "not_reviewed",
+ "status": "edit",
  "target_audience": [
   "lekarze",
   "pielegniarki",

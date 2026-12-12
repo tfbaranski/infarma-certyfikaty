@@ -1,12 +1,12 @@
 {
  "_list": {
-  "approved": 1,
+  "approved": null,
   "certificate_no": null,
   "certification_status": "insufficent",
   "city": "Poznań",
   "closed": false,
   "compliant": false,
-  "created_on": "2026-12-07 09:14:35",
+  "created_on": "2026-12-11 09:05:44",
   "date": "30 stycznia 2027",
   "date_end": "2027-01-30",
   "date_start": "2027-01-30",
@@ -30,13 +30,13 @@
   "webinar_hybrid": null
  },
  "accompany_criteria": 1,
- "approved": 1,
- "approved_on": "2026-12-10 13:43:57",
+ "approved": null,
+ "approved_on": null,
  "certificate_no": null,
  "certification_result": null,
  "certification_status": "insufficent",
  "clarity_criteria": 1,
- "created_on": "2026-12-07 09:14:35",
+ "created_on": "2026-12-11 09:05:44",
  "editions": "mniej_jak_3",
  "event_name": "4. Światowy Dzień Anestezjologii Regionalnej i Medycyny Bólu-Poznań",
  "event_type": "kongres_konferencja",
@@ -69,7 +69,7 @@
  "public_comments": null,
  "range": "krajowy",
  "rx_accessibility_criteria": 1,
- "status": "edit",
+ "status": "not_reviewed",
  "target_audience": [
   "lekarze"
  ],

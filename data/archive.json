@@ -2337,6 +2337,13 @@
    "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-02/24182-programme-0f1ba66a.pdf"
   }
  },
+ "24183": {
+  "file_programme": {
+   "bytes": 216089,
+   "src": "24183-20261211131521-11.12.2026_Program.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-01/24183-programme-79467675.pdf"
+  }
+ },
  "24186": {
   "file_programme": {
    "bytes": 532212,
@@ -2427,6 +2434,11 @@
   }
  },
  "24199": {
+  "certificate": {
+   "bytes": 562997,
+   "src": "cert:11996",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-02/24199-certyfikat-11996.pdf"
+  },
   "file_hospitality": {
    "bytes": 358245,
    "src": "24122-20261126084616-Impreza Towarzysząca.pdf",
@@ -2447,9 +2459,9 @@
  },
  "24204": {
   "file_hospitality": {
-   "bytes": 67712,
-   "src": "24152-20261201121226-Program_wyd. tow..pdf",
-   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-01/24204-hospitality-74906355.pdf"
+   "bytes": 68576,
+   "src": "24204-20261211094608-Wyd. tow..pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-01/24204-hospitality-b1d79bc3.pdf"
   },
   "file_programme": {
    "bytes": 172555,
@@ -2598,9 +2610,9 @@
  },
  "24222": {
   "file_programme": {
-   "bytes": 208812,
-   "src": "24171-20261203145649-PROGRAM RAMOWY_PSS2027.pdf",
-   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-01/24222-programme-5df73ca0.pdf"
+   "bytes": 209503,
+   "src": "24222-20261211085931-PROGRAM RAMOWY_PSS2027.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-01/24222-programme-a4c49bdc.pdf"
   }
  },
  "24223": {
@@ -2635,6 +2647,11 @@
   }
  },
  "24226": {
+  "certificate": {
+   "bytes": 562817,
+   "src": "cert:11997",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-04/24226-certyfikat-11997.pdf"
+  },
   "file_hospitality": {
    "bytes": 7619400,
    "src": "24226-20261210142022-kolacja Nefrokardiologia.pdf",
@@ -2644,6 +2661,13 @@
    "bytes": 34611,
    "src": "24226-20261210141956-Nefrokardiologia 2027.pdf",
    "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-04/24226-programme-22bd9a93.pdf"
+  }
+ },
+ "24227": {
+  "file_programme": {
+   "bytes": 490267,
+   "src": "24178-20261207090311-WDRA PROGRAM OTWOCK 30.01.2027.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-01/24227-programme-3085334d.pdf"
   }
  },
  "24228": {
@@ -2661,6 +2685,11 @@
   }
  },
  "24230": {
+  "certificate": {
+   "bytes": 582009,
+   "src": "cert:11999",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-01/24230-certyfikat-11999.pdf"
+  },
   "file_programme": {
    "bytes": 499002,
    "src": "24181-20261207091724-WDRA PROGRAM SZCZECIN 30.01.2027 .pdf",
@@ -2707,6 +2736,60 @@
    "bytes": 1131881,
    "src": "24236-20261210164612-program ramowy PTA 2027.pdf",
    "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-03/24236-programme-66377cf6.pdf"
+  }
+ },
+ "24237": {
+  "file_programme": {
+   "bytes": 85107,
+   "src": "24237-20261211082014-program  VI Wrocławskie Spotkania  z Neuroradiologią.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-04/24237-programme-4ee35f90.pdf"
+  }
+ },
+ "24238": {
+  "file_programme": {
+   "bytes": 302925,
+   "src": "24238-20261211082028-PROGRAM Warsaw CLL Workshop 2027 r..pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-03/24238-programme-012b21d7.pdf"
+  }
+ },
+ "24240": {
+  "file_programme": {
+   "bytes": 238779,
+   "src": "24240-20261211100112-PROGRAM_Poznań Vascular Forum 2027.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-04/24240-programme-fd550eeb.pdf"
+  }
+ },
+ "24242": {
+  "certificate": {
+   "bytes": 582169,
+   "src": "cert:11998",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2026-12/24242-certyfikat-11998.pdf"
+  },
+  "file_programme": {
+   "bytes": 17806,
+   "src": "24242-20261211143943-otyłość 19.12.docx",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2026-12/24242-programme-30f6525c.docx"
+  }
+ },
+ "24244": {
+  "file_programme": {
+   "bytes": 38630,
+   "src": "24244-20261211122620-Szkoła Otolaryngologii Kraków 2027_program www.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-03/24244-programme-920a73c7.pdf"
+  }
+ },
+ "24245": {
+  "file_programme": {
+   "bytes": 430980,
+   "src": "24245-20261211122818-Program_XI Konferencja_W_Sercu_Lodzi_2027- INFARMA.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-02/24245-programme-8ba3c50e.pdf"
+  }
+ },
+ "24246": {
+  "file_programme": {
+   "bytes": 389235,
+   "src": "24185-20261209142855-program zimowa.pdf",
+   "url": "https://github.com/tfbaranski/infarma-certyfikaty/releases/download/archiwum-2027-02/24246-programme-7d2c1d7d.pdf"
   }
  }
 }
