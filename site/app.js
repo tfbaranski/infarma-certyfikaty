@@ -137,6 +137,7 @@ function rowHTML(r) {
 function render() {
   $("#rows").innerHTML = view.slice(0, shown).map(rowHTML).join("");
   $("#empty").hidden = view.length > 0;
+  shown = Math.min(shown, Math.max(view.length, PAGE));
   $("#more").hidden = shown >= view.length;
   $("#more").textContent = `Pokaż kolejne (${Math.min(PAGE, view.length - shown)} z ${view.length - shown})`;
 }
